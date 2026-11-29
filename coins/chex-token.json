@@ -9,15 +9,20 @@
  "us_exchanges": [],
  "sector": "rwa",
  "sector_name": "Gerçek varlık (RWA)",
- "total": 43,
- "total_exact": 43.29,
+ "total": 39,
+ "total_exact": 38.88,
  "band": "Zayıf",
- "delta": -1.6,
+ "delta": 0.4,
  "confidence": {
   "parts": 2,
   "level": "Yetersiz"
  },
- "flags": [],
+ "flags": [
+  {
+   "id": "broad_delisted",
+   "text": "Coin son 12 ay içinde çok sayıda coin listeleyen büyük bir borsadan (MEXC, Gate, Bitget, KuCoin ya da HTX) çıkarıldı; ikinci bir büyük borsadan da çıkarılırsa elenir."
+  }
+ ],
  "notes": [],
  "earns": null,
  "supply": {
@@ -25,15 +30,15 @@
   "text": "Kontrat sonradan değiştirilebiliyor ama yetkili (okunamayan bir yetkili) görünmüyor; arz son bir yılda artmadı. Kendin araştır."
  },
  "revenue_unmeasured": false,
- "date": "2026-11-23",
- "formula_version": "1.28.0",
+ "date": "2026-11-29",
+ "formula_version": "1.29.0",
  "eligible_for_top": false,
  "missing": [
   "gelir",
   "gelir trendi",
   "arz kuralı"
  ],
- "penalty": 0.0,
+ "penalty": 5.0,
  "bonus": 0.0,
  "contract": {
   "chain": "Ethereum",
@@ -53,7 +58,7 @@
   {
    "id": "supply",
    "name": "Arz baskısı",
-   "score": 17.8,
+   "score": 18.4,
    "has_data": true,
    "weight": 20,
    "percentile": 1.0,
@@ -63,7 +68,7 @@
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
      "value": 1.0,
-     "percentile": 0.8799,
+     "percentile": 0.8802,
      "basis": "sector",
      "display": "%100",
      "tier": "üst dilim"
@@ -72,7 +77,7 @@
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
      "value": 1.0,
-     "percentile": 0.8803,
+     "percentile": 0.9716,
      "basis": "sector",
      "display": "1,00×",
      "tier": "üst dilim"
@@ -81,7 +86,7 @@
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
      "value": -1e-06,
-     "percentile": 0.9039,
+     "percentile": 0.9042,
      "basis": "sector",
      "display": "%0",
      "tier": "üst dilim"
@@ -114,14 +119,14 @@
    "score": 3.7,
    "has_data": true,
    "weight": 15,
-   "percentile": 0.0,
+   "percentile": 0.0667,
    "tier": "alt dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 111.0,
-     "percentile": 0.4572,
+     "percentile": 0.4563,
      "basis": "sector",
      "display": "111",
      "tier": "orta dilim"
@@ -130,7 +135,7 @@
      "id": "spread",
      "name": "Alış-satış farkı",
      "value": 1.7585,
-     "percentile": 0.0309,
+     "percentile": 0.0335,
      "basis": "sector",
      "display": "%1,8",
      "tier": "alt dilim"
@@ -139,7 +144,7 @@
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
      "value": 0.4286,
-     "percentile": 0.0685,
+     "percentile": 0.0624,
      "basis": "sector",
      "display": "%43",
      "tier": "alt dilim"
@@ -235,7 +240,7 @@
   ],
   [
    "2026-11-15",
-   44.6
+   44.61
   ],
   [
    "2026-11-16",
@@ -259,15 +264,39 @@
   ],
   [
    "2026-11-21",
-   45.14
+   45.16
   ],
   [
    "2026-11-22",
-   44.92
+   44.93
   ],
   [
    "2026-11-23",
-   43.29
+   43.31
+  ],
+  [
+   "2026-11-24",
+   38.29
+  ],
+  [
+   "2026-11-25",
+   39.04
+  ],
+  [
+   "2026-11-26",
+   38.98
+  ],
+  [
+   "2026-11-27",
+   38.88
+  ],
+  [
+   "2026-11-28",
+   38.46
+  ],
+  [
+   "2026-11-29",
+   38.88
   ]
  ],
  "changes": [
@@ -285,41 +314,40 @@
      "label": "Şüpheli işlem çiftlerinin oranı arttı. (Likidite −2,5)"
     }
    ]
+  },
+  {
+   "date": "2026-11-24",
+   "delta": -5.0,
+   "from": 43.3,
+   "to": 38.3,
+   "event": true,
+   "reasons": [
+    {
+     "text": "Coin son 12 ay içinde çok sayıda coin listeleyen büyük bir borsadan (MEXC, Gate, Bitget, KuCoin ya da HTX) çıkarıldı; ikinci bir büyük borsadan da çıkarılırsa elenir.",
+     "part": "penalty",
+     "delta": -5.0,
+     "label": "Coin son 12 ay içinde çok sayıda coin listeleyen büyük bir borsadan (MEXC, Gate, Bitget, KuCoin ya da HTX) çıkarıldı; ikinci bir büyük borsadan da çıkarılırsa elenir. (Uyarı −5,0)"
+    }
+   ]
   }
  ],
- "events": [],
- "trend": {
-  "rank_now": 872,
-  "rank_start": 842,
-  "score": 0,
-  "rise": 0,
-  "steady": 42,
-  "calm": 0,
-  "weeks_up": 5,
-  "weeks_down": 6,
-  "weeks_total": 12,
-  "weekly": [
-   1,
-   -1,
-   -1,
-   1,
-   1,
-   -1,
-   -1,
-   -1,
-   0,
-   1,
-   1,
-   -1
-  ],
-  "labels": [],
-  "trend": "falling",
-  "supply_share": 0.0,
-  "eligible": false,
-  "window_days": 90,
-  "score_change": -4.7,
-  "double": false
- },
+ "events": [
+  {
+   "date": "2026-11-24",
+   "delta": -5.0,
+   "from": 43.3,
+   "to": 38.3,
+   "reasons": [
+    {
+     "text": "Coin son 12 ay içinde çok sayıda coin listeleyen büyük bir borsadan (MEXC, Gate, Bitget, KuCoin ya da HTX) çıkarıldı; ikinci bir büyük borsadan da çıkarılırsa elenir.",
+     "part": "penalty",
+     "delta": -5.0,
+     "label": "Coin son 12 ay içinde çok sayıda coin listeleyen büyük bir borsadan (MEXC, Gate, Bitget, KuCoin ya da HTX) çıkarıldı; ikinci bir büyük borsadan da çıkarılırsa elenir. (Uyarı −5,0)"
+    }
+   ]
+  }
+ ],
+ "trend": null,
  "chain": {
   "name": "Ethereum",
   "source": "contract",
@@ -345,31 +373,31 @@
  "value_transfer_pending": null,
  "usage_share": null,
  "last90": {
-  "end": "2026-11-23",
+  "end": "2026-11-29",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-08-24",
-   "2026-08-31",
-   "2026-09-07",
-   "2026-09-14",
-   "2026-09-21",
-   "2026-09-28",
-   "2026-10-05",
-   "2026-10-12",
-   "2026-10-19",
-   "2026-10-26",
-   "2026-11-02",
-   "2026-11-09",
-   "2026-11-16",
-   "2026-11-23"
+   "2026-08-30",
+   "2026-09-06",
+   "2026-09-13",
+   "2026-09-20",
+   "2026-09-27",
+   "2026-10-04",
+   "2026-10-11",
+   "2026-10-18",
+   "2026-10-25",
+   "2026-11-01",
+   "2026-11-08",
+   "2026-11-15",
+   "2026-11-22",
+   "2026-11-29"
   ],
   "supply_values": [
    1248920000.0,
    1248920000.0,
    1248920000.0,
    1248920000.0,
-   1248920000.0,
+   1248830000.0,
    1248920000.0,
    1248920000.0,
    1248920000.0,
@@ -387,11 +415,18 @@
   "Gate",
   "Kraken"
  ],
- "delisted": [],
+ "delisted": [
+  {
+   "exchange": "MEXC",
+   "date": "2026-11-23",
+   "symbol": "CHEX",
+   "tier": "broad"
+  }
+ ],
  "recorded": {
   "depth_2pct_usd": 5094.1,
   "major_volume_share": 0.102,
-  "holder_count": 9291,
-  "depth_to_mc": 0.000545
+  "holder_count": 9373,
+  "depth_to_mc": 0.000569
  }
 }

@@ -1,5 +1,5 @@
 {
- "rank": 21,
+ "rank": 18,
  "slug": "verge",
  "symbol": "XVG",
  "name": "Verge",
@@ -9,13 +9,13 @@
  "us_exchanges": [],
  "sector": "privacy",
  "sector_name": "Gizlilik",
- "total": 59,
- "total_exact": 58.71,
+ "total": 60,
+ "total_exact": 60.38,
  "band": "Orta",
- "delta": 2.4,
+ "delta": 1.8,
  "confidence": {
-  "parts": 3,
-  "level": "Düşük"
+  "parts": 4,
+  "level": "Orta"
  },
  "flags": [],
  "notes": [],
@@ -25,8 +25,8 @@
   "text": "Kendi blokzinciri: arzını ağın açık kuralı belirler; azami arzın tamamı çıkarıldı, arz artmaz."
  },
  "revenue_unmeasured": true,
- "date": "2026-11-28",
- "formula_version": "1.28.0",
+ "date": "2026-11-29",
+ "formula_version": "1.29.0",
  "eligible_for_top": true,
  "missing": [],
  "penalty": 0.0,
@@ -46,17 +46,17 @@
   {
    "id": "supply",
    "name": "Arz baskısı",
-   "score": 16.3,
+   "score": 15.8,
    "has_data": true,
    "weight": 30,
-   "percentile": 0.9186,
+   "percentile": 0.8869,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
      "value": 1.0,
-     "percentile": 0.9186,
+     "percentile": 0.9177,
      "basis": "universe",
      "display": "%100",
      "tier": "üst dilim"
@@ -65,7 +65,7 @@
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
      "value": 1.0,
-     "percentile": 0.9803,
+     "percentile": 0.91,
      "basis": "universe",
      "display": "1,00×",
      "tier": "üst dilim"
@@ -74,7 +74,7 @@
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
      "value": 0.0,
-     "percentile": 0.5457,
+     "percentile": 0.5421,
      "basis": "universe",
      "display": "%0",
      "tier": "orta dilim"
@@ -84,27 +84,46 @@
   {
    "id": "value_capture",
    "name": "Değer yakalama",
-   "score": 7.0,
-   "has_data": false,
+   "score": 11.9,
+   "has_data": true,
    "weight": 10,
-   "percentile": null,
-   "tier": null,
-   "metrics": []
+   "percentile": 0.5744,
+   "tier": "orta dilim",
+   "metrics": [
+    {
+     "id": "buyback_burn",
+     "name": "Geri alım / yakım",
+     "value": 0.0,
+     "percentile": 0.2204,
+     "basis": "universe",
+     "display": "Yok",
+     "tier": "alt dilim"
+    },
+    {
+     "id": "token_need",
+     "name": "Token gerekli mi",
+     "value": 1.0,
+     "percentile": 0.779,
+     "basis": "universe",
+     "display": "Zorunlu",
+     "tier": "üst dilim"
+    }
+   ]
   },
   {
    "id": "usage",
    "name": "Kullanım ve büyüme",
-   "score": 11.1,
+   "score": 11.0,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.5833,
+   "percentile": 0.5717,
    "tier": "orta dilim",
    "metrics": [
     {
      "id": "active_devs",
      "name": "Aktif geliştirici sayısı (90 gün)",
      "value": 4.0,
-     "percentile": 0.5556,
+     "percentile": 0.5521,
      "basis": "universe",
      "display": "4",
      "tier": "orta dilim"
@@ -114,17 +133,17 @@
   {
    "id": "liquidity",
    "name": "Likidite",
-   "score": 11.6,
+   "score": 11.7,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.6903,
+   "percentile": 0.7044,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 154.0,
-     "percentile": 0.584,
+     "percentile": 0.5925,
      "basis": "universe",
      "display": "154",
      "tier": "orta dilim"
@@ -133,7 +152,7 @@
      "id": "spread",
      "name": "Alış-satış farkı",
      "value": 0.2084,
-     "percentile": 0.9088,
+     "percentile": 0.9081,
      "basis": "universe",
      "display": "%0,21",
      "tier": "üst dilim"
@@ -142,7 +161,7 @@
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
      "value": 0.2632,
-     "percentile": 0.2513,
+     "percentile": 0.2539,
      "basis": "universe",
      "display": "%26",
      "tier": "alt dilim"
@@ -150,14 +169,7 @@
    ]
   }
  ],
- "reasons": [
-  {
-   "text": "Şüpheli işlem çiftlerinin oranı arttı.",
-   "part": "liquidity",
-   "delta": 1.68,
-   "label": "Şüpheli işlem çiftlerinin oranı arttı. (Likidite +1,7)"
-  }
- ],
+ "reasons": [],
  "history": [
   [
    "2026-10-23",
@@ -249,7 +261,7 @@
   ],
   [
    "2026-11-15",
-   52.73
+   52.8
   ],
   [
    "2026-11-16",
@@ -273,35 +285,39 @@
   ],
   [
    "2026-11-21",
-   53.87
+   53.89
   ],
   [
    "2026-11-22",
-   53.85
+   53.87
   ],
   [
    "2026-11-23",
-   56.05
+   56.07
   ],
   [
    "2026-11-24",
-   56.88
+   56.85
   ],
   [
    "2026-11-25",
-   56.99
+   56.95
   ],
   [
    "2026-11-26",
-   56.18
+   56.14
   ],
   [
    "2026-11-27",
-   56.36
+   56.32
   ],
   [
    "2026-11-28",
-   58.71
+   58.57
+  ],
+  [
+   "2026-11-29",
+   60.38
   ]
  ],
  "changes": [
@@ -343,16 +359,16 @@
   },
   {
    "date": "2026-11-16",
-   "delta": 3.9,
-   "from": 52.7,
+   "delta": 3.8,
+   "from": 52.8,
    "to": 56.6,
    "event": false,
    "reasons": [
     {
      "text": "Aktif geliştirici sayısı sert biçimde arttı.",
      "part": "usage",
-     "delta": 3.09,
-     "label": "Aktif geliştirici sayısı sert biçimde arttı. (Kullanım +3,1)"
+     "delta": 3.01,
+     "label": "Aktif geliştirici sayısı sert biçimde arttı. (Kullanım +3,0)"
     }
    ]
   },
@@ -360,7 +376,7 @@
    "date": "2026-11-23",
    "delta": 2.2,
    "from": 53.9,
-   "to": 56.0,
+   "to": 56.1,
    "event": false,
    "reasons": [
     {
@@ -373,33 +389,33 @@
   },
   {
    "date": "2026-11-28",
-   "delta": 2.4,
-   "from": 56.4,
-   "to": 58.7,
+   "delta": 2.2,
+   "from": 56.3,
+   "to": 58.6,
    "event": false,
    "reasons": [
     {
      "text": "Şüpheli işlem çiftlerinin oranı arttı.",
      "part": "liquidity",
-     "delta": 1.68,
-     "label": "Şüpheli işlem çiftlerinin oranı arttı. (Likidite +1,7)"
+     "delta": 1.64,
+     "label": "Şüpheli işlem çiftlerinin oranı arttı. (Likidite +1,6)"
     }
    ]
   }
  ],
  "events": [],
  "trend": {
-  "rank_now": 520,
-  "rank_start": 406,
+  "rank_now": 522,
+  "rank_start": 417,
   "score": 0,
   "rise": 0,
-  "steady": 25,
+  "steady": 17,
   "calm": 0,
-  "weeks_up": 3,
+  "weeks_up": 2,
   "weeks_down": 9,
   "weeks_total": 12,
   "weekly": [
-   1,
+   0,
    1,
    -1,
    1,
@@ -417,7 +433,7 @@
   "supply_share": 0.0,
   "eligible": false,
   "window_days": 90,
-  "score_change": -0.5,
+  "score_change": 1.2,
   "double": false
  },
  "chain": null,
@@ -434,30 +450,39 @@
  "hacks_12m": [],
  "defillama_url": null,
  "research": null,
- "token_utility": null,
+ "token_utility": {
+  "level": "required",
+  "uses": [
+   "network_fees",
+   "service_payment"
+  ],
+  "source": "https://www.findas.org/tokenomics-review/the-tokenomics-of-verge-xvg",
+  "note": "XVG, ağ üzerinde blok alanı satın almak ve ödemeler için kullanılan temel varlıktır.",
+  "researched_at": "2026-11-28"
+ },
  "usage_evidence": null,
  "allocation": null,
  "value_transfer_pending": null,
  "usage_share": null,
  "last90": {
-  "end": "2026-11-28",
+  "end": "2026-11-29",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-08-29",
-   "2026-09-05",
-   "2026-09-12",
-   "2026-09-19",
-   "2026-09-26",
-   "2026-10-03",
-   "2026-10-10",
-   "2026-10-17",
-   "2026-10-24",
-   "2026-10-31",
-   "2026-11-07",
-   "2026-11-14",
-   "2026-11-21",
-   "2026-11-28"
+   "2026-08-30",
+   "2026-09-06",
+   "2026-09-13",
+   "2026-09-20",
+   "2026-09-27",
+   "2026-10-04",
+   "2026-10-11",
+   "2026-10-18",
+   "2026-10-25",
+   "2026-11-01",
+   "2026-11-08",
+   "2026-11-15",
+   "2026-11-22",
+   "2026-11-29"
   ],
   "supply_values": [
    16522000000.0,
@@ -487,6 +512,6 @@
  "recorded": {
   "depth_2pct_usd": 35280.06,
   "major_volume_share": 0.4923,
-  "depth_to_mc": 0.001479
+  "depth_to_mc": 0.001506
  }
 }
