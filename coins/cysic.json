@@ -9,10 +9,10 @@
  "us_exchanges": [],
  "sector": "other",
  "sector_name": "Diğer",
- "total": 38,
- "total_exact": 38.44,
+ "total": 37,
+ "total_exact": 37.38,
  "band": "Zayıf",
- "delta": 0.1,
+ "delta": -1.1,
  "confidence": {
   "parts": 2,
   "level": "Yetersiz"
@@ -21,21 +21,23 @@
  "notes": [],
  "earns": null,
  "supply": {
-  "status": "ok",
-  "text": "Kaynaklı araştırma: kimse yeni token basamaz.",
-  "source": "https://dropstab.com/coins/cysic",
-  "researched_at": "2026-11-04"
+  "status": "unchecked",
+  "text": "Arz yetkisi henüz kontrol edilmedi (sonraki gecelerde kontrol edilecek). Kendin araştır."
  },
  "revenue_unmeasured": true,
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "formula_version": "1.29.0",
  "eligible_for_top": false,
  "missing": [
-  "kullanım kanıtı"
+  "kullanım kanıtı",
+  "arz kuralı"
  ],
  "penalty": 0.0,
  "bonus": 0.0,
- "contract": null,
+ "contract": {
+  "chain": "BNB Chain",
+  "address": "0x0c69199c1562233640e0db5ce2c399a88eb507c7"
+ },
  "parts": [
   {
    "id": "valuation",
@@ -53,14 +55,14 @@
    "score": 5.9,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.2118,
+   "percentile": 0.2209,
    "tier": "alt dilim",
    "metrics": [
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
      "value": 0.1608,
-     "percentile": 0.0899,
+     "percentile": 0.0895,
      "basis": "sector",
      "display": "%16",
      "tier": "alt dilim"
@@ -69,7 +71,7 @@
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
      "value": 6.218905,
-     "percentile": 0.11,
+     "percentile": 0.1093,
      "basis": "sector",
      "display": "6,22×",
      "tier": "alt dilim"
@@ -78,7 +80,7 @@
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
      "value": 0.0,
-     "percentile": 0.6797,
+     "percentile": 0.6852,
      "basis": "sector",
      "display": "%0",
      "tier": "üst dilim"
@@ -108,17 +110,17 @@
   {
    "id": "liquidity",
    "name": "Likidite",
-   "score": 11.6,
+   "score": 10.5,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.7412,
-   "tier": "üst dilim",
+   "percentile": 0.5698,
+   "tier": "orta dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 117.0,
-     "percentile": 0.641,
+     "percentile": 0.6438,
      "basis": "sector",
      "display": "117",
      "tier": "orta dilim"
@@ -126,19 +128,19 @@
     {
      "id": "spread",
      "name": "Alış-satış farkı",
-     "value": 0.1942,
-     "percentile": 0.918,
+     "value": 0.423,
+     "percentile": 0.5983,
      "basis": "sector",
-     "display": "%0,19",
-     "tier": "üst dilim"
+     "display": "%0,42",
+     "tier": "orta dilim"
     },
     {
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
-     "value": 0.3333,
-     "percentile": 0.1773,
+     "value": 0.2308,
+     "percentile": 0.3315,
      "basis": "sector",
-     "display": "%33",
+     "display": "%23",
      "tier": "alt dilim"
     }
    ]
@@ -289,13 +291,17 @@
   [
    "2026-11-29",
    38.44
+  ],
+  [
+   "2026-11-30",
+   37.38
   ]
  ],
  "changes": [],
  "events": [],
  "trend": {
-  "rank_now": 971,
-  "rank_start": 296,
+  "rank_now": 964,
+  "rank_start": 330,
   "score": 0,
   "rise": 0,
   "steady": 17,
@@ -322,10 +328,15 @@
   "supply_share": 0.0,
   "eligible": false,
   "window_days": 90,
-  "score_change": 2.5,
+  "score_change": 1.5,
   "double": false
  },
- "chain": null,
+ "chain": {
+  "name": "BSC",
+  "source": "contract",
+  "flow": false,
+  "flow_rank": null
+ },
  "funds": {
   "active": [],
   "closed": []
@@ -369,25 +380,27 @@
  "value_transfer_pending": null,
  "usage_share": null,
  "last90": {
-  "end": "2026-11-29",
+  "end": "2026-11-30",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-08-30",
-   "2026-09-06",
-   "2026-09-13",
-   "2026-09-20",
-   "2026-09-27",
-   "2026-10-04",
-   "2026-10-11",
-   "2026-10-18",
-   "2026-10-25",
-   "2026-11-01",
-   "2026-11-08",
-   "2026-11-15",
-   "2026-11-29"
+   "2026-08-31",
+   "2026-09-07",
+   "2026-09-14",
+   "2026-09-21",
+   "2026-09-28",
+   "2026-10-05",
+   "2026-10-12",
+   "2026-10-19",
+   "2026-10-26",
+   "2026-11-02",
+   "2026-11-09",
+   "2026-11-16",
+   "2026-11-23",
+   "2026-11-30"
   ],
   "supply_values": [
+   160800000.0,
    160800000.0,
    160800000.0,
    160800000.0,
@@ -414,9 +427,9 @@
  ],
  "delisted": [],
  "recorded": {
-  "depth_2pct_usd": 16210.27,
-  "major_volume_share": 0.5823,
-  "depth_to_mc": 0.002192,
+  "depth_2pct_usd": 17816.58,
+  "major_volume_share": 0.2601,
+  "depth_to_mc": 0.002355,
   "insider_share": 0.3573
  }
 }

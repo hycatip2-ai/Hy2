@@ -11,13 +11,13 @@
  ],
  "sector": "l1l2",
  "sector_name": "Katman 1/2",
- "total": 46,
- "total_exact": 46.45,
+ "total": 49,
+ "total_exact": 49.38,
  "band": "Zayıf",
- "delta": -0.1,
+ "delta": 2.9,
  "confidence": {
-  "parts": 3,
-  "level": "Düşük"
+  "parts": 4,
+  "level": "Orta"
  },
  "flags": [
   {
@@ -29,10 +29,12 @@
  "earns": null,
  "supply": {
   "status": "unchecked",
-  "text": "Yeni token basılabiliyor ama yetkili (başka bir kontrat) ve kuralı görünmüyor; arz son bir yılda artmadı. Kendin araştır."
+  "text": "Kaynaklı araştırma: arzı ağın açık kuralı belirler; arz artmıyor; ikinci bir araştırmayla doğrulanmadı. Kendin araştır.",
+  "source": "https://docs.aztec.network/participate/token",
+  "researched_at": "2026-11-29"
  },
  "revenue_unmeasured": false,
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "formula_version": "1.29.0",
  "eligible_for_top": false,
  "missing": [
@@ -70,7 +72,7 @@
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
      "value": 0.278222,
-     "percentile": 0.142,
+     "percentile": 0.1417,
      "basis": "sector",
      "display": "%28",
      "tier": "alt dilim"
@@ -79,7 +81,7 @@
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
      "value": 3.59425,
-     "percentile": 0.1439,
+     "percentile": 0.1436,
      "basis": "sector",
      "display": "3,59×",
      "tier": "alt dilim"
@@ -88,7 +90,7 @@
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
      "value": 0.0,
-     "percentile": 0.7052,
+     "percentile": 0.7045,
      "basis": "sector",
      "display": "%0",
      "tier": "üst dilim"
@@ -98,12 +100,31 @@
   {
    "id": "value_capture",
    "name": "Değer yakalama",
-   "score": 7.0,
-   "has_data": false,
+   "score": 10.9,
+   "has_data": true,
    "weight": 15,
-   "percentile": null,
-   "tier": null,
-   "metrics": []
+   "percentile": 0.5167,
+   "tier": "orta dilim",
+   "metrics": [
+    {
+     "id": "buyback_burn",
+     "name": "Geri alım / yakım",
+     "value": 0.0,
+     "percentile": 0.2204,
+     "basis": "universe",
+     "display": "Yok",
+     "tier": "alt dilim"
+    },
+    {
+     "id": "token_need",
+     "name": "Token gerekli mi",
+     "value": 1.0,
+     "percentile": 0.7107,
+     "basis": "sector",
+     "display": "Zorunlu",
+     "tier": "üst dilim"
+    }
+   ]
   },
   {
    "id": "usage",
@@ -118,7 +139,7 @@
      "id": "active_devs",
      "name": "Aktif geliştirici sayısı (90 gün)",
      "value": 25.0,
-     "percentile": 0.9515,
+     "percentile": 0.9516,
      "basis": "sector",
      "display": "25",
      "tier": "üst dilim"
@@ -131,14 +152,14 @@
    "score": 9.5,
    "has_data": true,
    "weight": 15,
-   "percentile": 0.407,
+   "percentile": 0.3953,
    "tier": "orta dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 147.0,
-     "percentile": 0.5193,
+     "percentile": 0.5091,
      "basis": "sector",
      "display": "147",
      "tier": "orta dilim"
@@ -147,7 +168,7 @@
      "id": "spread",
      "name": "Alış-satış farkı",
      "value": 0.4874,
-     "percentile": 0.4617,
+     "percentile": 0.4573,
      "basis": "sector",
      "display": "%0,49",
      "tier": "orta dilim"
@@ -156,7 +177,7 @@
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
      "value": 0.2059,
-     "percentile": 0.4503,
+     "percentile": 0.4592,
      "basis": "sector",
      "display": "%21",
      "tier": "orta dilim"
@@ -164,7 +185,14 @@
    ]
   }
  ],
- "reasons": [],
+ "reasons": [
+  {
+   "text": "Geri alım / yakım verisi artık mevcut.",
+   "part": "value_capture",
+   "delta": 2.96,
+   "label": "Geri alım / yakım verisi artık mevcut. (Değer yakalama +3,0)"
+  }
+ ],
  "history": [
   [
    "2026-10-23",
@@ -313,6 +341,10 @@
   [
    "2026-11-29",
    46.45
+  ],
+  [
+   "2026-11-30",
+   49.38
   ]
  ],
  "changes": [
@@ -351,6 +383,21 @@
      "label": "Arzın büyük kısmı az sayıda cüzdanda toplandı. (Uyarı −5,0)"
     }
    ]
+  },
+  {
+   "date": "2026-11-30",
+   "delta": 2.9,
+   "from": 46.5,
+   "to": 49.4,
+   "event": false,
+   "reasons": [
+    {
+     "text": "Geri alım / yakım verisi artık mevcut.",
+     "part": "value_capture",
+     "delta": 2.96,
+     "label": "Geri alım / yakım verisi artık mevcut. (Değer yakalama +3,0)"
+    }
+   ]
   }
  ],
  "events": [
@@ -371,7 +418,7 @@
  ],
  "trend": {
   "rank_now": 521,
-  "rank_start": 442,
+  "rank_start": 451,
   "score": 0,
   "rise": 0,
   "steady": 33,
@@ -380,8 +427,8 @@
   "weeks_down": 7,
   "weeks_total": 12,
   "weekly": [
-   1,
    0,
+   1,
    1,
    1,
    -1,
@@ -398,7 +445,7 @@
   "supply_share": 0.0,
   "eligible": false,
   "window_days": 90,
-  "score_change": -0.9,
+  "score_change": 2.0,
   "double": false
  },
  "chain": {
@@ -424,30 +471,56 @@
  "hacks_12m": [],
  "defillama_url": null,
  "research": null,
- "token_utility": null,
- "usage_evidence": null,
- "allocation": null,
+ "token_utility": {
+  "level": "required",
+  "uses": [
+   "network_fees",
+   "stake_to_operate",
+   "governance",
+   "emission_rewards"
+  ],
+  "source": "https://docs.aztec.network/participate/token",
+  "note": "Token; işlem ücretleri, staking ve yönetişim için ağda zorunlu olarak kullanılmaktadır.",
+  "researched_at": "2026-11-29"
+ },
+ "usage_evidence": {
+  "metric": "Sequencers securing the network",
+  "value": 3000.0,
+  "unit": "sequencers",
+  "as_of": "2026-09-21",
+  "confirmed": true,
+  "source": "https://aztec.network/",
+  "note": "Ağı güvence altına alan 3000'den fazla sekanslayıcı bulunmaktadır.",
+  "researched_at": "2026-11-29"
+ },
+ "allocation": {
+  "insiders": 0.4831,
+  "vesting_end": "2028-02",
+  "source": "https://aztec.network/technical-whitepaper",
+  "note": "İçeriden öğrenenler (ekip ve yatırımcılar) toplam arzın %48,31'ine sahiptir ve kilit açılımları 2028'e kadar sürmektedir.",
+  "researched_at": "2026-11-29"
+ },
  "value_transfer_pending": null,
  "usage_share": null,
  "last90": {
-  "end": "2026-11-29",
+  "end": "2026-11-30",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-08-30",
-   "2026-09-06",
-   "2026-09-13",
-   "2026-09-20",
-   "2026-09-27",
-   "2026-10-04",
-   "2026-10-11",
-   "2026-10-18",
-   "2026-10-25",
-   "2026-11-01",
-   "2026-11-08",
-   "2026-11-15",
-   "2026-11-22",
-   "2026-11-29"
+   "2026-08-31",
+   "2026-09-07",
+   "2026-09-14",
+   "2026-09-21",
+   "2026-09-28",
+   "2026-10-05",
+   "2026-10-12",
+   "2026-10-19",
+   "2026-10-26",
+   "2026-11-02",
+   "2026-11-09",
+   "2026-11-16",
+   "2026-11-23",
+   "2026-11-30"
   ],
   "supply_values": [
    2879600000.0,
@@ -482,6 +555,7 @@
   "depth_2pct_usd": 56677.28,
   "major_volume_share": 0.1506,
   "holder_count": 2,
-  "depth_to_mc": 0.002413
+  "depth_to_mc": 0.002374,
+  "insider_share": 0.4831
  }
 }
