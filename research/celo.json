@@ -1,0 +1,103 @@
+{
+ "slug": "celo",
+ "schema": 2,
+ "name": "Celo",
+ "symbol": "CELO",
+ "provider": "gemini",
+ "model": "gemini-3.8-flash",
+ "researched_at": "2026-12-01",
+ "fields": {
+  "supply_rule": {
+   "value": {
+    "minting": "none",
+    "annual_inflation": 0.0,
+    "max_annual_mint": null,
+    "upgradeable": null
+   },
+   "source": "https://docs.celo.org/operate/specification/smart-contract-updates-from-l1",
+   "note": "L2 geçişiyle 1 milyar CELO arzı sabitlenmiştir; yeni basım yapılmaz, ödüller CeloUnreleasedTreasury kontratından dağıtılır.",
+   "check": "sayfada coin adı geçiyor",
+   "cited": false
+  },
+  "token_utility": {
+   "value": {
+    "level": "partial",
+    "uses": [
+     "network_fees",
+     "stake_to_operate",
+     "governance",
+     "collateral",
+     "emission_rewards"
+    ]
+   },
+   "source": "https://docs.celo.org/build/fee-abstraction/overview",
+   "note": "Gaz ücretleri fee abstraction ile USDC/USDT gibi tokenlarla da ödenebilir; CELO yönetişim ve staking için kullanılır.",
+   "check": "sayfada coin adı geçiyor",
+   "cited": false
+  },
+  "usage_evidence": {
+   "value": {
+    "metric": "Chain Revenue (24h)",
+    "value": 2105.0,
+    "unit": "USD",
+    "as_of": "2026-11-30",
+    "confirmed": true
+   },
+   "source": "https://defillama.com/chain/celo",
+   "note": "DefiLlama verilerine göre Celo ağının 24 saatlik zincir geliri 2.105 ABD dolarıdır.",
+   "check": "sayfada coin adı geçiyor",
+   "cited": false
+  },
+  "allocation": {
+   "value": {
+    "insiders": 0.3167,
+    "vesting_end": "2025-03"
+   },
+   "source": "https://dropstab.com/coins/celo/vesting",
+   "note": "Ekip/katkıda bulunanlara %19,37 ve satışlara %12,30 ayrılmış olup tüm kilitler Mart 2025 itibarıyla açılmıştır.",
+   "check": "sayfada coin adı geçiyor",
+   "cited": false
+  },
+  "value_transfer_pending": {
+   "value": {
+    "mechanism": "burn",
+    "status": "announced",
+    "expected": null
+   },
+   "source": "https://github.com/celo-org/governance/pull/848",
+   "note": "L2 sıralayıcı net gelirinin %25'inin kalıcı olarak yakılması için CGP-0257 yönetişim teklifi hazırlanmıştır.",
+   "check": "sayfada coin adı geçiyor",
+   "cited": false
+  },
+  "github": {
+   "value": "celo-org/celo-monorepo",
+   "source": "https://github.com/celo-org/celo-monorepo",
+   "note": "Celo platformunun çekirdek akıllı sözleşmelerini ve ana projelerini barındıran resmi GitHub reposudur.",
+   "check": "sayfada coin adı geçiyor",
+   "cited": false
+  }
+ },
+ "dropped": [
+  {
+   "field": "buyback_burn",
+   "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFA8CYxqfnG4u7nsB5tdoDI7dbnAbS--ALKpadyNT-jt5roOT3alvI267zhT-U7q9SnavdoL3I9xDNla8EwxBzgMCesU4VFZ8iL4MVfHpxF_z5SUDhLuTR8NKLPiddzOqdT9AkwQHkRJhS4",
+   "reason": "site erişimi engelledi (HTTP 429)"
+  },
+  {
+   "field": "investors",
+   "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdhBm5tac9XbHDr4KHGMmNA1dg2nbXQXJp9vnZJpegKgSdHK0huGPAag0tGTohJs6YxI3N_zzxW8hheaqHmcAET884YB5AaOuw4WU5KYL9OGz7mG5FHenYct9gPWJiiVTvnag=",
+   "reason": "site erişimi engelledi (HTTP 403)"
+  },
+  {
+   "field": "angel_investors",
+   "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdhBm5tac9XbHDr4KHGMmNA1dg2nbXQXJp9vnZJpegKgSdHK0huGPAag0tGTohJs6YxI3N_zzxW8hheaqHmcAET884YB5AaOuw4WU5KYL9OGz7mG5FHenYct9gPWJiiVTvnag=",
+   "reason": "site erişimi engelledi (HTTP 403)"
+  }
+ ],
+ "usage": {
+  "searches": 29,
+  "input_tokens": 7785,
+  "output_tokens": 2486,
+  "usd": 0.01516
+ }
+}

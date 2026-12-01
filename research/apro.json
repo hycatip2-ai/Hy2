@@ -1,0 +1,66 @@
+{
+ "slug": "apro",
+ "schema": 2,
+ "name": "APRO",
+ "symbol": "AT",
+ "provider": "gemini",
+ "model": "gemini-3.8-flash",
+ "researched_at": "2026-12-01",
+ "fields": {
+  "token_utility": {
+   "value": {
+    "level": "partial",
+    "uses": [
+     "service_payment",
+     "stake_to_operate",
+     "governance",
+     "emission_rewards"
+    ]
+   },
+   "source": "https://docs.apro.com/en/data-pull-evm-chain/on-chain-costs",
+   "note": "Hizmet ücretleri ağın yerel gaz tokenı veya AT ile ödenebilir; düğümler güvenlik için AT stake eder.",
+   "check": "sayfada coin adı geçiyor",
+   "cited": false
+  },
+  "allocation": {
+   "value": {
+    "insiders": 0.25,
+    "vesting_end": null
+   },
+   "source": "https://bingx.com/en/price/apro/calculator",
+   "note": "Arzın %15'i takım ve danışmanlara, %10'u ise tohum ve özel yatırımcılara ayrılmıştır.",
+   "check": "sayfada coin adı geçiyor",
+   "cited": false
+  },
+  "github": {
+   "value": "APRO-Oracle",
+   "source": "https://github.com/APRO-Oracle",
+   "note": "APRO'nun resmi web sitesine bağlı açık kaynak GitHub organizasyonudur.",
+   "check": "sayfada coin adı geçiyor",
+   "cited": false
+  }
+ },
+ "dropped": [
+  {
+   "field": "supply_rule",
+   "source": "https://etherscan.io/token/0x0581ccdf2d9bca21baeff8b32b2551fd49cf70aa",
+   "reason": "site erişimi engelledi (HTTP 403)"
+  },
+  {
+   "field": "investors",
+   "source": "https://www.globenewswire.com/news-release/2024/10/08/2959828/0/en/APRO-Oracle-Secures-3M-in-Seed-Round-Led-by-Polychain-Capital-Franklin-Templeton-ABCDE-Capital.html",
+   "reason": "site erişimi engelledi (HTTP 403)"
+  },
+  {
+   "field": "usage_evidence",
+   "source": "https://docs.apro.com/en/data-push/price-feed-contract",
+   "reason": "sayı kaynak sayfada bulunamadı"
+  }
+ ],
+ "usage": {
+  "searches": 40,
+  "input_tokens": 7112,
+  "output_tokens": 1290,
+  "usd": 0.01017
+ }
+}
