@@ -9,13 +9,13 @@
  "us_exchanges": [],
  "sector": "other",
  "sector_name": "Diğer",
- "total": 38,
- "total_exact": 37.82,
+ "total": 48,
+ "total_exact": 47.69,
  "band": "Zayıf",
- "delta": 0.1,
+ "delta": 9.9,
  "confidence": {
-  "parts": 2,
-  "level": "Yetersiz"
+  "parts": 3,
+  "level": "Düşük"
  },
  "flags": [],
  "notes": [],
@@ -25,7 +25,7 @@
   "text": "Kontrat yeni token basamıyor ve sonradan değiştirilemiyor."
  },
  "revenue_unmeasured": true,
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "formula_version": "1.29.0",
  "eligible_for_top": false,
  "missing": [
@@ -54,14 +54,14 @@
    "score": 8.5,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.4524,
+   "percentile": 0.4368,
    "tier": "orta dilim",
    "metrics": [
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
-     "value": 0.596479,
-     "percentile": 0.4877,
+     "value": 0.597189,
+     "percentile": 0.4833,
      "basis": "sector",
      "display": "%60",
      "tier": "orta dilim"
@@ -69,19 +69,19 @@
     {
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
-     "value": 1.676504,
-     "percentile": 0.5012,
+     "value": 1.674511,
+     "percentile": 0.5063,
      "basis": "sector",
-     "display": "1,68×",
+     "display": "1,67×",
      "tier": "orta dilim"
     },
     {
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
-     "value": 0.029872,
-     "percentile": 0.2894,
+     "value": 0.030741,
+     "percentile": 0.2809,
      "basis": "sector",
-     "display": "+%3,0",
+     "display": "+%3,1",
      "tier": "alt dilim"
     }
    ]
@@ -89,12 +89,22 @@
   {
    "id": "value_capture",
    "name": "Değer yakalama",
-   "score": 7.0,
-   "has_data": false,
+   "score": 16.8,
+   "has_data": true,
    "weight": 20,
-   "percentile": null,
-   "tier": null,
-   "metrics": []
+   "percentile": 0.9435,
+   "tier": "üst dilim",
+   "metrics": [
+    {
+     "id": "token_need",
+     "name": "Token gerekli mi",
+     "value": 1.0,
+     "percentile": 0.8422,
+     "basis": "sector",
+     "display": "Zorunlu",
+     "tier": "üst dilim"
+    }
+   ]
   },
   {
    "id": "usage",
@@ -109,17 +119,17 @@
   {
    "id": "liquidity",
    "name": "Likidite",
-   "score": 8.3,
+   "score": 8.4,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.3095,
+   "percentile": 0.3218,
    "tier": "alt dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 37.0,
-     "percentile": 0.3499,
+     "percentile": 0.3691,
      "basis": "sector",
      "display": "37",
      "tier": "orta dilim"
@@ -128,7 +138,7 @@
      "id": "spread",
      "name": "Alış-satış farkı",
      "value": 4.302,
-     "percentile": 0.0235,
+     "percentile": 0.0228,
      "basis": "sector",
      "display": "%4,3",
      "tier": "alt dilim"
@@ -137,7 +147,7 @@
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
      "value": 0.0,
-     "percentile": 0.8706,
+     "percentile": 0.8649,
      "basis": "sector",
      "display": "%0",
      "tier": "üst dilim"
@@ -145,7 +155,14 @@
    ]
   }
  ],
- "reasons": [],
+ "reasons": [
+  {
+   "text": "Token gerekli mi verisi artık mevcut.",
+   "part": "value_capture",
+   "delta": 9.84,
+   "label": "Token gerekli mi verisi artık mevcut. (Değer yakalama +9,8)"
+  }
+ ],
  "history": [
   [
    "2026-10-23",
@@ -302,6 +319,10 @@
   [
    "2026-12-01",
    37.82
+  ],
+  [
+   "2026-12-02",
+   47.69
   ]
  ],
  "changes": [
@@ -364,18 +385,48 @@
      "label": "Borsalardaki alış-satış farkı açıldı. (Likidite −2,4)"
     }
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "delta": 9.9,
+   "from": 37.8,
+   "to": 47.7,
+   "event": true,
+   "reasons": [
+    {
+     "text": "Token gerekli mi verisi artık mevcut.",
+     "part": "value_capture",
+     "delta": 9.84,
+     "label": "Token gerekli mi verisi artık mevcut. (Değer yakalama +9,8)"
+    }
+   ]
   }
  ],
- "events": [],
+ "events": [
+  {
+   "date": "2026-12-02",
+   "delta": 9.9,
+   "from": 37.8,
+   "to": 47.7,
+   "reasons": [
+    {
+     "text": "Token gerekli mi verisi artık mevcut.",
+     "part": "value_capture",
+     "delta": 9.84,
+     "label": "Token gerekli mi verisi artık mevcut. (Değer yakalama +9,8)"
+    }
+   ]
+  }
+ ],
  "trend": {
-  "rank_now": 642,
-  "rank_start": 652,
-  "score": 23,
-  "rise": 30,
-  "steady": 33,
-  "calm": 1,
-  "weeks_up": 4,
-  "weeks_down": 5,
+  "rank_now": 643,
+  "rank_start": 643,
+  "score": 20,
+  "rise": 21,
+  "steady": 42,
+  "calm": 0,
+  "weeks_up": 5,
+  "weeks_down": 4,
   "weeks_total": 12,
   "weekly": [
    1,
@@ -385,10 +436,10 @@
    0,
    1,
    -1,
-   0,
+   1,
    1,
    -1,
-   -1,
+   0,
    1
   ],
   "labels": [
@@ -402,10 +453,10 @@
    }
   ],
   "trend": "rising",
-  "supply_share": 0.21,
+  "supply_share": 0.28,
   "eligible": false,
   "window_days": 90,
-  "score_change": -0.2,
+  "score_change": 9.7,
   "double": false
  },
  "chain": {
@@ -427,48 +478,57 @@
  "hacks_12m": [],
  "defillama_url": null,
  "research": null,
- "token_utility": null,
+ "token_utility": {
+  "level": "required",
+  "uses": [
+   "service_payment",
+   "fee_discount"
+  ],
+  "source": "https://coinmarketcap.com/currencies/milk-alliance/",
+  "note": "MLK, platformda farklı ortakların sadakat puanlarını takas etmek için zorunlu temel para birimidir.",
+  "researched_at": "2026-12-01"
+ },
  "usage_evidence": null,
  "allocation": null,
  "value_transfer_pending": null,
  "usage_share": null,
  "last90": {
-  "end": "2026-12-01",
+  "end": "2026-12-02",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-01",
-   "2026-09-08",
-   "2026-09-15",
-   "2026-09-22",
-   "2026-09-29",
-   "2026-10-06",
-   "2026-10-13",
-   "2026-10-20",
-   "2026-10-27",
-   "2026-11-03",
-   "2026-11-10",
-   "2026-11-17",
-   "2026-11-24",
-   "2026-12-01"
+   "2026-09-02",
+   "2026-09-09",
+   "2026-09-16",
+   "2026-09-23",
+   "2026-09-30",
+   "2026-10-07",
+   "2026-10-14",
+   "2026-10-21",
+   "2026-10-28",
+   "2026-11-04",
+   "2026-11-11",
+   "2026-11-18",
+   "2026-11-25",
+   "2026-12-02"
   ],
   "supply_values": [
-   571025000.0,
-   572315000.0,
+   571125000.0,
+   572515000.0,
    573705000.0,
    574895000.0,
-   576085000.0,
-   577565000.0,
-   579355000.0,
-   580645000.0,
-   581835000.0,
+   576375000.0,
+   578165000.0,
+   579455000.0,
+   580845000.0,
+   582035000.0,
    583225000.0,
    584415000.0,
    585605000.0,
-   586795000.0,
-   588275000.0
+   587085000.0,
+   588975000.0
   ],
-  "supply_change": 0.0302,
+  "supply_change": 0.0313,
   "supply_days": 91
  },
  "exchanges": [
@@ -482,6 +542,6 @@
   "depth_2pct_usd": 12101.16,
   "major_volume_share": 0.8647,
   "holder_count": 135639,
-  "depth_to_mc": 0.000696
+  "depth_to_mc": 0.000709
  }
 }

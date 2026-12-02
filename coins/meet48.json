@@ -9,30 +9,34 @@
  "us_exchanges": [],
  "sector": "ai",
  "sector_name": "Yapay zekâ",
- "total": 37,
- "total_exact": 36.95,
+ "total": 41,
+ "total_exact": 40.9,
  "band": "Zayıf",
- "delta": 0.0,
+ "delta": 3.9,
  "confidence": {
-  "parts": 2,
-  "level": "Yetersiz"
+  "parts": 3,
+  "level": "Düşük"
  },
  "flags": [],
  "notes": [],
- "earns": null,
+ "earns": {
+  "yield": null,
+  "revenue_90d": null,
+  "source": "research"
+ },
  "supply": {
   "status": "ok",
   "text": "Kontrat yeni token basamıyor ve sonradan değiştirilemiyor."
  },
  "revenue_unmeasured": true,
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "formula_version": "1.29.0",
  "eligible_for_top": false,
  "missing": [
   "kullanım kanıtı"
  ],
  "penalty": 0.0,
- "bonus": 0.0,
+ "bonus": 5.0,
  "contract": {
   "chain": "BNB Chain",
   "address": "0x3b4de3c7855c03bb9f50ea252cd2c9fa1125ab07"
@@ -51,17 +55,17 @@
   {
    "id": "supply",
    "name": "Arz baskısı",
-   "score": 6.5,
+   "score": 5.3,
    "has_data": true,
    "weight": 30,
-   "percentile": 0.3023,
+   "percentile": 0.1429,
    "tier": "alt dilim",
    "metrics": [
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
      "value": 0.218,
-     "percentile": 0.1345,
+     "percentile": 0.1375,
      "basis": "sector",
      "display": "%22",
      "tier": "alt dilim"
@@ -70,7 +74,7 @@
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
      "value": 4.587156,
-     "percentile": 0.1537,
+     "percentile": 0.1562,
      "basis": "sector",
      "display": "4,59×",
      "tier": "alt dilim"
@@ -79,22 +83,50 @@
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
      "value": 0.0,
-     "percentile": 0.6929,
+     "percentile": 0.6837,
      "basis": "sector",
      "display": "%0",
      "tier": "üst dilim"
+    },
+    {
+     "id": "unlock_12m",
+     "name": "12 ay içindeki kilit açılışı",
+     "value": 1.1157,
+     "percentile": 0.077,
+     "basis": "sector",
+     "display": "%112",
+     "tier": "alt dilim"
     }
    ]
   },
   {
    "id": "value_capture",
    "name": "Değer yakalama",
-   "score": 7.0,
-   "has_data": false,
+   "score": 8.9,
+   "has_data": true,
    "weight": 10,
-   "percentile": null,
-   "tier": null,
-   "metrics": []
+   "percentile": 0.4667,
+   "tier": "orta dilim",
+   "metrics": [
+    {
+     "id": "buyback_burn",
+     "name": "Geri alım / yakım",
+     "value": 1.0,
+     "percentile": 0.7409,
+     "basis": "universe",
+     "display": "Düzenli",
+     "tier": "üst dilim"
+    },
+    {
+     "id": "token_need",
+     "name": "Token gerekli mi",
+     "value": 0.5,
+     "percentile": 0.2992,
+     "basis": "sector",
+     "display": "Kısmen",
+     "tier": "alt dilim"
+    }
+   ]
   },
   {
    "id": "usage",
@@ -109,17 +141,17 @@
   {
    "id": "liquidity",
    "name": "Likidite",
-   "score": 10.5,
+   "score": 10.4,
    "has_data": true,
    "weight": 15,
-   "percentile": 0.5116,
+   "percentile": 0.5,
    "tier": "orta dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 130.0,
-     "percentile": 0.4296,
+     "percentile": 0.4211,
      "basis": "sector",
      "display": "130",
      "tier": "orta dilim"
@@ -128,7 +160,7 @@
      "id": "spread",
      "name": "Alış-satış farkı",
      "value": 0.4679,
-     "percentile": 0.4199,
+     "percentile": 0.4113,
      "basis": "sector",
      "display": "%0,47",
      "tier": "orta dilim"
@@ -137,7 +169,7 @@
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
      "value": 0.0833,
-     "percentile": 0.7282,
+     "percentile": 0.7233,
      "basis": "sector",
      "display": "%8,3",
      "tier": "üst dilim"
@@ -145,7 +177,20 @@
    ]
   }
  ],
- "reasons": [],
+ "reasons": [
+  {
+   "text": "Token sahiplerine gerçek gelir dönmeye başladı (altın arma).",
+   "part": "bonus",
+   "delta": 5.0,
+   "label": "Token sahiplerine gerçek gelir dönmeye başladı (altın arma). (Altın arma +5,0)"
+  },
+  {
+   "text": "12 ay içindeki kilit açılışı verisi artık mevcut.",
+   "part": "supply",
+   "delta": -1.9,
+   "label": "12 ay içindeki kilit açılışı verisi artık mevcut. (Arz −1,9)"
+  }
+ ],
  "history": [
   [
    "2026-10-29",
@@ -278,6 +323,10 @@
   [
    "2026-12-01",
    36.95
+  ],
+  [
+   "2026-12-02",
+   40.9
   ]
  ],
  "changes": [
@@ -295,24 +344,45 @@
      "label": "Dolaşımdaki arz son 3 ayda daha hızlı artmaya başladı. (Arz −3,2)"
     }
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "delta": 3.9,
+   "from": 37.0,
+   "to": 40.9,
+   "event": false,
+   "reasons": [
+    {
+     "text": "Token sahiplerine gerçek gelir dönmeye başladı (altın arma).",
+     "part": "bonus",
+     "delta": 5.0,
+     "label": "Token sahiplerine gerçek gelir dönmeye başladı (altın arma). (Altın arma +5,0)"
+    },
+    {
+     "text": "12 ay içindeki kilit açılışı verisi artık mevcut.",
+     "part": "supply",
+     "delta": -1.9,
+     "label": "12 ay içindeki kilit açılışı verisi artık mevcut. (Arz −1,9)"
+    }
+   ]
   }
  ],
  "events": [],
  "trend": {
-  "rank_now": 531,
-  "rank_start": 796,
-  "score": 44,
-  "rise": 84,
-  "steady": 25,
+  "rank_now": 564,
+  "rank_start": 825,
+  "score": 55,
+  "rise": 87,
+  "steady": 50,
   "calm": 0,
-  "weeks_up": 1,
-  "weeks_down": 3,
+  "weeks_up": 2,
+  "weeks_down": 1,
   "weeks_total": 4,
   "weekly": [
    1,
    -1,
-   -1,
-   -1
+   1,
+   0
   ],
   "labels": [
    {
@@ -328,7 +398,7 @@
   "supply_share": 0.0,
   "eligible": false,
   "window_days": 90,
-  "score_change": -5.0,
+  "score_change": -1.0,
   "double": false
  },
  "chain": {
@@ -342,35 +412,65 @@
   "closed": []
  },
  "funding_rounds": [],
- "investors": [],
- "investors_source": null,
- "angel_investors": [],
- "angel_investors_source": null,
+ "investors": [
+  "HashKey Capital",
+  "Hash Global",
+  "Animoca Brands",
+  "YZi Labs",
+  "BNB Chain Foundation",
+  "Oak Grove Ventures",
+  "Infinity Labs",
+  "Promontory Technologies"
+ ],
+ "investors_source": "https://wublockchain.medium.com/introducing-meet48-bnb-chain-powered-fan-economy-tokenization-543d6d8a1940",
+ "angel_investors": [
+  "Liang Xinjun"
+ ],
+ "angel_investors_source": "https://dropstab.com/coins/meet48",
  "angel_investors_estimated": false,
  "hacks_12m": [],
  "defillama_url": null,
- "research": null,
- "token_utility": null,
+ "research": {
+  "provider": "gemini",
+  "researched_at": "2026-12-01"
+ },
+ "token_utility": {
+  "level": "partial",
+  "uses": [
+   "governance",
+   "service_payment",
+   "emission_rewards"
+  ],
+  "source": "https://meet48-1.gitbook.io/meet48-docs/iii.-tokenomics-usdidol-as-ecosystem-backbone",
+  "note": "IDOL, idol oylamalarında, sanal ürün/bilet alımlarında, yönetişimde ve izle-kazan ödüllerinde kısmi kullanıma sahiptir.",
+  "researched_at": "2026-12-01"
+ },
  "usage_evidence": null,
- "allocation": null,
+ "allocation": {
+  "insiders": 0.24,
+  "vesting_end": "2030-06",
+  "source": "https://meet48-1.gitbook.io/meet48-docs/iii.-tokenomics-usdidol-as-ecosystem-backbone",
+  "note": "Ekip (%15), danışman (%2) ve yatırımcılar (%7) toplam %24 alır; 48 aylık danışman hak edişi Haziran 2030'da biter.",
+  "researched_at": "2026-12-01"
+ },
  "value_transfer_pending": null,
  "usage_share": null,
  "last90": {
-  "end": "2026-12-01",
+  "end": "2026-12-02",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-01",
-   "2026-09-08",
-   "2026-09-15",
-   "2026-09-22",
-   "2026-09-29",
-   "2026-10-06",
-   "2026-11-03",
-   "2026-11-10",
-   "2026-11-17",
-   "2026-11-24",
-   "2026-12-01"
+   "2026-09-02",
+   "2026-09-09",
+   "2026-09-16",
+   "2026-09-23",
+   "2026-09-30",
+   "2026-10-07",
+   "2026-11-04",
+   "2026-11-11",
+   "2026-11-18",
+   "2026-11-25",
+   "2026-12-02"
   ],
   "supply_values": [
    1046400000.0,
@@ -399,6 +499,7 @@
   "depth_2pct_usd": 11330.32,
   "major_volume_share": 0.1288,
   "holder_count": 306385,
-  "depth_to_mc": 0.000477
+  "depth_to_mc": 0.000525,
+  "insider_share": 0.24
  }
 }

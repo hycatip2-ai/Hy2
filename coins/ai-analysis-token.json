@@ -9,13 +9,13 @@
  "us_exchanges": [],
  "sector": "other",
  "sector_name": "Diğer",
- "total": 33,
- "total_exact": 33.48,
+ "total": 34,
+ "total_exact": 34.4,
  "band": "Zayıf",
- "delta": -0.0,
+ "delta": 0.9,
  "confidence": {
-  "parts": 2,
-  "level": "Yetersiz"
+  "parts": 3,
+  "level": "Düşük"
  },
  "flags": [],
  "notes": [],
@@ -25,7 +25,7 @@
   "text": "Kontrat yeni token basamıyor ve sonradan değiştirilemiyor."
  },
  "revenue_unmeasured": true,
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "formula_version": "1.29.0",
  "eligible_for_top": false,
  "missing": [
@@ -51,17 +51,17 @@
   {
    "id": "supply",
    "name": "Arz baskısı",
-   "score": 6.1,
+   "score": 6.0,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.2262,
+   "percentile": 0.2299,
    "tier": "alt dilim",
    "metrics": [
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
      "value": 0.292779,
-     "percentile": 0.2059,
+     "percentile": 0.1997,
      "basis": "sector",
      "display": "%29",
      "tier": "alt dilim"
@@ -70,7 +70,7 @@
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
      "value": 3.415546,
-     "percentile": 0.2267,
+     "percentile": 0.2198,
      "basis": "sector",
      "display": "3,42×",
      "tier": "alt dilim"
@@ -79,7 +79,7 @@
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
      "value": 0.0,
-     "percentile": 0.4767,
+     "percentile": 0.4728,
      "basis": "sector",
      "display": "%0",
      "tier": "orta dilim"
@@ -89,12 +89,22 @@
   {
    "id": "value_capture",
    "name": "Değer yakalama",
-   "score": 7.0,
-   "has_data": false,
+   "score": 8.2,
+   "has_data": true,
    "weight": 20,
-   "percentile": null,
-   "tier": null,
-   "metrics": []
+   "percentile": 0.379,
+   "tier": "orta dilim",
+   "metrics": [
+    {
+     "id": "token_need",
+     "name": "Token gerekli mi",
+     "value": 0.5,
+     "percentile": 0.4077,
+     "basis": "sector",
+     "display": "Kısmen",
+     "tier": "orta dilim"
+    }
+   ]
   },
   {
    "id": "usage",
@@ -109,17 +119,17 @@
   {
    "id": "liquidity",
    "name": "Likidite",
-   "score": 6.4,
+   "score": 6.3,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.1429,
+   "percentile": 0.1494,
    "tier": "alt dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 11.0,
-     "percentile": 0.0808,
+     "percentile": 0.0687,
      "basis": "sector",
      "display": "11",
      "tier": "alt dilim"
@@ -128,7 +138,7 @@
      "id": "spread",
      "name": "Alış-satış farkı",
      "value": 7.7493,
-     "percentile": 0.0112,
+     "percentile": 0.0109,
      "basis": "sector",
      "display": "%7,7",
      "tier": "alt dilim"
@@ -137,7 +147,7 @@
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
      "value": 0.0,
-     "percentile": 0.8706,
+     "percentile": 0.8649,
      "basis": "sector",
      "display": "%0",
      "tier": "üst dilim"
@@ -302,6 +312,10 @@
   [
    "2026-12-01",
    33.48
+  ],
+  [
+   "2026-12-02",
+   34.4
   ]
  ],
  "changes": [
@@ -338,12 +352,12 @@
   }
  ],
  "trend": {
-  "rank_now": 311,
-  "rank_start": 397,
-  "score": 70,
-  "rise": 83,
+  "rank_now": 314,
+  "rank_start": 399,
+  "score": 63,
+  "rise": 74,
   "steady": 67,
-  "calm": 51,
+  "calm": 32,
   "weeks_up": 8,
   "weeks_down": 4,
   "weeks_total": 12,
@@ -366,7 +380,7 @@
   "supply_share": 0.0,
   "eligible": true,
   "window_days": 90,
-  "score_change": 5.2,
+  "score_change": 6.1,
   "double": true
  },
  "chain": {
@@ -388,30 +402,46 @@
  "hacks_12m": [],
  "defillama_url": null,
  "research": null,
- "token_utility": null,
+ "token_utility": {
+  "level": "partial",
+  "uses": [
+   "fee_discount",
+   "service_payment",
+   "emission_rewards"
+  ],
+  "source": "https://www.aianalysis.group/token",
+  "note": "AIAT; AIA borsa komisyon indirimleri, kart yüklemeleri ve topluluk ödülleri için kullanılır; ürünler tokensız da çalışır.",
+  "researched_at": "2026-12-01"
+ },
  "usage_evidence": null,
- "allocation": null,
+ "allocation": {
+  "insiders": 0.31,
+  "vesting_end": null,
+  "source": "https://www.aianalysis.group/token",
+  "note": "Arzın %14,5'i kuruculara, %4'ü danışmanlara ve %12,5'i ön satış yatırımcılarına ayrılmıştır; bitiş ayı belirtilmemiştir.",
+  "researched_at": "2026-12-01"
+ },
  "value_transfer_pending": null,
  "usage_share": null,
  "last90": {
-  "end": "2026-12-01",
+  "end": "2026-12-02",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-01",
-   "2026-09-08",
-   "2026-09-15",
-   "2026-09-22",
-   "2026-09-29",
-   "2026-10-06",
-   "2026-10-13",
-   "2026-10-20",
-   "2026-10-27",
-   "2026-11-03",
-   "2026-11-10",
-   "2026-11-17",
-   "2026-11-24",
-   "2026-12-01"
+   "2026-09-02",
+   "2026-09-09",
+   "2026-09-16",
+   "2026-09-23",
+   "2026-09-30",
+   "2026-10-07",
+   "2026-10-14",
+   "2026-10-21",
+   "2026-10-28",
+   "2026-11-04",
+   "2026-11-11",
+   "2026-11-18",
+   "2026-11-25",
+   "2026-12-02"
   ],
   "supply_values": [
    146389000.0,
@@ -436,6 +466,7 @@
  "delisted": [],
  "recorded": {
   "major_volume_share": 0.0,
-  "holder_count": 6495
+  "holder_count": 6495,
+  "insider_share": 0.31
  }
 }

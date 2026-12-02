@@ -1,20 +1,108 @@
 {
  "slug": "rhea-finance",
+ "schema": 2,
  "name": "RHEA Finance",
  "symbol": "RHEA",
  "provider": "gemini-free",
- "model": "gemini-3.8-flash",
- "researched_at": "2026-11-01",
- "pages": [],
- "fields": {},
- "dropped": [
-  {
-   "field": "*",
-   "reason": "resmi siteden okunabilir sayfa açılamadı"
-  }
+ "model": "gemini-3.1-flash-lite",
+ "researched_at": "2026-12-02",
+ "pages": [
+  "https://guide.rhea.finance/docs/tokenomics",
+  "https://guide.rhea.finance/docs/rhea-finance-white-paper",
+  "https://guide.rhea.finance/docs/rhea-mica-whitepaper",
+  "https://guide.rhea.finance/docs/rhea-finance-cross-chain-lending-litepaper",
+  "https://guide.rhea.finance/community/token-listing",
+  "https://rhea.finance/",
+  "https://www.mexc.com/price/RHEA/tokenomics",
+  "https://x.com/rhea_finance/status/1948759495598805111"
  ],
+ "fields": {
+  "supply_rule": {
+   "value": {
+    "minting": "none",
+    "annual_inflation": 0.0,
+    "max_annual_mint": null,
+    "upgradeable": null
+   },
+   "source": "https://guide.rhea.finance/docs/tokenomics",
+   "note": "RHEA tokenomics belirtilen sabit bir arza sahiptir ve ek minting mekanizması tanımlanmamıştır.",
+   "check": "sayfada coin adı geçiyor"
+  },
+  "buyback_burn": {
+   "value": 1.0,
+   "source": "https://rhea.finance/",
+   "note": "DEX gelirlerinin %100'ünün RHEA geri alımlarına dönüştürüldüğü belirtilmiştir.",
+   "check": "sayfada coin adı geçiyor"
+  },
+  "investors": {
+   "value": [
+    "DragonFly Capital",
+    "Jump Crypto",
+    "OKX Ventures",
+    "NEAR Foundation",
+    "KuCoin Ventures",
+    "Alameda Research",
+    "SevenX Ventures",
+    "D1 Ventures",
+    "Puzzle Ventures",
+    "Kronos Research",
+    "MOVE Capital"
+   ],
+   "source": "https://rhea.finance/",
+   "note": "Projenin destekçileri arasında listelenen kurumsal yatırımcılardır.",
+   "check": "sayfada coin adı geçiyor"
+  },
+  "token_utility": {
+   "value": {
+    "level": "partial",
+    "uses": [
+     "stake_to_operate",
+     "governance",
+     "emission_rewards",
+     "revenue_share"
+    ]
+   },
+   "source": "https://guide.rhea.finance/docs/tokenomics",
+   "note": "RHEA staking, yönetişim ve getiri paylaşımı gibi çeşitli yardımcı işlevlere sahiptir.",
+   "check": "sayfada coin adı geçiyor"
+  },
+  "allocation": {
+   "value": {
+    "insiders": 0.118,
+    "vesting_end": "2028-06"
+   },
+   "source": "https://guide.rhea.finance/docs/tokenomics",
+   "note": "Ekip ve danışmanlar için %11.8'lik bir tahsisat ve 36 aylık bir vesting süreci tanımlanmıştır.",
+   "check": "sayfada coin adı geçiyor"
+  }
+ },
+ "dropped": [],
  "queue": {
   "priority": 1,
   "reason": "ilk 50 için tek eksiği arz kuralı"
+ },
+ "usage": {
+  "input_tokens": 10646,
+  "output_tokens": 935
+ },
+ "previous": {
+  "slug": "rhea-finance",
+  "name": "RHEA Finance",
+  "symbol": "RHEA",
+  "provider": "gemini-free",
+  "model": "gemini-3.8-flash",
+  "researched_at": "2026-11-01",
+  "pages": [],
+  "fields": {},
+  "dropped": [
+   {
+    "field": "*",
+    "reason": "resmi siteden okunabilir sayfa açılamadı"
+   }
+  ],
+  "queue": {
+   "priority": 1,
+   "reason": "ilk 50 için tek eksiği arz kuralı"
+  }
  }
 }

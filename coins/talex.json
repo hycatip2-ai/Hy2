@@ -9,13 +9,13 @@
  "us_exchanges": [],
  "sector": "other",
  "sector_name": "Diğer",
- "total": 32,
- "total_exact": 31.79,
+ "total": 26,
+ "total_exact": 26.23,
  "band": "Zayıf",
- "delta": -0.0,
+ "delta": -5.6,
  "confidence": {
-  "parts": 2,
-  "level": "Yetersiz"
+  "parts": 3,
+  "level": "Düşük"
  },
  "flags": [
   {
@@ -30,7 +30,7 @@
   "text": "Kontrat yeni token basamıyor ve sonradan değiştirilemiyor."
  },
  "revenue_unmeasured": true,
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "formula_version": "1.29.0",
  "eligible_for_top": false,
  "missing": [
@@ -59,14 +59,14 @@
    "score": 6.7,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.2857,
+   "percentile": 0.2874,
    "tier": "alt dilim",
    "metrics": [
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
      "value": 0.597423,
-     "percentile": 0.4978,
+     "percentile": 0.4932,
      "basis": "sector",
      "display": "%60",
      "tier": "orta dilim"
@@ -75,7 +75,7 @@
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
      "value": 1.673856,
-     "percentile": 0.5114,
+     "percentile": 0.5162,
      "basis": "sector",
      "display": "1,67×",
      "tier": "orta dilim"
@@ -83,10 +83,10 @@
     {
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
-     "value": 2.922791,
+     "value": 2.864943,
      "percentile": 0.0005,
      "basis": "sector",
-     "display": "+%292",
+     "display": "+%286",
      "tier": "alt dilim"
     }
    ]
@@ -94,12 +94,22 @@
   {
    "id": "value_capture",
    "name": "Değer yakalama",
-   "score": 7.0,
-   "has_data": false,
+   "score": 1.3,
+   "has_data": true,
    "weight": 20,
-   "percentile": null,
-   "tier": null,
-   "metrics": []
+   "percentile": 0.0161,
+   "tier": "alt dilim",
+   "metrics": [
+    {
+     "id": "token_need",
+     "name": "Token gerekli mi",
+     "value": 0.0,
+     "percentile": 0.0656,
+     "basis": "sector",
+     "display": "Gerekli değil",
+     "tier": "alt dilim"
+    }
+   ]
   },
   {
    "id": "usage",
@@ -114,17 +124,17 @@
   {
    "id": "liquidity",
    "name": "Likidite",
-   "score": 9.1,
+   "score": 9.2,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.4167,
+   "percentile": 0.4138,
    "tier": "orta dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 19.0,
-     "percentile": 0.1957,
+     "percentile": 0.1993,
      "basis": "sector",
      "display": "19",
      "tier": "alt dilim"
@@ -133,7 +143,7 @@
      "id": "spread",
      "name": "Alış-satış farkı",
      "value": 0.6036,
-     "percentile": 0.2925,
+     "percentile": 0.3136,
      "basis": "sector",
      "display": "%0,60",
      "tier": "alt dilim"
@@ -142,7 +152,7 @@
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
      "value": 0.0,
-     "percentile": 0.8706,
+     "percentile": 0.8649,
      "basis": "sector",
      "display": "%0",
      "tier": "üst dilim"
@@ -150,7 +160,14 @@
    ]
   }
  ],
- "reasons": [],
+ "reasons": [
+  {
+   "text": "Token gerekli mi verisi artık mevcut.",
+   "part": "value_capture",
+   "delta": -5.69,
+   "label": "Token gerekli mi verisi artık mevcut. (Değer yakalama −5,7)"
+  }
+ ],
  "history": [
   [
    "2026-11-20",
@@ -199,6 +216,10 @@
   [
    "2026-12-01",
    31.79
+  ],
+  [
+   "2026-12-02",
+   26.23
   ]
  ],
  "changes": [
@@ -214,6 +235,21 @@
      "part": "penalty",
      "delta": -5.0,
      "label": "Projenin resmi sitesi art arda birkaç gece açılmadı; proje terk edilmiş olabilir. (Uyarı −5,0)"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "delta": -5.6,
+   "from": 31.8,
+   "to": 26.2,
+   "event": true,
+   "reasons": [
+    {
+     "text": "Token gerekli mi verisi artık mevcut.",
+     "part": "value_capture",
+     "delta": -5.69,
+     "label": "Token gerekli mi verisi artık mevcut. (Değer yakalama −5,7)"
     }
    ]
   }
@@ -232,6 +268,20 @@
      "label": "Projenin resmi sitesi art arda birkaç gece açılmadı; proje terk edilmiş olabilir. (Uyarı −5,0)"
     }
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "delta": -5.6,
+   "from": 31.8,
+   "to": 26.2,
+   "reasons": [
+    {
+     "text": "Token gerekli mi verisi artık mevcut.",
+     "part": "value_capture",
+     "delta": -5.69,
+     "label": "Token gerekli mi verisi artık mevcut. (Değer yakalama −5,7)"
+    }
+   ]
   }
  ],
  "trend": null,
@@ -246,26 +296,51 @@
   "closed": []
  },
  "funding_rounds": [],
- "investors": [],
- "investors_source": null,
+ "investors": [
+  "YZi Labs",
+  "Waterdrip Capital",
+  "Chain Capital",
+  "LinkVC",
+  "Initiate Capital",
+  "Ultiverse"
+ ],
+ "investors_source": "https://www.rootdata.com/projects/detail/talex?k=NjE3OQ%3D%3D",
  "angel_investors": [],
  "angel_investors_source": null,
  "angel_investors_estimated": false,
  "hacks_12m": [],
  "defillama_url": null,
- "research": null,
- "token_utility": null,
+ "research": {
+  "provider": "gemini",
+  "researched_at": "2026-12-01"
+ },
+ "token_utility": {
+  "level": "none",
+  "uses": [
+   "governance",
+   "emission_rewards"
+  ],
+  "source": "https://docs.talex.world/tokenomics/governance-token-x",
+  "note": "Ürünlerin kullanımı X token zorunluluğu taşımaz; token ödül teşviki ve planlanan yönetişim işlevine sahiptir.",
+  "researched_at": "2026-12-01"
+ },
  "usage_evidence": null,
- "allocation": null,
+ "allocation": {
+  "insiders": 0.3,
+  "vesting_end": null,
+  "source": "https://bingx.com/en/price/talex",
+  "note": "Toplam arzın %15'i ekip ve danışmanlara, %15'i özel yatırımcılara ayrılmıştır; kilit açılışları süresiz askıya alınmıştır.",
+  "researched_at": "2026-12-01"
+ },
  "value_transfer_pending": null,
  "usage_share": null,
  "last90": {
-  "end": "2026-12-01",
+  "end": "2026-12-02",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-11-24",
-   "2026-12-01"
+   "2026-11-25",
+   "2026-12-02"
   ],
   "supply_values": [
    597423000.0,
@@ -278,6 +353,7 @@
  "delisted": [],
  "recorded": {
   "major_volume_share": 0.0,
-  "holder_count": 14391
+  "holder_count": 14391,
+  "insider_share": 0.3
  }
 }

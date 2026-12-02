@@ -12,13 +12,13 @@
  ],
  "sector": "rwa",
  "sector_name": "Gerçek varlık (RWA)",
- "total": 52,
- "total_exact": 52.16,
+ "total": 60,
+ "total_exact": 59.59,
  "band": "Orta",
- "delta": 0.5,
+ "delta": 7.4,
  "confidence": {
-  "parts": 3,
-  "level": "Düşük"
+  "parts": 4,
+  "level": "Orta"
  },
  "flags": [],
  "notes": [],
@@ -28,7 +28,7 @@
   "text": "Kontrat yeni token basamıyor ve sonradan değiştirilemiyor."
  },
  "revenue_unmeasured": false,
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "formula_version": "1.29.0",
  "eligible_for_top": false,
  "missing": [
@@ -55,10 +55,10 @@
   {
    "id": "supply",
    "name": "Arz baskısı",
-   "score": 10.5,
+   "score": 11.3,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.5,
+   "percentile": 0.5714,
    "tier": "orta dilim",
    "metrics": [
     {
@@ -74,7 +74,7 @@
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
      "value": 1.671177,
-     "percentile": 0.5095,
+     "percentile": 0.511,
      "basis": "sector",
      "display": "1,67×",
      "tier": "orta dilim"
@@ -83,37 +83,56 @@
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
      "value": 0.0,
-     "percentile": 0.5237,
+     "percentile": 0.5249,
      "basis": "universe",
      "display": "%0",
      "tier": "orta dilim"
+    },
+    {
+     "id": "unlock_12m",
+     "name": "12 ay içindeki kilit açılışı",
+     "value": 0.0,
+     "percentile": 0.6915,
+     "basis": "universe",
+     "display": "%0",
+     "tier": "üst dilim"
     }
    ]
   },
   {
    "id": "value_capture",
    "name": "Değer yakalama",
-   "score": 7.0,
-   "has_data": false,
+   "score": 15.5,
+   "has_data": true,
    "weight": 15,
-   "percentile": null,
-   "tier": null,
-   "metrics": []
+   "percentile": 0.8538,
+   "tier": "üst dilim",
+   "metrics": [
+    {
+     "id": "token_need",
+     "name": "Token gerekli mi",
+     "value": 1.0,
+     "percentile": 0.7754,
+     "basis": "universe",
+     "display": "Zorunlu",
+     "tier": "üst dilim"
+    }
+   ]
   },
   {
    "id": "usage",
    "name": "Kullanım ve büyüme",
-   "score": 13.4,
+   "score": 13.6,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.7642,
+   "percentile": 0.7755,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "active_devs",
      "name": "Aktif geliştirici sayısı (90 gün)",
      "value": 6.0,
-     "percentile": 0.6706,
+     "percentile": 0.6776,
      "basis": "universe",
      "display": "6",
      "tier": "üst dilim"
@@ -123,7 +142,7 @@
   {
    "id": "liquidity",
    "name": "Likidite",
-   "score": 14.5,
+   "score": 14.6,
    "has_data": true,
    "weight": 15,
    "percentile": 1.0,
@@ -133,7 +152,7 @@
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 173.0,
-     "percentile": 0.7238,
+     "percentile": 0.7253,
      "basis": "sector",
      "display": "173",
      "tier": "üst dilim"
@@ -142,7 +161,7 @@
      "id": "spread",
      "name": "Alış-satış farkı",
      "value": 0.3401,
-     "percentile": 0.6614,
+     "percentile": 0.6659,
      "basis": "sector",
      "display": "%0,34",
      "tier": "orta dilim"
@@ -159,7 +178,14 @@
    ]
   }
  ],
- "reasons": [],
+ "reasons": [
+  {
+   "text": "Token gerekli mi verisi artık mevcut.",
+   "part": "value_capture",
+   "delta": 6.38,
+   "label": "Token gerekli mi verisi artık mevcut. (Değer yakalama +6,4)"
+  }
+ ],
  "history": [
   [
    "2026-10-23",
@@ -316,6 +342,10 @@
   [
    "2026-12-01",
    52.16
+  ],
+  [
+   "2026-12-02",
+   59.59
   ]
  ],
  "changes": [
@@ -405,6 +435,21 @@
      "label": "Aktif geliştirici sayısı hafifçe arttı. (Kullanım +1,8)"
     }
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "delta": 7.4,
+   "from": 52.2,
+   "to": 59.6,
+   "event": true,
+   "reasons": [
+    {
+     "text": "Token gerekli mi verisi artık mevcut.",
+     "part": "value_capture",
+     "delta": 6.38,
+     "label": "Token gerekli mi verisi artık mevcut. (Değer yakalama +6,4)"
+    }
+   ]
   }
  ],
  "events": [
@@ -427,27 +472,41 @@
      "label": "Alış-satış farkı verisi artık mevcut. (Likidite −2,0)"
     }
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "delta": 7.4,
+   "from": 52.2,
+   "to": 59.6,
+   "reasons": [
+    {
+     "text": "Token gerekli mi verisi artık mevcut.",
+     "part": "value_capture",
+     "delta": 6.38,
+     "label": "Token gerekli mi verisi artık mevcut. (Değer yakalama +6,4)"
+    }
+   ]
   }
  ],
  "trend": {
-  "rank_now": 715,
-  "rank_start": 743,
-  "score": 27,
-  "rise": 18,
-  "steady": 50,
+  "rank_now": 718,
+  "rank_start": 734,
+  "score": 29,
+  "rise": 30,
+  "steady": 42,
   "calm": 0,
-  "weeks_up": 6,
-  "weeks_down": 4,
+  "weeks_up": 5,
+  "weeks_down": 2,
   "weeks_total": 12,
   "weekly": [
    -1,
+   0,
+   1,
+   1,
+   1,
+   0,
    -1,
-   1,
-   1,
-   1,
-   1,
-   -1,
-   -1,
+   0,
    1,
    0,
    0,
@@ -467,7 +526,7 @@
   "supply_share": 0.0,
   "eligible": false,
   "window_days": 90,
-  "score_change": 10.2,
+  "score_change": 17.7,
   "double": false
  },
  "chain": {
@@ -483,38 +542,63 @@
   "closed": []
  },
  "funding_rounds": [],
- "investors": [],
- "investors_source": null,
+ "investors": [
+  "Outlier Ventures",
+  "TRGC",
+  "JUN Capital",
+  "ArkStream Capital"
+ ],
+ "investors_source": "https://www.rootdata.com/projects/detail/dia?k=MTQ0OA%3D%3D",
  "angel_investors": [],
  "angel_investors_source": null,
  "angel_investors_estimated": false,
  "hacks_12m": [],
  "defillama_url": null,
- "research": null,
- "token_utility": null,
+ "research": {
+  "provider": "gemini",
+  "researched_at": "2026-12-01"
+ },
+ "token_utility": {
+  "level": "required",
+  "uses": [
+   "network_fees",
+   "stake_to_operate",
+   "governance",
+   "emission_rewards"
+  ],
+  "source": "https://www.diadata.org/token/",
+  "note": "DIA, Lasernet L2 ağında zorunlu gaz ücreti olarak kullanılır; ayrıca oracle güvenliği için besleyiciler tarafından stake edilir.",
+  "researched_at": "2026-12-01"
+ },
  "usage_evidence": null,
- "allocation": null,
+ "allocation": {
+  "insiders": 0.2675,
+  "vesting_end": "2023-01",
+  "source": "https://www.gate.com/learn/articles/all-you-need-to-know-about-dia/4687",
+  "note": "Ekip/kuruculara %12, erken yatırımcılara %9,75 ve özel satışa %5 tahsis edilmiş; 29 aylık hak ediş 2023 başında bitmiştir.",
+  "researched_at": "2026-12-01"
+ },
  "value_transfer_pending": null,
  "usage_share": null,
  "last90": {
-  "end": "2026-12-01",
+  "end": "2026-12-02",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-01",
-   "2026-09-08",
-   "2026-09-15",
-   "2026-09-22",
-   "2026-09-29",
-   "2026-10-06",
-   "2026-10-13",
-   "2026-10-20",
-   "2026-10-27",
-   "2026-11-03",
-   "2026-11-10",
-   "2026-11-17",
-   "2026-11-24",
-   "2026-12-01"
+   "2026-09-02",
+   "2026-09-09",
+   "2026-09-16",
+   "2026-09-23",
+   "2026-09-30",
+   "2026-10-07",
+   "2026-10-14",
+   "2026-10-21",
+   "2026-10-28",
+   "2026-11-04",
+   "2026-11-11",
+   "2026-11-18",
+   "2026-11-25",
+   "2026-12-02"
   ],
   "supply_values": [
    119676000.0,
@@ -548,6 +632,7 @@
   "depth_2pct_usd": 84072.17,
   "major_volume_share": 0.2007,
   "holder_count": 23893,
-  "depth_to_mc": 0.005816
+  "depth_to_mc": 0.006034,
+  "insider_share": 0.2675
  }
 }

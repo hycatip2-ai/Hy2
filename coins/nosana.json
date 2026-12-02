@@ -1,5 +1,5 @@
 {
- "rank": 57,
+ "rank": 25,
  "slug": "nosana",
  "symbol": "NOS",
  "name": "Nosana",
@@ -9,13 +9,13 @@
  "us_exchanges": [],
  "sector": "depin",
  "sector_name": "DePIN",
- "total": 50,
- "total_exact": 50.26,
+ "total": 59,
+ "total_exact": 58.97,
  "band": "Orta",
- "delta": -0.4,
+ "delta": 8.7,
  "confidence": {
-  "parts": 3,
-  "level": "Düşük"
+  "parts": 4,
+  "level": "Orta"
  },
  "flags": [],
  "notes": [],
@@ -25,7 +25,7 @@
   "text": "Kontrat yeni token basamıyor ve sonradan değiştirilemiyor."
  },
  "revenue_unmeasured": true,
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "formula_version": "1.29.0",
  "eligible_for_top": true,
  "missing": [],
@@ -58,7 +58,7 @@
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
-     "value": 0.740539,
+     "value": 0.740689,
      "percentile": 0.6147,
      "basis": "sector",
      "display": "%74",
@@ -67,8 +67,8 @@
     {
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
-     "value": 1.350368,
-     "percentile": 0.6665,
+     "value": 1.350094,
+     "percentile": 0.6686,
      "basis": "sector",
      "display": "1,35×",
      "tier": "orta dilim"
@@ -76,8 +76,8 @@
     {
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
-     "value": 0.026374,
-     "percentile": 0.4538,
+     "value": 0.026287,
+     "percentile": 0.4534,
      "basis": "sector",
      "display": "+%2,6",
      "tier": "orta dilim"
@@ -87,17 +87,27 @@
   {
    "id": "value_capture",
    "name": "Değer yakalama",
-   "score": 7.0,
-   "has_data": false,
+   "score": 13.9,
+   "has_data": true,
    "weight": 25,
-   "percentile": null,
-   "tier": null,
-   "metrics": []
+   "percentile": 0.65,
+   "tier": "orta dilim",
+   "metrics": [
+    {
+     "id": "token_need",
+     "name": "Token gerekli mi",
+     "value": 1.0,
+     "percentile": 0.6954,
+     "basis": "sector",
+     "display": "Zorunlu",
+     "tier": "üst dilim"
+    }
+   ]
   },
   {
    "id": "usage",
    "name": "Kullanım ve büyüme",
-   "score": 18.0,
+   "score": 18.1,
    "has_data": true,
    "weight": 20,
    "percentile": 0.9722,
@@ -107,7 +117,7 @@
      "id": "active_devs",
      "name": "Aktif geliştirici sayısı (90 gün)",
      "value": 10.0,
-     "percentile": 0.9014,
+     "percentile": 0.905,
      "basis": "sector",
      "display": "10",
      "tier": "üst dilim"
@@ -127,7 +137,7 @@
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 98.0,
-     "percentile": 0.2689,
+     "percentile": 0.2699,
      "basis": "sector",
      "display": "98",
      "tier": "alt dilim"
@@ -136,7 +146,7 @@
      "id": "spread",
      "name": "Alış-satış farkı",
      "value": 2.1954,
-     "percentile": 0.041,
+     "percentile": 0.0399,
      "basis": "sector",
      "display": "%2,2",
      "tier": "alt dilim"
@@ -145,7 +155,7 @@
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
      "value": 0.125,
-     "percentile": 0.6729,
+     "percentile": 0.6718,
      "basis": "sector",
      "display": "%12",
      "tier": "üst dilim"
@@ -153,7 +163,14 @@
    ]
   }
  ],
- "reasons": [],
+ "reasons": [
+  {
+   "text": "Token gerekli mi verisi artık mevcut.",
+   "part": "value_capture",
+   "delta": 8.63,
+   "label": "Token gerekli mi verisi artık mevcut. (Değer yakalama +8,6)"
+  }
+ ],
  "history": [
   [
    "2026-10-23",
@@ -310,6 +327,10 @@
   [
    "2026-12-01",
    50.26
+  ],
+  [
+   "2026-12-02",
+   58.97
   ]
  ],
  "changes": [
@@ -348,6 +369,21 @@
      "label": "Arz artışı (90 gün) verisi artık mevcut. (Arz −2,5)"
     }
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "delta": 8.7,
+   "from": 50.3,
+   "to": 59.0,
+   "event": true,
+   "reasons": [
+    {
+     "text": "Token gerekli mi verisi artık mevcut.",
+     "part": "value_capture",
+     "delta": 8.63,
+     "label": "Token gerekli mi verisi artık mevcut. (Değer yakalama +8,6)"
+    }
+   ]
   }
  ],
  "events": [
@@ -370,13 +406,27 @@
      "label": "Alış-satış farkı verisi artık mevcut. (Likidite +3,5)"
     }
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "delta": 8.7,
+   "from": 50.3,
+   "to": 59.0,
+   "reasons": [
+    {
+     "text": "Token gerekli mi verisi artık mevcut.",
+     "part": "value_capture",
+     "delta": 8.63,
+     "label": "Token gerekli mi verisi artık mevcut. (Değer yakalama +8,6)"
+    }
+   ]
   }
  ],
  "trend": {
-  "rank_now": 533,
-  "rank_start": 643,
+  "rank_now": 539,
+  "rank_start": 644,
   "score": 41,
-  "rise": 70,
+  "rise": 71,
   "steady": 33,
   "calm": 0,
   "weeks_up": 4,
@@ -410,7 +460,7 @@
   "supply_share": 0.06,
   "eligible": false,
   "window_days": 90,
-  "score_change": 11.5,
+  "score_change": 20.2,
   "double": false
  },
  "chain": {
@@ -432,46 +482,64 @@
  "hacks_12m": [],
  "defillama_url": null,
  "research": null,
- "token_utility": null,
- "usage_evidence": null,
+ "token_utility": {
+  "level": "required",
+  "uses": [
+   "service_payment",
+   "stake_to_operate"
+  ],
+  "source": "https://academy.swissborg.com/en/learn/what-is-nosana",
+  "note": "NOS token, pazar yerinde hizmet ödemeleri ve ağa katılım için gereklidir.",
+  "researched_at": "2026-12-01"
+ },
+ "usage_evidence": {
+  "metric": "Active stakers",
+  "value": 14078.0,
+  "unit": "stakers",
+  "as_of": "2026-12-01",
+  "confirmed": true,
+  "source": "https://nosana.com/",
+  "note": "Ağdaki aktif stake eden kullanıcı sayısı 14.078'in üzerindedir.",
+  "researched_at": "2026-12-01"
+ },
  "allocation": null,
  "value_transfer_pending": null,
  "usage_share": null,
  "last90": {
-  "end": "2026-12-01",
+  "end": "2026-12-02",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-01",
-   "2026-09-08",
-   "2026-09-15",
-   "2026-09-22",
-   "2026-09-29",
-   "2026-10-06",
-   "2026-10-13",
-   "2026-10-20",
-   "2026-10-27",
-   "2026-11-03",
-   "2026-11-10",
-   "2026-11-17",
-   "2026-11-24",
-   "2026-12-01"
+   "2026-09-02",
+   "2026-09-09",
+   "2026-09-16",
+   "2026-09-23",
+   "2026-09-30",
+   "2026-10-07",
+   "2026-10-14",
+   "2026-10-21",
+   "2026-10-28",
+   "2026-11-04",
+   "2026-11-11",
+   "2026-11-18",
+   "2026-11-25",
+   "2026-12-02"
   ],
   "supply_values": [
-   72129900.0,
-   72208900.0,
+   72140400.0,
+   72218900.0,
    72427900.0,
    72486900.0,
-   73182400.0,
+   73397400.0,
    73622400.0,
    73642400.0,
-   73708700.0,
+   73728700.0,
    73778700.0,
    73818700.0,
    73853700.0,
-   73923700.0,
-   73998700.0,
-   74053700.0
+   73943700.0,
+   74013700.0,
+   74068700.0
   ],
   "supply_change": 0.0267,
   "supply_days": 91
@@ -485,6 +553,6 @@
  "recorded": {
   "depth_2pct_usd": 6860.68,
   "major_volume_share": 0.1581,
-  "depth_to_mc": 0.000293
+  "depth_to_mc": 0.000298
  }
 }

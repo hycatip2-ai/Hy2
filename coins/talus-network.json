@@ -10,9 +10,9 @@
  "sector": "ai",
  "sector_name": "Yapay zekâ",
  "total": 49,
- "total_exact": 49.35,
+ "total_exact": 48.85,
  "band": "Zayıf",
- "delta": 0.0,
+ "delta": -0.5,
  "confidence": {
   "parts": 4,
   "level": "Orta"
@@ -26,12 +26,12 @@
  },
  "supply": {
   "status": "unchecked",
-  "text": "Kaynaklı araştırma: token kontratını bir kişi ya da grup değiştirebiliyor (sınırsız basım eklenebilir); ikinci bir araştırmayla doğrulanmadı. Kendin araştır.",
+  "text": "Kaynaklı araştırma: araştırmalar çelişiyor (biri: token kontratını bir kişi ya da grup değiştirebiliyor (sınırsız basım eklenebilir)). Kendin araştır.",
   "source": "https://talus.network/litepaper.pdf",
   "researched_at": "2026-11-02"
  },
  "revenue_unmeasured": true,
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "formula_version": "1.29.0",
  "eligible_for_top": false,
  "missing": [
@@ -54,17 +54,17 @@
   {
    "id": "supply",
    "name": "Arz baskısı",
-   "score": 4.2,
+   "score": 4.0,
    "has_data": true,
    "weight": 30,
-   "percentile": 0.0233,
+   "percentile": 0.0238,
    "tier": "alt dilim",
    "metrics": [
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
      "value": 0.287468,
-     "percentile": 0.2897,
+     "percentile": 0.2936,
      "basis": "sector",
      "display": "%29",
      "tier": "alt dilim"
@@ -73,7 +73,7 @@
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
      "value": 3.478651,
-     "percentile": 0.2921,
+     "percentile": 0.2961,
      "basis": "sector",
      "display": "3,48×",
      "tier": "alt dilim"
@@ -81,10 +81,19 @@
     {
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
-     "value": 0.302836,
-     "percentile": 0.0526,
+     "value": 0.299096,
+     "percentile": 0.0525,
      "basis": "sector",
      "display": "+%30",
+     "tier": "alt dilim"
+    },
+    {
+     "id": "unlock_12m",
+     "name": "12 ay içindeki kilit açılışı",
+     "value": 0.656,
+     "percentile": 0.1599,
+     "basis": "sector",
+     "display": "%66",
      "tier": "alt dilim"
     }
    ]
@@ -92,17 +101,17 @@
   {
    "id": "value_capture",
    "name": "Değer yakalama",
-   "score": 15.6,
+   "score": 15.3,
    "has_data": true,
    "weight": 10,
-   "percentile": 0.7,
-   "tier": "üst dilim",
+   "percentile": 0.65,
+   "tier": "orta dilim",
    "metrics": [
     {
      "id": "buyback_burn",
      "name": "Geri alım / yakım",
      "value": 1.0,
-     "percentile": 0.7634,
+     "percentile": 0.7409,
      "basis": "universe",
      "display": "Düzenli",
      "tier": "üst dilim"
@@ -111,7 +120,7 @@
      "id": "token_need",
      "name": "Token gerekli mi",
      "value": 1.0,
-     "percentile": 0.7851,
+     "percentile": 0.7757,
      "basis": "sector",
      "display": "Zorunlu",
      "tier": "üst dilim"
@@ -121,7 +130,7 @@
   {
    "id": "usage",
    "name": "Kullanım ve büyüme",
-   "score": 11.1,
+   "score": 11.2,
    "has_data": true,
    "weight": 30,
    "percentile": 0.6429,
@@ -131,7 +140,7 @@
      "id": "active_devs",
      "name": "Aktif geliştirici sayısı (90 gün)",
      "value": 4.0,
-     "percentile": 0.5561,
+     "percentile": 0.5584,
      "basis": "universe",
      "display": "4",
      "tier": "orta dilim"
@@ -141,17 +150,17 @@
   {
    "id": "liquidity",
    "name": "Likidite",
-   "score": 11.1,
+   "score": 10.9,
    "has_data": true,
    "weight": 15,
-   "percentile": 0.6279,
+   "percentile": 0.619,
    "tier": "orta dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 94.0,
-     "percentile": 0.2991,
+     "percentile": 0.2885,
      "basis": "sector",
      "display": "94",
      "tier": "alt dilim"
@@ -160,7 +169,7 @@
      "id": "spread",
      "name": "Alış-satış farkı",
      "value": 0.2417,
-     "percentile": 0.8943,
+     "percentile": 0.8926,
      "basis": "sector",
      "display": "%0,24",
      "tier": "üst dilim"
@@ -169,7 +178,7 @@
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
      "value": 0.1667,
-     "percentile": 0.4658,
+     "percentile": 0.4562,
      "basis": "sector",
      "display": "%17",
      "tier": "orta dilim"
@@ -334,6 +343,10 @@
   [
    "2026-12-01",
    49.35
+  ],
+  [
+   "2026-12-02",
+   48.85
   ]
  ],
  "changes": [
@@ -544,17 +557,17 @@
   }
  ],
  "trend": {
-  "rank_now": 899,
-  "rank_start": 453,
+  "rank_now": 904,
+  "rank_start": 465,
   "score": 0,
   "rise": 0,
-  "steady": 25,
+  "steady": 33,
   "calm": 0,
-  "weeks_up": 3,
+  "weeks_up": 4,
   "weeks_down": 7,
   "weeks_total": 12,
   "weekly": [
-   -1,
+   1,
    -1,
    1,
    -1,
@@ -562,7 +575,7 @@
    -1,
    1,
    0,
-   0,
+   -1,
    -1,
    1,
    -1
@@ -572,7 +585,7 @@
   "supply_share": 0.0,
   "eligible": false,
   "window_days": 90,
-  "score_change": 13.2,
+  "score_change": 12.7,
   "double": false
  },
  "chain": null,
@@ -619,7 +632,16 @@
   "note": "US tokeni iş akışı ücretleri, servis ödemeleri, Leader düğümü ve araç kaydı staking'i ile yönetişimde zorunlu olarak kullanılır.",
   "researched_at": "2026-11-02"
  },
- "usage_evidence": null,
+ "usage_evidence": {
+  "metric": "Agents",
+  "value": 18.0,
+  "unit": "agents",
+  "as_of": "2026-12-01",
+  "confirmed": true,
+  "source": "https://talus.network/",
+  "note": "Platform üzerinde aktif olarak 18 ajan bulunmaktadır.",
+  "researched_at": "2026-12-01"
+ },
  "allocation": {
   "insiders": 0.425,
   "vesting_end": "2029-12",
@@ -630,24 +652,24 @@
  "value_transfer_pending": null,
  "usage_share": null,
  "last90": {
-  "end": "2026-12-01",
+  "end": "2026-12-02",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-01",
-   "2026-09-08",
-   "2026-09-15",
-   "2026-09-22",
-   "2026-09-29",
-   "2026-10-06",
-   "2026-10-13",
-   "2026-10-20",
-   "2026-10-27",
-   "2026-11-03",
-   "2026-11-10",
-   "2026-11-17",
-   "2026-11-24",
-   "2026-12-01"
+   "2026-09-02",
+   "2026-09-09",
+   "2026-09-16",
+   "2026-09-23",
+   "2026-09-30",
+   "2026-10-07",
+   "2026-10-14",
+   "2026-10-21",
+   "2026-10-28",
+   "2026-11-04",
+   "2026-11-11",
+   "2026-11-18",
+   "2026-11-25",
+   "2026-12-02"
   ],
   "supply_values": [
    2200000000.0,
@@ -662,7 +684,7 @@
    2861430000.0,
    2873990000.0,
    2874680000.0,
-   3014680000.0,
+   2874680000.0,
    2874680000.0
   ],
   "supply_change": 0.3067,
@@ -681,7 +703,7 @@
  "recorded": {
   "depth_2pct_usd": 16286.22,
   "major_volume_share": 0.5884,
-  "depth_to_mc": 0.001845,
+  "depth_to_mc": 0.001879,
   "insider_share": 0.425
  }
 }

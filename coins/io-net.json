@@ -11,30 +11,34 @@
  ],
  "sector": "depin",
  "sector_name": "DePIN",
- "total": 43,
- "total_exact": 42.81,
+ "total": 49,
+ "total_exact": 48.79,
  "band": "Zayıf",
- "delta": 0.3,
+ "delta": 6.0,
  "confidence": {
-  "parts": 2,
-  "level": "Yetersiz"
+  "parts": 3,
+  "level": "Düşük"
  },
  "flags": [],
  "notes": [],
- "earns": null,
+ "earns": {
+  "yield": null,
+  "revenue_90d": null,
+  "source": "research"
+ },
  "supply": {
   "status": "ok",
   "text": "Kontrat yeni token basamıyor ve sonradan değiştirilemiyor."
  },
  "revenue_unmeasured": true,
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "formula_version": "1.29.0",
  "eligible_for_top": false,
  "missing": [
   "kullanım kanıtı"
  ],
  "penalty": 0.0,
- "bonus": 0.0,
+ "bonus": 5.0,
  "contract": {
   "chain": "Solana",
   "address": "BZLbGTNCSFfoth2GYDtwr7e4imWzpR5jqcUuGEwr646K"
@@ -56,13 +60,13 @@
    "score": 8.0,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.4074,
+   "percentile": 0.4444,
    "tier": "orta dilim",
    "metrics": [
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
-     "value": 0.554807,
+     "value": 0.554808,
      "percentile": 0.464,
      "basis": "sector",
      "display": "%55",
@@ -80,8 +84,8 @@
     {
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
-     "value": 0.119412,
-     "percentile": 0.2252,
+     "value": 0.11804,
+     "percentile": 0.2273,
      "basis": "sector",
      "display": "+%12",
      "tier": "alt dilim"
@@ -91,12 +95,31 @@
   {
    "id": "value_capture",
    "name": "Değer yakalama",
-   "score": 7.0,
-   "has_data": false,
+   "score": 7.8,
+   "has_data": true,
    "weight": 25,
-   "percentile": null,
-   "tier": null,
-   "metrics": []
+   "percentile": 0.2,
+   "tier": "alt dilim",
+   "metrics": [
+    {
+     "id": "buyback_burn",
+     "name": "Geri alım / yakım",
+     "value": 1.0,
+     "percentile": 0.7409,
+     "basis": "universe",
+     "display": "Düzenli",
+     "tier": "üst dilim"
+    },
+    {
+     "id": "token_need",
+     "name": "Token gerekli mi",
+     "value": 0.5,
+     "percentile": 0.212,
+     "basis": "sector",
+     "display": "Kısmen",
+     "tier": "alt dilim"
+    }
+   ]
   },
   {
    "id": "usage",
@@ -130,7 +153,7 @@
      "id": "spread",
      "name": "Alış-satış farkı",
      "value": 0.4241,
-     "percentile": 0.6283,
+     "percentile": 0.6316,
      "basis": "sector",
      "display": "%0,42",
      "tier": "orta dilim"
@@ -139,7 +162,7 @@
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
      "value": 0.0923,
-     "percentile": 0.8025,
+     "percentile": 0.8013,
      "basis": "sector",
      "display": "%9,2",
      "tier": "üst dilim"
@@ -147,7 +170,14 @@
    ]
   }
  ],
- "reasons": [],
+ "reasons": [
+  {
+   "text": "Token sahiplerine gerçek gelir dönmeye başladı (altın arma).",
+   "part": "bonus",
+   "delta": 5.0,
+   "label": "Token sahiplerine gerçek gelir dönmeye başladı (altın arma). (Altın arma +5,0)"
+  }
+ ],
  "history": [
   [
    "2026-10-23",
@@ -304,6 +334,10 @@
   [
    "2026-12-01",
    42.81
+  ],
+  [
+   "2026-12-02",
+   48.79
   ]
  ],
  "changes": [
@@ -325,6 +359,21 @@
      "part": "supply",
      "delta": -1.75,
      "label": "Arz artışı (90 gün) verisi artık mevcut. (Arz −1,7)"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "delta": 6.0,
+   "from": 42.8,
+   "to": 48.8,
+   "event": true,
+   "reasons": [
+    {
+     "text": "Token sahiplerine gerçek gelir dönmeye başladı (altın arma).",
+     "part": "bonus",
+     "delta": 5.0,
+     "label": "Token sahiplerine gerçek gelir dönmeye başladı (altın arma). (Altın arma +5,0)"
     }
    ]
   }
@@ -349,16 +398,30 @@
      "label": "Arz artışı (90 gün) verisi artık mevcut. (Arz −1,7)"
     }
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "delta": 6.0,
+   "from": 42.8,
+   "to": 48.8,
+   "reasons": [
+    {
+     "text": "Token sahiplerine gerçek gelir dönmeye başladı (altın arma).",
+     "part": "bonus",
+     "delta": 5.0,
+     "label": "Token sahiplerine gerçek gelir dönmeye başladı (altın arma). (Altın arma +5,0)"
+    }
+   ]
   }
  ],
  "trend": {
-  "rank_now": 350,
-  "rank_start": 350,
+  "rank_now": 360,
+  "rank_start": 359,
   "score": 0,
   "rise": 0,
-  "steady": 42,
+  "steady": 50,
   "calm": 0,
-  "weeks_up": 5,
+  "weeks_up": 6,
   "weeks_down": 6,
   "weeks_total": 12,
   "weekly": [
@@ -366,7 +429,7 @@
    1,
    1,
    1,
-   0,
+   1,
    1,
    -1,
    -1,
@@ -375,12 +438,25 @@
    1,
    -1
   ],
-  "labels": [],
+  "labels": [
+   {
+    "id": "spike",
+    "text": "Ani sıçrama"
+   },
+   {
+    "id": "wavy",
+    "text": "Dalgalı"
+   },
+   {
+    "id": "supply",
+    "text": "Arz etkisi"
+   }
+  ],
   "trend": "flat",
   "supply_share": 1.0,
   "eligible": false,
   "window_days": 90,
-  "score_change": -3.0,
+  "score_change": 3.0,
   "double": false
  },
  "chain": {
@@ -396,45 +472,90 @@
   "closed": []
  },
  "funding_rounds": [],
- "investors": [],
- "investors_source": null,
- "angel_investors": [],
- "angel_investors_source": null,
+ "investors": [
+  "Hack VC",
+  "Multicoin Capital",
+  "6th Man Ventures",
+  "Modular Capital",
+  "Solana Ventures",
+  "OKX Ventures",
+  "Aptos Labs",
+  "Delphi Digital",
+  "M13",
+  "Animoca Brands"
+ ],
+ "investors_source": "https://multicoin.capital/2024/03/05/building-the-internet-of-gpus/",
+ "angel_investors": [
+  "Anatoly Yakovenko",
+  "Mo Shaikh",
+  "Avery Ching",
+  "Yat Siu"
+ ],
+ "angel_investors_source": "https://www.coingecko.com/en/coins/io-net",
  "angel_investors_estimated": false,
  "hacks_12m": [],
  "defillama_url": null,
- "research": null,
- "token_utility": null,
- "usage_evidence": null,
- "allocation": null,
+ "research": {
+  "provider": "gemini",
+  "researched_at": "2026-12-01"
+ },
+ "token_utility": {
+  "level": "partial",
+  "uses": [
+   "service_payment",
+   "stake_to_operate",
+   "fee_discount",
+   "emission_rewards"
+  ],
+  "source": "https://io.net/docs/guides/getting-started",
+  "note": "Hizmet ödemelerinde fiat/USDC de kabul edilir ancak IO ile ödemelerde komisyon indirimi ve nodelarda staking zorunludur.",
+  "researched_at": "2026-12-01"
+ },
+ "usage_evidence": {
+  "metric": "Daily Network Earnings",
+  "value": 25003.0,
+  "unit": "USD",
+  "as_of": "2026-11-29",
+  "confirmed": false,
+  "source": "https://explorer.io.net/epochs",
+  "note": "io.net Explorer verilerine göre 29 Kasım 2026 itibarıyla günlük ağ kazancı 25.003 USD olarak kaydedilmiştir.",
+  "researched_at": "2026-12-01"
+ },
+ "allocation": {
+  "insiders": 0.34,
+  "vesting_end": "2028-06",
+  "source": "https://io.net/docs/guides/getting-started",
+  "note": "Yatırımcılar ve çekirdek ekip toplam arzın yaklaşık %34'üne sahiptir; ekip kilitleri 48. ayda (Haziran 2028) tamamlanır.",
+  "researched_at": "2026-12-01"
+ },
  "value_transfer_pending": null,
  "usage_share": null,
  "last90": {
-  "end": "2026-12-01",
+  "end": "2026-12-02",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-01",
-   "2026-09-08",
-   "2026-09-15",
-   "2026-09-22",
-   "2026-09-29",
-   "2026-10-06",
-   "2026-10-13",
-   "2026-10-20",
-   "2026-10-27",
-   "2026-11-03",
-   "2026-11-10",
-   "2026-11-17",
-   "2026-11-24",
-   "2026-12-01"
+   "2026-09-02",
+   "2026-09-09",
+   "2026-09-16",
+   "2026-09-23",
+   "2026-09-30",
+   "2026-10-07",
+   "2026-10-14",
+   "2026-10-21",
+   "2026-10-28",
+   "2026-11-04",
+   "2026-11-11",
+   "2026-11-18",
+   "2026-11-25",
+   "2026-12-02"
   ],
   "supply_values": [
    394345000.0,
    394345000.0,
    397416000.0,
    397416000.0,
-   397416000.0,
+   410252000.0,
    410252000.0,
    413323000.0,
    413323000.0,
@@ -462,6 +583,7 @@
  "recorded": {
   "depth_2pct_usd": 272432.81,
   "major_volume_share": 0.1969,
-  "depth_to_mc": 0.006295
+  "depth_to_mc": 0.006633,
+  "insider_share": 0.34
  }
 }

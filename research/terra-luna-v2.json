@@ -1,0 +1,56 @@
+{
+ "slug": "terra-luna-v2",
+ "schema": 2,
+ "name": "Terra",
+ "symbol": "LUNA",
+ "provider": "gemini",
+ "model": "gemini-3.8-flash",
+ "researched_at": "2026-12-02",
+ "fields": {
+  "supply_rule": {
+   "value": {
+    "minting": "capped",
+    "annual_inflation": 0.07,
+    "max_annual_mint": null,
+    "upgradeable": null
+   },
+   "source": "https://docs.terra.money/develop/module-specifications/spec-mint/",
+   "note": "Terra enflasyonu mint modülü ile blok başına üretilir; mevcut sabit oran yıllık %7 olup yönetişim oylamasıyla değiştirilebilir.",
+   "check": "sayfada coin adı geçiyor",
+   "cited": false
+  }
+ },
+ "dropped": [
+  {
+   "field": "buyback_burn",
+   "source": "https://docs.terra.money/develop/migration-guides/exchange-migration-guide",
+   "reason": "HTTP 404"
+  },
+  {
+   "field": "token_utility",
+   "source": "https://docs.terra.money/about/",
+   "reason": "HTTP 404"
+  },
+  {
+   "field": "usage_evidence",
+   "source": "https://defillama.com/chain/terra2",
+   "reason": "sayı kaynak sayfada bulunamadı"
+  },
+  {
+   "field": "allocation",
+   "source": "https://docs.terra.money/about/",
+   "reason": "HTTP 404"
+  },
+  {
+   "field": "github",
+   "source": "https://docs.terra.money/develop/build-terra-core/",
+   "reason": "HTTP 404"
+  }
+ ],
+ "usage": {
+  "searches": 34,
+  "input_tokens": 6431,
+  "output_tokens": 1111,
+  "usd": 0.00899
+ }
+}

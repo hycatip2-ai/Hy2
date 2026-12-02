@@ -10,12 +10,12 @@
  "sector": "ai",
  "sector_name": "Yapay zekâ",
  "total": 69,
- "total_exact": 69.18,
+ "total_exact": 69.05,
  "band": "Orta",
- "delta": -1.4,
+ "delta": -0.1,
  "confidence": {
-  "parts": 3,
-  "level": "Düşük"
+  "parts": 4,
+  "level": "Orta"
  },
  "flags": [],
  "notes": [],
@@ -25,7 +25,7 @@
   "text": "Kontrat yeni token basamıyor ve sonradan değiştirilemiyor."
  },
  "revenue_unmeasured": true,
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "formula_version": "1.29.0",
  "eligible_for_top": true,
  "missing": [],
@@ -49,17 +49,17 @@
   {
    "id": "supply",
    "name": "Arz baskısı",
-   "score": 16.4,
+   "score": 16.5,
    "has_data": true,
    "weight": 30,
-   "percentile": 0.9186,
+   "percentile": 0.9048,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
      "value": 1.0,
-     "percentile": 0.9259,
+     "percentile": 0.9333,
      "basis": "sector",
      "display": "%100",
      "tier": "üst dilim"
@@ -68,7 +68,7 @@
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
      "value": 1.0,
-     "percentile": 0.9808,
+     "percentile": 0.9455,
      "basis": "sector",
      "display": "1,00×",
      "tier": "üst dilim"
@@ -77,7 +77,7 @@
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
      "value": 0.0,
-     "percentile": 0.6929,
+     "percentile": 0.6837,
      "basis": "sector",
      "display": "%0",
      "tier": "üst dilim"
@@ -86,8 +86,8 @@
      "id": "unlock_12m",
      "name": "12 ay içindeki kilit açılışı",
      "value": 0.0,
-     "percentile": 0.6791,
-     "basis": "universe",
+     "percentile": 0.7397,
+     "basis": "sector",
      "display": "%0",
      "tier": "üst dilim"
     }
@@ -96,17 +96,27 @@
   {
    "id": "value_capture",
    "name": "Değer yakalama",
-   "score": 7.0,
-   "has_data": false,
+   "score": 6.0,
+   "has_data": true,
    "weight": 10,
-   "percentile": null,
-   "tier": null,
-   "metrics": []
+   "percentile": 0.2333,
+   "tier": "alt dilim",
+   "metrics": [
+    {
+     "id": "token_need",
+     "name": "Token gerekli mi",
+     "value": 0.5,
+     "percentile": 0.2992,
+     "basis": "sector",
+     "display": "Kısmen",
+     "tier": "alt dilim"
+    }
+   ]
   },
   {
    "id": "usage",
    "name": "Kullanım ve büyüme",
-   "score": 17.5,
+   "score": 17.7,
    "has_data": true,
    "weight": 30,
    "percentile": 1.0,
@@ -116,7 +126,7 @@
      "id": "active_devs",
      "name": "Aktif geliştirici sayısı (90 gün)",
      "value": 11.0,
-     "percentile": 0.8762,
+     "percentile": 0.8855,
      "basis": "universe",
      "display": "11",
      "tier": "üst dilim"
@@ -126,26 +136,26 @@
   {
    "id": "liquidity",
    "name": "Likidite",
-   "score": 12.7,
+   "score": 12.6,
    "has_data": true,
    "weight": 15,
-   "percentile": 0.7907,
+   "percentile": 0.7857,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
-     "value": 199.0,
-     "percentile": 0.809,
+     "value": 200.0,
+     "percentile": 0.8067,
      "basis": "sector",
-     "display": "199",
+     "display": "200",
      "tier": "üst dilim"
     },
     {
      "id": "spread",
      "name": "Alış-satış farkı",
      "value": 0.385,
-     "percentile": 0.603,
+     "percentile": 0.5991,
      "basis": "sector",
      "display": "%0,39",
      "tier": "orta dilim"
@@ -154,7 +164,7 @@
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
      "value": 0.15,
-     "percentile": 0.4981,
+     "percentile": 0.4887,
      "basis": "sector",
      "display": "%15",
      "tier": "orta dilim"
@@ -171,6 +181,10 @@
   [
    "2026-12-01",
    69.18
+  ],
+  [
+   "2026-12-02",
+   69.05
   ]
  ],
  "changes": [],
@@ -195,7 +209,17 @@
  "hacks_12m": [],
  "defillama_url": null,
  "research": null,
- "token_utility": null,
+ "token_utility": {
+  "level": "partial",
+  "uses": [
+   "governance",
+   "revenue_share",
+   "service_payment"
+  ],
+  "source": "https://swarms.world/",
+  "note": "SWARMS, DAO yönetişimi, staking/gelir paylaşımı ve pazaryerinde likidite/ödeme işlemlerinde kısmen kullanılır.",
+  "researched_at": "2026-12-01"
+ },
  "usage_evidence": {
   "metric": "Active addresses",
   "value": 120.0,
@@ -206,7 +230,13 @@
   "note": "Ağ üzerindeki aktif adres sayısı 120 olarak rapor edilmiştir.",
   "researched_at": "2026-11-30"
  },
- "allocation": null,
+ "allocation": {
+  "insiders": 0.02,
+  "vesting_end": null,
+  "source": "https://swarms.world/",
+  "note": "Ekip, token lansmanında toplam arzın yalnızca %2'sinin ekibe ayrıldığını ve kilit takvimi olmadığını belirtmiştir.",
+  "researched_at": "2026-12-01"
+ },
  "value_transfer_pending": null,
  "usage_share": null,
  "last90": null,
@@ -221,6 +251,7 @@
  "recorded": {
   "depth_2pct_usd": 4044.13,
   "major_volume_share": 0.1848,
-  "depth_to_mc": 0.000545
+  "depth_to_mc": 0.000546,
+  "insider_share": 0.02
  }
 }

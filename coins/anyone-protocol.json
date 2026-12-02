@@ -1,5 +1,5 @@
 {
- "rank": 37,
+ "rank": 23,
  "slug": "anyone-protocol",
  "symbol": "ANYONE",
  "name": "ANyONe Protocol",
@@ -9,13 +9,13 @@
  "us_exchanges": [],
  "sector": "privacy",
  "sector_name": "Gizlilik",
- "total": 55,
- "total_exact": 54.87,
+ "total": 59,
+ "total_exact": 59.21,
  "band": "Orta",
- "delta": 18.9,
+ "delta": 4.3,
  "confidence": {
-  "parts": 3,
-  "level": "Düşük"
+  "parts": 4,
+  "level": "Orta"
  },
  "flags": [],
  "notes": [],
@@ -25,7 +25,7 @@
   "text": "Kontrat yeni token basamıyor ve sonradan değiştirilemiyor."
  },
  "revenue_unmeasured": true,
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "formula_version": "1.29.0",
  "eligible_for_top": true,
  "missing": [],
@@ -52,14 +52,14 @@
    "score": 13.4,
    "has_data": true,
    "weight": 30,
-   "percentile": 0.7558,
+   "percentile": 0.7429,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
-     "value": 0.9885,
-     "percentile": 0.7841,
+     "value": 0.99,
+     "percentile": 0.7892,
      "basis": "universe",
      "display": "%99",
      "tier": "üst dilim"
@@ -67,8 +67,8 @@
     {
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
-     "value": 1.011634,
-     "percentile": 0.8278,
+     "value": 1.010101,
+     "percentile": 0.8355,
      "basis": "universe",
      "display": "1,01×",
      "tier": "üst dilim"
@@ -76,10 +76,10 @@
     {
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
-     "value": 0.013693,
-     "percentile": 0.4,
+     "value": 0.015048,
+     "percentile": 0.3806,
      "basis": "universe",
-     "display": "+%1,4",
+     "display": "+%1,5",
      "tier": "orta dilim"
     }
    ]
@@ -87,27 +87,37 @@
   {
    "id": "value_capture",
    "name": "Değer yakalama",
-   "score": 7.0,
-   "has_data": false,
+   "score": 15.5,
+   "has_data": true,
    "weight": 10,
-   "percentile": null,
-   "tier": null,
-   "metrics": []
+   "percentile": 0.8538,
+   "tier": "üst dilim",
+   "metrics": [
+    {
+     "id": "token_need",
+     "name": "Token gerekli mi",
+     "value": 1.0,
+     "percentile": 0.7754,
+     "basis": "universe",
+     "display": "Zorunlu",
+     "tier": "üst dilim"
+    }
+   ]
   },
   {
    "id": "usage",
    "name": "Kullanım ve büyüme",
-   "score": 18.3,
+   "score": 18.4,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.9634,
+   "percentile": 0.9694,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "active_devs",
      "name": "Aktif geliştirici sayısı (90 gün)",
      "value": 13.0,
-     "percentile": 0.9159,
+     "percentile": 0.9206,
      "basis": "universe",
      "display": "13",
      "tier": "üst dilim"
@@ -127,7 +137,7 @@
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 31.0,
-     "percentile": 0.1401,
+     "percentile": 0.1452,
      "basis": "universe",
      "display": "31",
      "tier": "alt dilim"
@@ -155,10 +165,10 @@
  ],
  "reasons": [
   {
-   "text": "Aktif geliştirici sayısı sert biçimde arttı.",
-   "part": "usage",
-   "delta": 18.77,
-   "label": "Aktif geliştirici sayısı sert biçimde arttı. (Kullanım +18,8)"
+   "text": "Token gerekli mi verisi artık mevcut.",
+   "part": "value_capture",
+   "delta": 4.25,
+   "label": "Token gerekli mi verisi artık mevcut. (Değer yakalama +4,2)"
   }
  ],
  "history": [
@@ -317,6 +327,10 @@
   [
    "2026-12-01",
    54.87
+  ],
+  [
+   "2026-12-02",
+   59.21
   ]
  ],
  "changes": [
@@ -406,6 +420,21 @@
      "label": "Aktif geliştirici sayısı sert biçimde arttı. (Kullanım +18,8)"
     }
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "delta": 4.3,
+   "from": 54.9,
+   "to": 59.2,
+   "event": false,
+   "reasons": [
+    {
+     "text": "Token gerekli mi verisi artık mevcut.",
+     "part": "value_capture",
+     "delta": 4.25,
+     "label": "Token gerekli mi verisi artık mevcut. (Değer yakalama +4,2)"
+    }
+   ]
   }
  ],
  "events": [
@@ -459,14 +488,14 @@
   }
  ],
  "trend": {
-  "rank_now": 735,
-  "rank_start": 981,
-  "score": 33,
-  "rise": 36,
-  "steady": 50,
+  "rank_now": 740,
+  "rank_start": 823,
+  "score": 0,
+  "rise": 0,
+  "steady": 42,
   "calm": 0,
-  "weeks_up": 6,
-  "weeks_down": 6,
+  "weeks_up": 5,
+  "weeks_down": 5,
   "weeks_total": 12,
   "weekly": [
    1,
@@ -476,27 +505,18 @@
    -1,
    1,
    -1,
-   -1,
-   1,
+   0,
+   0,
    -1,
    1,
    1
   ],
-  "labels": [
-   {
-    "id": "spike",
-    "text": "Ani sıçrama"
-   },
-   {
-    "id": "wavy",
-    "text": "Dalgalı"
-   }
-  ],
-  "trend": "rising",
-  "supply_share": 0.08,
+  "labels": [],
+  "trend": "flat",
+  "supply_share": 0.0,
   "eligible": false,
   "window_days": 90,
-  "score_change": 10.3,
+  "score_change": 14.6,
   "double": false
  },
  "chain": {
@@ -510,38 +530,72 @@
   "closed": []
  },
  "funding_rounds": [],
- "investors": [],
- "investors_source": null,
+ "investors": [
+  "Genesis Capital",
+  "EnigmaFund",
+  "IndigoFund"
+ ],
+ "investors_source": "https://cryptoslate.com/ator-builds-deep-partnerships-in-renewed-mission-to-build-largest-privacy-depin/",
  "angel_investors": [],
  "angel_investors_source": null,
  "angel_investors_estimated": false,
  "hacks_12m": [],
  "defillama_url": null,
- "research": null,
- "token_utility": null,
- "usage_evidence": null,
+ "research": {
+  "provider": "gemini",
+  "researched_at": "2026-12-01"
+ },
+ "token_utility": {
+  "level": "required",
+  "uses": [
+   "stake_to_operate",
+   "service_payment",
+   "governance",
+   "emission_rewards"
+  ],
+  "source": "https://docs.anyone.io/tokenomics/summary/value-accrual-summary",
+  "note": "Relay işletmek için ANYONE stake etmek zorunludur; ayrıca premium servis ödemelerinde ve ödüllerde kullanılır.",
+  "researched_at": "2026-12-01"
+ },
+ "usage_evidence": {
+  "metric": "active relays",
+  "value": 7600.0,
+  "unit": "relays",
+  "as_of": "2026-10-30",
+  "confirmed": true,
+  "source": "https://www.rootdata.com/projects/detail/ANyONe%20Protocol?k=MTEzMjY%3D",
+  "note": "RootData verilerine göre ağda 85'ten fazla ülkede yaklaşık 7.600 aktif relay düğümü bulunmaktadır.",
+  "researched_at": "2026-12-01"
+ },
  "allocation": null,
- "value_transfer_pending": null,
+ "value_transfer_pending": {
+  "mechanism": "burn",
+  "status": "announced",
+  "expected": null,
+  "source": "https://docs.anyone.io/tokenomics/summary/value-accrual-summary",
+  "note": "Premium servis ödemelerinin %15'inin yakılması resmi dokümantasyonda duyurulmuş olup tarih belirtilmemiştir.",
+  "researched_at": "2026-12-01"
+ },
  "usage_share": null,
  "last90": {
-  "end": "2026-12-01",
+  "end": "2026-12-02",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-01",
-   "2026-09-08",
-   "2026-09-15",
-   "2026-09-22",
-   "2026-09-29",
-   "2026-10-06",
-   "2026-10-13",
-   "2026-10-20",
-   "2026-10-27",
-   "2026-11-03",
-   "2026-11-10",
-   "2026-11-17",
-   "2026-11-24",
-   "2026-12-01"
+   "2026-09-02",
+   "2026-09-09",
+   "2026-09-16",
+   "2026-09-23",
+   "2026-09-30",
+   "2026-10-07",
+   "2026-10-14",
+   "2026-10-21",
+   "2026-10-28",
+   "2026-11-04",
+   "2026-11-11",
+   "2026-11-18",
+   "2026-11-25",
+   "2026-12-02"
   ],
   "supply_values": [
    97500000.0,
@@ -557,9 +611,9 @@
    98850000.0,
    98850000.0,
    98850000.0,
-   98850000.0
+   99000000.0
   ],
-  "supply_change": 0.0138,
+  "supply_change": 0.0154,
   "supply_days": 91
  },
  "exchanges": [
@@ -571,6 +625,6 @@
   "depth_2pct_usd": 991.96,
   "major_volume_share": 0.1021,
   "holder_count": 17104,
-  "depth_to_mc": 7.3e-05
+  "depth_to_mc": 7.6e-05
  }
 }

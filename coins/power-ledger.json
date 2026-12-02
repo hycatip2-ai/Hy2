@@ -11,10 +11,10 @@
  ],
  "sector": "depin",
  "sector_name": "DePIN",
- "total": 56,
- "total_exact": 55.55,
+ "total": 54,
+ "total_exact": 53.52,
  "band": "Orta",
- "delta": -0.0,
+ "delta": -2.0,
  "confidence": {
   "parts": 3,
   "level": "Düşük"
@@ -27,7 +27,7 @@
   "text": "Kontrat yeni token basamıyor ve sonradan değiştirilemiyor."
  },
  "revenue_unmeasured": true,
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "formula_version": "1.29.0",
  "eligible_for_top": false,
  "missing": [
@@ -80,8 +80,8 @@
     {
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
-     "value": 0.008717,
-     "percentile": 0.587,
+     "value": 0.008622,
+     "percentile": 0.5865,
      "basis": "sector",
      "display": "+%0,9",
      "tier": "orta dilim"
@@ -91,18 +91,18 @@
   {
    "id": "value_capture",
    "name": "Değer yakalama",
-   "score": 15.5,
+   "score": 13.9,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.8189,
-   "tier": "üst dilim",
+   "percentile": 0.65,
+   "tier": "orta dilim",
    "metrics": [
     {
      "id": "token_need",
      "name": "Token gerekli mi",
      "value": 1.0,
-     "percentile": 0.777,
-     "basis": "universe",
+     "percentile": 0.6954,
+     "basis": "sector",
      "display": "Zorunlu",
      "tier": "üst dilim"
     }
@@ -140,7 +140,7 @@
      "id": "spread",
      "name": "Alış-satış farkı",
      "value": 0.441,
-     "percentile": 0.5895,
+     "percentile": 0.5917,
      "basis": "sector",
      "display": "%0,44",
      "tier": "orta dilim"
@@ -157,7 +157,14 @@
    ]
   }
  ],
- "reasons": [],
+ "reasons": [
+  {
+   "text": "Kendi verisi belirgin biçimde değişmedi; sektördeki diğer coinler güçlendi.",
+   "part": "value_capture",
+   "delta": -2.04,
+   "label": "Kendi verisi belirgin biçimde değişmedi; sektördeki diğer coinler güçlendi. (Değer yakalama −2,0)"
+  }
+ ],
  "history": [
   [
    "2026-10-23",
@@ -314,6 +321,10 @@
   [
    "2026-12-01",
    55.55
+  ],
+  [
+   "2026-12-02",
+   53.52
   ]
  ],
  "changes": [
@@ -329,6 +340,21 @@
      "part": "value_capture",
      "delta": 10.66,
      "label": "Token gerekli mi verisi artık mevcut. (Değer yakalama +10,7)"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "delta": -2.0,
+   "from": 55.5,
+   "to": 53.5,
+   "event": false,
+   "reasons": [
+    {
+     "text": "Kendi verisi belirgin biçimde değişmedi; sektördeki diğer coinler güçlendi.",
+     "part": "value_capture",
+     "delta": -2.04,
+     "label": "Kendi verisi belirgin biçimde değişmedi; sektördeki diğer coinler güçlendi. (Değer yakalama −2,0)"
     }
    ]
   }
@@ -350,13 +376,13 @@
   }
  ],
  "trend": {
-  "rank_now": 544,
-  "rank_start": 552,
+  "rank_now": 548,
+  "rank_start": 534,
   "score": 0,
   "rise": 0,
-  "steady": 42,
+  "steady": 33,
   "calm": 0,
-  "weeks_up": 5,
+  "weeks_up": 4,
   "weeks_down": 6,
   "weeks_total": 12,
   "weekly": [
@@ -368,7 +394,7 @@
    -1,
    1,
    1,
-   1,
+   0,
    -1,
    -1,
    0
@@ -378,7 +404,7 @@
   "supply_share": 0.14,
   "eligible": false,
   "window_days": 90,
-  "score_change": 12.0,
+  "score_change": 10.0,
   "double": false
  },
  "chain": {
@@ -433,24 +459,24 @@
  "value_transfer_pending": null,
  "usage_share": null,
  "last90": {
-  "end": "2026-12-01",
+  "end": "2026-12-02",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-01",
-   "2026-09-08",
-   "2026-09-15",
-   "2026-09-22",
-   "2026-09-29",
-   "2026-10-06",
-   "2026-10-13",
-   "2026-10-20",
-   "2026-10-27",
-   "2026-11-03",
-   "2026-11-10",
-   "2026-11-17",
-   "2026-11-24",
-   "2026-12-01"
+   "2026-09-02",
+   "2026-09-09",
+   "2026-09-16",
+   "2026-09-23",
+   "2026-09-30",
+   "2026-10-07",
+   "2026-10-14",
+   "2026-10-21",
+   "2026-10-28",
+   "2026-11-04",
+   "2026-11-11",
+   "2026-11-18",
+   "2026-11-25",
+   "2026-12-02"
   ],
   "supply_values": [
    568159000.0,
@@ -484,7 +510,7 @@
   "depth_2pct_usd": 55941.85,
   "major_volume_share": 0.6636,
   "holder_count": 49700,
-  "depth_to_mc": 0.002467,
+  "depth_to_mc": 0.002502,
   "insider_share": 0.15
  }
 }

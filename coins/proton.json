@@ -9,37 +9,46 @@
  "us_exchanges": [],
  "sector": "l1l2",
  "sector_name": "Katman 1/2",
- "total": 55,
- "total_exact": 55.49,
+ "total": 62,
+ "total_exact": 62.14,
  "band": "Orta",
- "delta": -0.1,
+ "delta": 6.6,
  "confidence": {
-  "parts": 4,
-  "level": "Orta"
+  "parts": 5,
+  "level": "Yüksek"
  },
- "flags": [],
+ "flags": [
+  {
+   "id": "hack_12m",
+   "text": "Son 12 ay içinde bir güvenlik ihlali (hack) yaşandı."
+  }
+ ],
  "notes": [],
- "earns": null,
+ "earns": {
+  "yield": null,
+  "revenue_90d": null,
+  "source": "research"
+ },
  "supply": {
   "status": "ok",
   "text": "Kendi blokzinciri: arzını ağın açık kuralı belirler; arz yılda %5,6 artıyor (sınır %10)."
  },
  "revenue_unmeasured": false,
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "formula_version": "1.29.0",
  "eligible_for_top": false,
  "missing": [
   "gelir",
   "gelir trendi"
  ],
- "penalty": 0.0,
- "bonus": 0.0,
+ "penalty": 5.0,
+ "bonus": 5.0,
  "contract": null,
  "parts": [
   {
    "id": "valuation",
    "name": "Değerleme",
-   "score": 16.4,
+   "score": 16.5,
    "has_data": true,
    "weight": 20,
    "percentile": 0.9216,
@@ -48,10 +57,10 @@
     {
      "id": "mc_to_tvl",
      "name": "Piyasa değeri / kilitli varlık",
-     "value": 1.527292,
-     "percentile": 0.822,
+     "value": 1.50316,
+     "percentile": 0.827,
      "basis": "sector",
-     "display": "1,53×",
+     "display": "1,50×",
      "tier": "üst dilim"
     }
    ]
@@ -59,17 +68,17 @@
   {
    "id": "supply",
    "name": "Arz baskısı",
-   "score": 11.3,
+   "score": 11.8,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.5465,
+   "percentile": 0.5814,
    "tier": "orta dilim",
    "metrics": [
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
-     "value": 0.923991,
-     "percentile": 0.6843,
+     "value": 0.924005,
+     "percentile": 0.6848,
      "basis": "sector",
      "display": "%92",
      "tier": "üst dilim"
@@ -77,8 +86,8 @@
     {
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
-     "value": 1.082262,
-     "percentile": 0.7398,
+     "value": 1.082246,
+     "percentile": 0.7407,
      "basis": "sector",
      "display": "1,08×",
      "tier": "üst dilim"
@@ -86,38 +95,66 @@
     {
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
-     "value": 0.037732,
-     "percentile": 0.2707,
+     "value": 0.037512,
+     "percentile": 0.2715,
      "basis": "sector",
      "display": "+%3,8",
      "tier": "alt dilim"
+    },
+    {
+     "id": "unlock_12m",
+     "name": "12 ay içindeki kilit açılışı",
+     "value": 0.0,
+     "percentile": 0.6704,
+     "basis": "sector",
+     "display": "%0",
+     "tier": "üst dilim"
     }
    ]
   },
   {
    "id": "value_capture",
    "name": "Değer yakalama",
-   "score": 7.0,
-   "has_data": false,
+   "score": 14.6,
+   "has_data": true,
    "weight": 15,
-   "percentile": null,
-   "tier": null,
-   "metrics": []
+   "percentile": 0.8108,
+   "tier": "üst dilim",
+   "metrics": [
+    {
+     "id": "buyback_burn",
+     "name": "Geri alım / yakım",
+     "value": 1.0,
+     "percentile": 0.7589,
+     "basis": "sector",
+     "display": "Düzenli",
+     "tier": "üst dilim"
+    },
+    {
+     "id": "token_need",
+     "name": "Token gerekli mi",
+     "value": 1.0,
+     "percentile": 0.7166,
+     "basis": "sector",
+     "display": "Zorunlu",
+     "tier": "üst dilim"
+    }
+   ]
   },
   {
    "id": "usage",
    "name": "Kullanım ve büyüme",
-   "score": 9.4,
+   "score": 9.6,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.4028,
+   "percentile": 0.4306,
    "tier": "orta dilim",
    "metrics": [
     {
      "id": "active_devs",
      "name": "Aktif geliştirici sayısı (90 gün)",
      "value": 4.0,
-     "percentile": 0.4717,
+     "percentile": 0.4784,
      "basis": "sector",
      "display": "4",
      "tier": "orta dilim"
@@ -130,14 +167,14 @@
    "score": 10.5,
    "has_data": true,
    "weight": 15,
-   "percentile": 0.5698,
+   "percentile": 0.5581,
    "tier": "orta dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 89.0,
-     "percentile": 0.2224,
+     "percentile": 0.2229,
      "basis": "sector",
      "display": "89",
      "tier": "alt dilim"
@@ -146,7 +183,7 @@
      "id": "spread",
      "name": "Alış-satış farkı",
      "value": 0.2797,
-     "percentile": 0.8015,
+     "percentile": 0.802,
      "basis": "sector",
      "display": "%0,28",
      "tier": "üst dilim"
@@ -155,7 +192,7 @@
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
      "value": 0.1667,
-     "percentile": 0.5522,
+     "percentile": 0.5517,
      "basis": "sector",
      "display": "%17",
      "tier": "orta dilim"
@@ -163,7 +200,20 @@
    ]
   }
  ],
- "reasons": [],
+ "reasons": [
+  {
+   "text": "Geri alım / yakım verisi artık mevcut.",
+   "part": "value_capture",
+   "delta": 5.71,
+   "label": "Geri alım / yakım verisi artık mevcut. (Değer yakalama +5,7)"
+  },
+  {
+   "text": "Son 12 ay içinde bir güvenlik ihlali (hack) yaşandı.",
+   "part": "penalty",
+   "delta": -5.0,
+   "label": "Son 12 ay içinde bir güvenlik ihlali (hack) yaşandı. (Uyarı −5,0)"
+  }
+ ],
  "history": [
   [
    "2026-10-23",
@@ -320,6 +370,10 @@
   [
    "2026-12-01",
    55.49
+  ],
+  [
+   "2026-12-02",
+   62.14
   ]
  ],
  "changes": [
@@ -373,6 +427,27 @@
      "label": "Şüpheli işlem çiftlerinin oranı arttı. (Likidite −2,4)"
     }
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "delta": 6.6,
+   "from": 55.5,
+   "to": 62.1,
+   "event": true,
+   "reasons": [
+    {
+     "text": "Geri alım / yakım verisi artık mevcut.",
+     "part": "value_capture",
+     "delta": 5.71,
+     "label": "Geri alım / yakım verisi artık mevcut. (Değer yakalama +5,7)"
+    },
+    {
+     "text": "Son 12 ay içinde bir güvenlik ihlali (hack) yaşandı.",
+     "part": "penalty",
+     "delta": -5.0,
+     "label": "Son 12 ay içinde bir güvenlik ihlali (hack) yaşandı. (Uyarı −5,0)"
+    }
+   ]
   }
  ],
  "events": [
@@ -389,11 +464,31 @@
      "label": "Aktif geliştirici sayısı sert biçimde arttı. (Kullanım +12,6)"
     }
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "delta": 6.6,
+   "from": 55.5,
+   "to": 62.1,
+   "reasons": [
+    {
+     "text": "Geri alım / yakım verisi artık mevcut.",
+     "part": "value_capture",
+     "delta": 5.71,
+     "label": "Geri alım / yakım verisi artık mevcut. (Değer yakalama +5,7)"
+    },
+    {
+     "text": "Son 12 ay içinde bir güvenlik ihlali (hack) yaşandı.",
+     "part": "penalty",
+     "delta": -5.0,
+     "label": "Son 12 ay içinde bir güvenlik ihlali (hack) yaşandı. (Uyarı −5,0)"
+    }
+   ]
   }
  ],
  "trend": {
-  "rank_now": 305,
-  "rank_start": 199,
+  "rank_now": 313,
+  "rank_start": 200,
   "score": 0,
   "rise": 0,
   "steady": 33,
@@ -420,7 +515,7 @@
   "supply_share": 0.0,
   "eligible": false,
   "window_days": 90,
-  "score_change": 9.9,
+  "score_change": 16.6,
   "double": false
  },
  "chain": {
@@ -444,48 +539,74 @@
  "hacks_12m": [],
  "defillama_url": null,
  "research": null,
- "token_utility": null,
- "usage_evidence": null,
- "allocation": null,
+ "token_utility": {
+  "level": "required",
+  "uses": [
+   "network_fees",
+   "stake_to_operate",
+   "governance",
+   "emission_rewards"
+  ],
+  "source": "https://cdn.xprnetwork.org/xprnetwork_whitepaper_v1_1.pdf",
+  "note": "Ağ kaynaklarının (RAM/CPU/NET) satın alımı ve blok üreticilerini oylayıp staking geliri elde etmek için XPR zorunludur.",
+  "researched_at": "2026-12-01"
+ },
+ "usage_evidence": {
+  "metric": "DeFi TVL",
+  "value": 36030000.0,
+  "unit": "USD",
+  "as_of": "2026-11-30",
+  "confirmed": true,
+  "source": "https://defillama.com/chain/xpr-network",
+  "note": "DefiLlama verilerine göre 30 Kasım 2026 itibarıyla XPR Network üzerinde kilitli toplam değer 36,03 milyon dolardır.",
+  "researched_at": "2026-12-01"
+ },
+ "allocation": {
+  "insiders": 0.12,
+  "vesting_end": "2021-04",
+  "source": "https://cdn.xprnetwork.org/xprnetwork_whitepaper_v1_1.pdf",
+  "note": "Başlangıç arzının %11'i kurucu ve çalışan hibelerine, %1'i erken dönem yatırımcılara 12 ay kilitli olarak verilmiştir.",
+  "researched_at": "2026-12-01"
+ },
  "value_transfer_pending": null,
  "usage_share": null,
  "last90": {
-  "end": "2026-12-01",
+  "end": "2026-12-02",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-01",
-   "2026-09-08",
-   "2026-09-15",
-   "2026-09-22",
-   "2026-09-29",
-   "2026-10-06",
-   "2026-10-13",
-   "2026-10-20",
-   "2026-10-27",
-   "2026-11-03",
-   "2026-11-10",
-   "2026-11-17",
-   "2026-11-24",
-   "2026-12-01"
+   "2026-09-02",
+   "2026-09-09",
+   "2026-09-16",
+   "2026-09-23",
+   "2026-09-30",
+   "2026-10-07",
+   "2026-10-14",
+   "2026-10-21",
+   "2026-10-28",
+   "2026-11-04",
+   "2026-11-11",
+   "2026-11-18",
+   "2026-11-25",
+   "2026-12-02"
   ],
   "supply_values": [
-   29421100000.0,
-   29430100000.0,
-   29785600000.0,
-   29814400000.0,
-   29885500000.0,
-   29937100000.0,
-   29971000000.0,
-   30242200000.0,
-   33613800000.0,
-   30342000000.0,
-   30386000000.0,
-   30472700000.0,
-   30506200000.0,
-   30543800000.0
+   29423200000.0,
+   29474500000.0,
+   29784900000.0,
+   29816500000.0,
+   29882100000.0,
+   29969200000.0,
+   29975600000.0,
+   30246400000.0,
+   33616600000.0,
+   30342100000.0,
+   30392800000.0,
+   30478300000.0,
+   30514500000.0,
+   30549700000.0
   ],
-  "supply_change": 0.0382,
+  "supply_change": 0.0383,
   "supply_days": 91
  },
  "exchanges": [
@@ -497,6 +618,7 @@
  "recorded": {
   "depth_2pct_usd": 13915.4,
   "major_volume_share": 0.5729,
-  "depth_to_mc": 0.000246
+  "depth_to_mc": 0.000254,
+  "insider_share": 0.12
  }
 }

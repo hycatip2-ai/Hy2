@@ -1,5 +1,5 @@
 {
- "rank": null,
+ "rank": 88,
  "slug": "xpin-network",
  "symbol": "XPIN",
  "name": "XPIN Network",
@@ -9,13 +9,13 @@
  "us_exchanges": [],
  "sector": "depin",
  "sector_name": "DePIN",
- "total": 36,
- "total_exact": 36.46,
+ "total": 45,
+ "total_exact": 45.09,
  "band": "Zayıf",
- "delta": -0.0,
+ "delta": 8.6,
  "confidence": {
-  "parts": 2,
-  "level": "Yetersiz"
+  "parts": 3,
+  "level": "Düşük"
  },
  "flags": [],
  "notes": [],
@@ -25,12 +25,10 @@
   "text": "Kontrat yeni token basamıyor ve sonradan değiştirilemiyor."
  },
  "revenue_unmeasured": true,
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "formula_version": "1.29.0",
- "eligible_for_top": false,
- "missing": [
-  "kullanım kanıtı"
- ],
+ "eligible_for_top": true,
+ "missing": [],
  "penalty": 0.0,
  "bonus": 0.0,
  "contract": {
@@ -61,7 +59,7 @@
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
      "value": 0.472549,
-     "percentile": 0.3994,
+     "percentile": 0.3983,
      "basis": "sector",
      "display": "%47",
      "tier": "orta dilim"
@@ -70,7 +68,7 @@
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
      "value": 2.116181,
-     "percentile": 0.4469,
+     "percentile": 0.4458,
      "basis": "sector",
      "display": "2,12×",
      "tier": "orta dilim"
@@ -78,8 +76,8 @@
     {
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
-     "value": 0.141166,
-     "percentile": 0.1455,
+     "value": 0.139529,
+     "percentile": 0.1465,
      "basis": "sector",
      "display": "+%14",
      "tier": "alt dilim"
@@ -89,12 +87,22 @@
   {
    "id": "value_capture",
    "name": "Değer yakalama",
-   "score": 7.0,
-   "has_data": false,
+   "score": 13.9,
+   "has_data": true,
    "weight": 25,
-   "percentile": null,
-   "tier": null,
-   "metrics": []
+   "percentile": 0.65,
+   "tier": "orta dilim",
+   "metrics": [
+    {
+     "id": "token_need",
+     "name": "Token gerekli mi",
+     "value": 1.0,
+     "percentile": 0.6954,
+     "basis": "sector",
+     "display": "Zorunlu",
+     "tier": "üst dilim"
+    }
+   ]
   },
   {
    "id": "usage",
@@ -112,14 +120,14 @@
    "score": 9.5,
    "has_data": true,
    "weight": 15,
-   "percentile": 0.4815,
+   "percentile": 0.4444,
    "tier": "orta dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 101.0,
-     "percentile": 0.2964,
+     "percentile": 0.2974,
      "basis": "sector",
      "display": "101",
      "tier": "alt dilim"
@@ -128,7 +136,7 @@
      "id": "spread",
      "name": "Alış-satış farkı",
      "value": 0.557,
-     "percentile": 0.3635,
+     "percentile": 0.3646,
      "basis": "sector",
      "display": "%0,56",
      "tier": "orta dilim"
@@ -137,7 +145,7 @@
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
      "value": 0.1,
-     "percentile": 0.7604,
+     "percentile": 0.7593,
      "basis": "sector",
      "display": "%10",
      "tier": "üst dilim"
@@ -145,7 +153,14 @@
    ]
   }
  ],
- "reasons": [],
+ "reasons": [
+  {
+   "text": "Token gerekli mi verisi artık mevcut.",
+   "part": "value_capture",
+   "delta": 8.63,
+   "label": "Token gerekli mi verisi artık mevcut. (Değer yakalama +8,6)"
+  }
+ ],
  "history": [
   [
    "2026-10-23",
@@ -302,6 +317,10 @@
   [
    "2026-12-01",
    36.46
+  ],
+  [
+   "2026-12-02",
+   45.09
   ]
  ],
  "changes": [
@@ -334,12 +353,42 @@
      "label": "Şüpheli işlem çiftlerinin oranı azaldı. (Likidite +2,2)"
     }
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "delta": 8.6,
+   "from": 36.5,
+   "to": 45.1,
+   "event": true,
+   "reasons": [
+    {
+     "text": "Token gerekli mi verisi artık mevcut.",
+     "part": "value_capture",
+     "delta": 8.63,
+     "label": "Token gerekli mi verisi artık mevcut. (Değer yakalama +8,6)"
+    }
+   ]
   }
  ],
- "events": [],
+ "events": [
+  {
+   "date": "2026-12-02",
+   "delta": 8.6,
+   "from": 36.5,
+   "to": 45.1,
+   "reasons": [
+    {
+     "text": "Token gerekli mi verisi artık mevcut.",
+     "part": "value_capture",
+     "delta": 8.63,
+     "label": "Token gerekli mi verisi artık mevcut. (Değer yakalama +8,6)"
+    }
+   ]
+  }
+ ],
  "trend": {
-  "rank_now": 428,
-  "rank_start": 411,
+  "rank_now": 422,
+  "rank_start": 390,
   "score": 0,
   "rise": 0,
   "steady": 42,
@@ -379,7 +428,7 @@
   "supply_share": 1.0,
   "eligible": false,
   "window_days": 90,
-  "score_change": 2.0,
+  "score_change": 10.6,
   "double": false
  },
  "chain": {
@@ -401,45 +450,72 @@
  "hacks_12m": [],
  "defillama_url": null,
  "research": null,
- "token_utility": null,
- "usage_evidence": null,
- "allocation": null,
+ "token_utility": {
+  "level": "required",
+  "uses": [
+   "stake_to_operate",
+   "service_payment",
+   "fee_discount",
+   "governance",
+   "emission_rewards"
+  ],
+  "source": "https://docs.xpin.network/token-use-cases",
+  "note": "Ağ düğümü olmak için stake etme zorunludur; ayrıca veri planı ödemeleri, indirimler ve yönetişimde kullanılır.",
+  "researched_at": "2026-12-01"
+ },
+ "usage_evidence": {
+  "metric": "cumulative eSIM orders",
+  "value": 600000.0,
+  "unit": "orders",
+  "as_of": "2026-08-31",
+  "confirmed": true,
+  "source": "https://www.rootdata.com/projects/detail/xpin%20network?k=MTQ5MjM%3D",
+  "note": "Ağustos 2026 itibarıyla XPIN Network kümülatif eSIM sipariş sayısının 600.000'i geçtiği bildirilmiştir.",
+  "researched_at": "2026-12-01"
+ },
+ "allocation": {
+  "insiders": 0.36,
+  "vesting_end": "2028-02",
+  "source": "https://docs.xpin.network/tokenomics",
+  "note": "Ekip ve danışmanlara yüzde 20, stratejik ortak ve yatırımcılara yüzde 16 ayrılmış olup ekip hak edişi Şubat 2028'de sona erer.",
+  "researched_at": "2026-12-01"
+ },
  "value_transfer_pending": null,
  "usage_share": null,
  "last90": {
-  "end": "2026-12-01",
+  "end": "2026-12-02",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-01",
-   "2026-09-08",
-   "2026-09-15",
-   "2026-09-22",
-   "2026-09-29",
-   "2026-10-06",
-   "2026-10-13",
-   "2026-10-20",
-   "2026-10-27",
-   "2026-11-03",
-   "2026-11-10",
-   "2026-11-17",
-   "2026-11-24",
-   "2026-12-01"
+   "2026-09-02",
+   "2026-09-09",
+   "2026-09-16",
+   "2026-09-23",
+   "2026-09-30",
+   "2026-10-07",
+   "2026-10-14",
+   "2026-10-21",
+   "2026-10-28",
+   "2026-11-04",
+   "2026-11-11",
+   "2026-11-18",
+   "2026-11-25",
+   "2026-12-02"
   ],
   "supply_values": [
    41348600000.0,
-   41607800000.0,
+   41627800000.0,
    41867000000.0,
    42146200000.0,
-   42146200000.0,
+   42405300000.0,
    42411300000.0,
    42676500000.0,
    43164900000.0,
-   43424000000.0,
+   43434000000.0,
    46195200000.0,
-   46464400000.0,
+   46474400000.0,
    46723600000.0,
-   46746600000.0,
+   46985800000.0,
    47254900000.0
   ],
   "supply_change": 0.1428,
@@ -455,6 +531,7 @@
   "depth_2pct_usd": 2933.63,
   "major_volume_share": 0.07,
   "holder_count": 69572,
-  "depth_to_mc": 9e-05
+  "depth_to_mc": 8.9e-05,
+  "insider_share": 0.36
  }
 }

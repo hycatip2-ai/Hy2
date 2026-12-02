@@ -1,0 +1,79 @@
+{
+ "slug": "brevis",
+ "schema": 2,
+ "name": "Brevis",
+ "symbol": "BREV",
+ "provider": "gemini",
+ "model": "gemini-3.8-flash",
+ "researched_at": "2026-12-02",
+ "fields": {
+  "supply_rule": {
+   "value": {
+    "minting": "none",
+    "annual_inflation": 0.0,
+    "max_annual_mint": null,
+    "upgradeable": false
+   },
+   "source": "https://brevis.network/whitepaper/micar.xhtml",
+   "note": "Toplam arz 1 milyar BREV ile sabittir; MiCAR belgesine göre arz ayarlama protokolü yoktur ve sözleşme yükseltilemez.",
+   "check": "sayfada coin adı geçiyor",
+   "cited": false
+  },
+  "buyback_burn": {
+   "value": 0.0,
+   "source": "https://brevis.network/whitepaper/micar.xhtml",
+   "note": "MiCAR teknik dokümanına göre protokolde herhangi bir değer koruma veya geri alım/yakım mekanizması bulunmamaktadır.",
+   "check": "sayfada coin adı geçiyor",
+   "cited": false
+  },
+  "token_utility": {
+   "value": {
+    "level": "required",
+    "uses": [
+     "service_payment",
+     "stake_to_operate",
+     "collateral",
+     "revenue_share",
+     "governance"
+    ]
+   },
+   "source": "https://brevis.network/whitepaper/micar.xhtml",
+   "note": "BREV, ProverNet üzerinde kanıt ücretlerinin ödenmesi, kanıtlayıcıların stake ve teminat gereksinimi ve yönetişim için zorunludur.",
+   "check": "sayfada coin adı geçiyor",
+   "cited": false
+  },
+  "allocation": {
+   "value": {
+    "insiders": 0.308,
+    "vesting_end": "2029-01"
+   },
+   "source": "https://brevis.network/whitepaper/provernet.pdf",
+   "note": "Arzın %20'si ekibe, %10,8'i tohum yatırımcılarına ayrılmıştır; 1 yıllık kilit sonrası 24 aylık doğrusal hakediş Ocak 2029'da biter.",
+   "check": "belge açıldı",
+   "cited": false
+  }
+ },
+ "dropped": [
+  {
+   "field": "investors",
+   "source": "https://blog.brevis.network/2024/11/11/seed-round-1200_720/",
+   "reason": "HTTP 404"
+  },
+  {
+   "field": "usage_evidence",
+   "source": "https://etherscan.io/token/0x086F405146Ce90135750Bbec9A063a8B20A8bfFb",
+   "reason": "site erişimi engelledi (HTTP 403)"
+  },
+  {
+   "field": "github",
+   "source": "https://provernet-docs.brevis.network/use-the-provernet/send-proof-requests",
+   "reason": "HTTP 404"
+  }
+ ],
+ "usage": {
+  "searches": 64,
+  "input_tokens": 10973,
+  "output_tokens": 1242,
+  "usd": 0.01289
+ }
+}

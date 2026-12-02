@@ -9,13 +9,13 @@
  "us_exchanges": [],
  "sector": "l1l2",
  "sector_name": "Katman 1/2",
- "total": 33,
- "total_exact": 32.7,
+ "total": 32,
+ "total_exact": 31.57,
  "band": "Zayıf",
- "delta": 0.1,
+ "delta": -1.1,
  "confidence": {
-  "parts": 3,
-  "level": "Düşük"
+  "parts": 4,
+  "level": "Orta"
  },
  "flags": [
   {
@@ -30,7 +30,7 @@
   "text": "Token desteklenmeyen bir zincirde (ya da asıl kontratı bulunamadı); arz yetkisi kontrol edilemedi. Kendin araştır."
  },
  "revenue_unmeasured": false,
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "formula_version": "1.29.0",
  "eligible_for_top": false,
  "missing": [
@@ -66,7 +66,7 @@
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
      "value": 0.098024,
-     "percentile": 0.0138,
+     "percentile": 0.0143,
      "basis": "sector",
      "display": "%9,8",
      "tier": "alt dilim"
@@ -75,7 +75,7 @@
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
      "value": 10.201583,
-     "percentile": 0.0138,
+     "percentile": 0.0143,
      "basis": "sector",
      "display": "10,2×",
      "tier": "alt dilim"
@@ -85,27 +85,37 @@
   {
    "id": "value_capture",
    "name": "Değer yakalama",
-   "score": 7.0,
-   "has_data": false,
+   "score": 5.3,
+   "has_data": true,
    "weight": 15,
-   "percentile": null,
-   "tier": null,
-   "metrics": []
+   "percentile": 0.2027,
+   "tier": "alt dilim",
+   "metrics": [
+    {
+     "id": "token_need",
+     "name": "Token gerekli mi",
+     "value": 0.5,
+     "percentile": 0.2637,
+     "basis": "sector",
+     "display": "Kısmen",
+     "tier": "alt dilim"
+    }
+   ]
   },
   {
    "id": "usage",
    "name": "Kullanım ve büyüme",
-   "score": 12.2,
+   "score": 12.3,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.6875,
+   "percentile": 0.7153,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "active_devs",
      "name": "Aktif geliştirici sayısı (90 gün)",
      "value": 6.0,
-     "percentile": 0.6105,
+     "percentile": 0.6167,
      "basis": "sector",
      "display": "6",
      "tier": "orta dilim"
@@ -118,14 +128,14 @@
    "score": 13.1,
    "has_data": true,
    "weight": 15,
-   "percentile": 0.8488,
+   "percentile": 0.8605,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 9.0,
-     "percentile": 0.015,
+     "percentile": 0.0145,
      "basis": "sector",
      "display": "9",
      "tier": "alt dilim"
@@ -133,10 +143,10 @@
     {
      "id": "spread",
      "name": "Alış-satış farkı",
-     "value": 0.0267,
+     "value": 0.0163,
      "percentile": 1.0,
      "basis": "sector",
-     "display": "%0,03",
+     "display": "%0,02",
      "tier": "üst dilim"
     },
     {
@@ -236,6 +246,10 @@
   [
    "2026-12-01",
    32.7
+  ],
+  [
+   "2026-12-02",
+   31.57
   ]
  ],
  "changes": [
@@ -286,24 +300,33 @@
  "hacks_12m": [],
  "defillama_url": null,
  "research": null,
- "token_utility": null,
+ "token_utility": {
+  "level": "partial",
+  "uses": [
+   "network_fees",
+   "emission_rewards"
+  ],
+  "source": "https://coinmarketcap.com/currencies/incentiv/",
+  "note": "Ağda gaz ücretleri desteklenen diğer tokenlarla da ödenebilir; CENT yerel gaz uzlaşması ve katkı ödülleri için kullanılır.",
+  "researched_at": "2026-12-01"
+ },
  "usage_evidence": null,
  "allocation": null,
  "value_transfer_pending": null,
  "usage_share": null,
  "last90": {
-  "end": "2026-12-01",
+  "end": "2026-12-02",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-10-13",
-   "2026-10-20",
-   "2026-10-27",
-   "2026-11-03",
-   "2026-11-10",
-   "2026-11-17",
-   "2026-11-24",
-   "2026-12-01"
+   "2026-10-14",
+   "2026-10-21",
+   "2026-10-28",
+   "2026-11-04",
+   "2026-11-11",
+   "2026-11-18",
+   "2026-11-25",
+   "2026-12-02"
   ],
   "supply_values": [
    9802400000.0,
@@ -325,8 +348,8 @@
  ],
  "delisted": [],
  "recorded": {
-  "depth_2pct_usd": 52151.18,
-  "major_volume_share": 0.9658,
-  "depth_to_mc": 0.00193
+  "depth_2pct_usd": 44239.89,
+  "major_volume_share": 0.9973,
+  "depth_to_mc": 0.00165
  }
 }

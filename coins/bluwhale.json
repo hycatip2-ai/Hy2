@@ -9,13 +9,13 @@
  "us_exchanges": [],
  "sector": "ai",
  "sector_name": "Yapay zekâ",
- "total": 34,
- "total_exact": 34.34,
+ "total": 38,
+ "total_exact": 38.5,
  "band": "Zayıf",
- "delta": 0.0,
+ "delta": 4.2,
  "confidence": {
-  "parts": 2,
-  "level": "Yetersiz"
+  "parts": 3,
+  "level": "Düşük"
  },
  "flags": [],
  "notes": [],
@@ -25,7 +25,7 @@
   "text": "Kontrat yeni token basamıyor ve sonradan değiştirilemiyor."
  },
  "revenue_unmeasured": true,
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "formula_version": "1.29.0",
  "eligible_for_top": false,
  "missing": [
@@ -51,17 +51,17 @@
   {
    "id": "supply",
    "name": "Arz baskısı",
-   "score": 4.8,
+   "score": 4.7,
    "has_data": true,
    "weight": 30,
-   "percentile": 0.0465,
+   "percentile": 0.0714,
    "tier": "alt dilim",
    "metrics": [
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
      "value": 0.1228,
-     "percentile": 0.0121,
+     "percentile": 0.0131,
      "basis": "sector",
      "display": "%12",
      "tier": "alt dilim"
@@ -70,7 +70,7 @@
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
      "value": 8.143322,
-     "percentile": 0.0121,
+     "percentile": 0.0131,
      "basis": "sector",
      "display": "8,14×",
      "tier": "alt dilim"
@@ -79,7 +79,7 @@
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
      "value": 0.0,
-     "percentile": 0.6929,
+     "percentile": 0.6837,
      "basis": "sector",
      "display": "%0",
      "tier": "üst dilim"
@@ -89,12 +89,22 @@
   {
    "id": "value_capture",
    "name": "Değer yakalama",
-   "score": 7.0,
-   "has_data": false,
+   "score": 15.5,
+   "has_data": true,
    "weight": 10,
-   "percentile": null,
-   "tier": null,
-   "metrics": []
+   "percentile": 0.8667,
+   "tier": "üst dilim",
+   "metrics": [
+    {
+     "id": "token_need",
+     "name": "Token gerekli mi",
+     "value": 1.0,
+     "percentile": 0.7757,
+     "basis": "sector",
+     "display": "Zorunlu",
+     "tier": "üst dilim"
+    }
+   ]
   },
   {
    "id": "usage",
@@ -109,17 +119,17 @@
   {
    "id": "liquidity",
    "name": "Likidite",
-   "score": 10.6,
+   "score": 10.5,
    "has_data": true,
    "weight": 15,
-   "percentile": 0.5349,
+   "percentile": 0.5476,
    "tier": "orta dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 183.0,
-     "percentile": 0.7669,
+     "percentile": 0.7632,
      "basis": "sector",
      "display": "183",
      "tier": "üst dilim"
@@ -128,7 +138,7 @@
      "id": "spread",
      "name": "Alış-satış farkı",
      "value": 0.2986,
-     "percentile": 0.7599,
+     "percentile": 0.7577,
      "basis": "sector",
      "display": "%0,30",
      "tier": "üst dilim"
@@ -137,7 +147,7 @@
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
      "value": 0.3889,
-     "percentile": 0.0565,
+     "percentile": 0.0574,
      "basis": "sector",
      "display": "%39",
      "tier": "alt dilim"
@@ -145,7 +155,14 @@
    ]
   }
  ],
- "reasons": [],
+ "reasons": [
+  {
+   "text": "Token gerekli mi verisi artık mevcut.",
+   "part": "value_capture",
+   "delta": 4.26,
+   "label": "Token gerekli mi verisi artık mevcut. (Değer yakalama +4,3)"
+  }
+ ],
  "history": [
   [
    "2026-10-23",
@@ -242,6 +259,10 @@
   [
    "2026-12-01",
    34.34
+  ],
+  [
+   "2026-12-02",
+   38.5
   ]
  ],
  "changes": [
@@ -274,6 +295,21 @@
      "label": "Arz artışı (90 gün) verisi artık mevcut. (Arz +5,7)"
     }
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "delta": 4.2,
+   "from": 34.3,
+   "to": 38.5,
+   "event": false,
+   "reasons": [
+    {
+     "text": "Token gerekli mi verisi artık mevcut.",
+     "part": "value_capture",
+     "delta": 4.26,
+     "label": "Token gerekli mi verisi artık mevcut. (Değer yakalama +4,3)"
+    }
+   ]
   }
  ],
  "events": [
@@ -293,8 +329,8 @@
   }
  ],
  "trend": {
-  "rank_now": 942,
-  "rank_start": 747,
+  "rank_now": 934,
+  "rank_start": 769,
   "score": 0,
   "rise": 0,
   "steady": 0,
@@ -308,7 +344,7 @@
   "supply_share": 0.0,
   "eligible": false,
   "window_days": 90,
-  "score_change": 2.1,
+  "score_change": 6.2,
   "double": false
  },
  "chain": {
@@ -322,37 +358,80 @@
   "closed": []
  },
  "funding_rounds": [],
- "investors": [],
- "investors_source": null,
- "angel_investors": [],
- "angel_investors_source": null,
+ "investors": [
+  "SBI",
+  "SBI Ven Capital",
+  "SBI Decima",
+  "Cardano",
+  "Momentum6",
+  "Primal Capital",
+  "NxGen",
+  "Ghaf Capital Partners",
+  "Spyre Capital",
+  "Baselayer Capital",
+  "Animoca",
+  "Gumi",
+  "MZ Crypto",
+  "Sygnum",
+  "Azimut"
+ ],
+ "investors_source": "https://www.thesaasnews.com/news/bluewhale-secures-7-million-in-seed-round/",
+ "angel_investors": [
+  "Haseeb Qureshi",
+  "Charles Huang",
+  "Jack McCauley"
+ ],
+ "angel_investors_source": "https://www.thesaasnews.com/news/bluewhale-secures-7-million-in-seed-round/",
  "angel_investors_estimated": false,
  "hacks_12m": [],
  "defillama_url": null,
- "research": null,
- "token_utility": null,
+ "research": {
+  "provider": "gemini",
+  "researched_at": "2026-12-01"
+ },
+ "token_utility": {
+  "level": "required",
+  "uses": [
+   "network_fees",
+   "service_payment",
+   "stake_to_operate",
+   "governance",
+   "emission_rewards"
+  ],
+  "source": "https://bluwhale.gitbook.io/bluwhaleai",
+  "note": "Master node çalıştırmak için BLUAI stake etmek zorunludur; token ayrıca gaz ücreti ve pazar yeri işlemleri için kullanılır.",
+  "researched_at": "2026-12-01"
+ },
  "usage_evidence": null,
- "allocation": null,
+ "allocation": {
+  "insiders": 0.42,
+  "vesting_end": "2029-10",
+  "source": "https://bluwhale.gitbook.io/bluwhaleai",
+  "note": "Ekip, danışman ve yatırımcılara toplam %42 pay ayrılmış olup hak ediş Ekim 2025 TGE'den 48 ay sonra tamamlanmaktadır.",
+  "researched_at": "2026-12-01"
+ },
  "value_transfer_pending": null,
  "usage_share": null,
  "last90": {
-  "end": "2026-12-01",
+  "end": "2026-12-02",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-01",
-   "2026-09-08",
-   "2026-09-15",
-   "2026-09-22",
-   "2026-09-29",
-   "2026-10-06",
-   "2026-10-13",
-   "2026-10-20",
-   "2026-10-27",
-   "2026-11-03",
-   "2026-12-01"
+   "2026-09-02",
+   "2026-09-09",
+   "2026-09-16",
+   "2026-09-23",
+   "2026-09-30",
+   "2026-10-07",
+   "2026-10-14",
+   "2026-10-21",
+   "2026-10-28",
+   "2026-11-04",
+   "2026-11-11",
+   "2026-12-02"
   ],
   "supply_values": [
+   1228000000.0,
    1228000000.0,
    1228000000.0,
    1228000000.0,
@@ -381,6 +460,7 @@
   "depth_2pct_usd": 12291.4,
   "major_volume_share": 0.0737,
   "holder_count": 43331,
-  "depth_to_mc": 0.001521
+  "depth_to_mc": 0.001488,
+  "insider_share": 0.42
  }
 }

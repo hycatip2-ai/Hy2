@@ -9,13 +9,13 @@
  "us_exchanges": [],
  "sector": "depin",
  "sector_name": "DePIN",
- "total": 37,
- "total_exact": 37.16,
+ "total": 34,
+ "total_exact": 33.57,
  "band": "Zayıf",
- "delta": -0.0,
+ "delta": -3.6,
  "confidence": {
-  "parts": 2,
-  "level": "Yetersiz"
+  "parts": 3,
+  "level": "Düşük"
  },
  "flags": [],
  "notes": [],
@@ -25,7 +25,7 @@
   "text": "Kontrat sonradan değiştirilebiliyor ama yetkili (okunamayan bir yetkili) görünmüyor; arz son bir yılda artmadı. Kendin araştır."
  },
  "revenue_unmeasured": true,
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "formula_version": "1.29.0",
  "eligible_for_top": false,
  "missing": [
@@ -62,7 +62,7 @@
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
      "value": 0.222357,
-     "percentile": 0.0546,
+     "percentile": 0.0557,
      "basis": "sector",
      "display": "%22",
      "tier": "alt dilim"
@@ -79,8 +79,8 @@
     {
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
-     "value": -0.032345,
-     "percentile": 0.9877,
+     "value": -0.031999,
+     "percentile": 0.9866,
      "basis": "sector",
      "display": "−%3,2",
      "tier": "üst dilim"
@@ -90,12 +90,22 @@
   {
    "id": "value_capture",
    "name": "Değer yakalama",
-   "score": 7.0,
-   "has_data": false,
+   "score": 4.2,
+   "has_data": true,
    "weight": 25,
-   "percentile": null,
-   "tier": null,
-   "metrics": []
+   "percentile": 0.125,
+   "tier": "alt dilim",
+   "metrics": [
+    {
+     "id": "token_need",
+     "name": "Token gerekli mi",
+     "value": 0.5,
+     "percentile": 0.212,
+     "basis": "sector",
+     "display": "Kısmen",
+     "tier": "alt dilim"
+    }
+   ]
   },
   {
    "id": "usage",
@@ -110,26 +120,26 @@
   {
    "id": "liquidity",
    "name": "Likidite",
-   "score": 9.4,
+   "score": 9.2,
    "has_data": true,
    "weight": 15,
-   "percentile": 0.4444,
+   "percentile": 0.3704,
    "tier": "orta dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
-     "value": 154.0,
-     "percentile": 0.5894,
+     "value": 155.0,
+     "percentile": 0.5812,
      "basis": "sector",
-     "display": "154",
+     "display": "155",
      "tier": "orta dilim"
     },
     {
      "id": "spread",
      "name": "Alış-satış farkı",
      "value": 0.3514,
-     "percentile": 0.7668,
+     "percentile": 0.7469,
      "basis": "sector",
      "display": "%0,35",
      "tier": "üst dilim"
@@ -146,7 +156,14 @@
    ]
   }
  ],
- "reasons": [],
+ "reasons": [
+  {
+   "text": "Token gerekli mi verisi artık mevcut.",
+   "part": "value_capture",
+   "delta": -3.45,
+   "label": "Token gerekli mi verisi artık mevcut. (Değer yakalama −3,5)"
+  }
+ ],
  "history": [
   [
    "2026-10-23",
@@ -299,6 +316,10 @@
   [
    "2026-12-01",
    37.16
+  ],
+  [
+   "2026-12-02",
+   33.57
   ]
  ],
  "changes": [
@@ -314,6 +335,21 @@
      "part": "supply",
      "delta": 5.99,
      "label": "Arz artışı (90 gün) verisi artık mevcut. (Arz +6,0)"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "delta": -3.6,
+   "from": 37.2,
+   "to": 33.6,
+   "event": false,
+   "reasons": [
+    {
+     "text": "Token gerekli mi verisi artık mevcut.",
+     "part": "value_capture",
+     "delta": -3.45,
+     "label": "Token gerekli mi verisi artık mevcut. (Değer yakalama −3,5)"
     }
    ]
   }
@@ -335,14 +371,14 @@
   }
  ],
  "trend": {
-  "rank_now": 614,
-  "rank_start": 642,
+  "rank_now": 674,
+  "rank_start": 657,
   "score": 18,
-  "rise": 11,
+  "rise": 12,
   "steady": 33,
   "calm": 0,
   "weeks_up": 4,
-  "weeks_down": 7,
+  "weeks_down": 6,
   "weeks_total": 12,
   "weekly": [
    -1,
@@ -353,7 +389,7 @@
    1,
    1,
    1,
-   -1,
+   0,
    -1,
    -1,
    -1
@@ -363,7 +399,7 @@
   "supply_share": 0.0,
   "eligible": false,
   "window_days": 90,
-  "score_change": 7.7,
+  "score_change": 4.2,
   "double": false
  },
  "chain": {
@@ -385,30 +421,47 @@
  "hacks_12m": [],
  "defillama_url": null,
  "research": null,
- "token_utility": null,
+ "token_utility": {
+  "level": "partial",
+  "uses": [
+   "service_payment",
+   "governance",
+   "revenue_share",
+   "emission_rewards"
+  ],
+  "source": "https://docs.janction.ai/token/tokenomics",
+  "note": "JCT pazar yeri ödemelerinde, yönetişimde, stake ile gelir paylaşımı ağırlığını artırmada ve ödüllerde kullanılır.",
+  "researched_at": "2026-12-01"
+ },
  "usage_evidence": null,
- "allocation": null,
+ "allocation": {
+  "insiders": 0.3501,
+  "vesting_end": "2030-05",
+  "source": "https://docs.janction.ai/token/tokenomics",
+  "note": "Ekip (%21,34), danışmanlar (%3,67) ve yatırımcılar (%10) toplam %35,01 paya sahip olup hak ediş Mayıs 2030'da biter.",
+  "researched_at": "2026-12-01"
+ },
  "value_transfer_pending": null,
  "usage_share": null,
  "last90": {
-  "end": "2026-12-01",
+  "end": "2026-12-02",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-01",
-   "2026-09-08",
-   "2026-09-15",
-   "2026-09-22",
-   "2026-09-29",
-   "2026-10-06",
-   "2026-10-13",
-   "2026-10-20",
-   "2026-10-27",
-   "2026-11-03",
-   "2026-11-10",
-   "2026-11-17",
-   "2026-11-24",
-   "2026-12-01"
+   "2026-09-02",
+   "2026-09-09",
+   "2026-09-16",
+   "2026-09-23",
+   "2026-09-30",
+   "2026-10-07",
+   "2026-10-14",
+   "2026-10-21",
+   "2026-10-28",
+   "2026-11-04",
+   "2026-11-11",
+   "2026-11-18",
+   "2026-11-25",
+   "2026-12-02"
   ],
   "supply_values": [
    11493700000.0,
@@ -421,7 +474,7 @@
    11493700000.0,
    10340000000.0,
    10340000000.0,
-   10340000000.0,
+   10339600000.0,
    10340000000.0,
    11117900000.0,
    11117900000.0
@@ -439,6 +492,7 @@
   "depth_2pct_usd": 20739.34,
   "major_volume_share": 0.412,
   "holder_count": 1102,
-  "depth_to_mc": 0.001089
+  "depth_to_mc": 0.001315,
+  "insider_share": 0.3501
  }
 }

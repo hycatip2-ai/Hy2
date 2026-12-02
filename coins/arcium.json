@@ -1,5 +1,5 @@
 {
- "rank": null,
+ "rank": 117,
  "slug": "arcium",
  "symbol": "ARX",
  "name": "Arcium",
@@ -11,13 +11,13 @@
  ],
  "sector": "privacy",
  "sector_name": "Gizlilik",
- "total": 26,
- "total_exact": 26.24,
+ "total": 30,
+ "total_exact": 30.37,
  "band": "Zayıf",
- "delta": -0.1,
+ "delta": 4.1,
  "confidence": {
-  "parts": 3,
-  "level": "Düşük"
+  "parts": 4,
+  "level": "Orta"
  },
  "flags": [
   {
@@ -32,12 +32,10 @@
   "text": "Kontrat yeni token basamıyor ve sonradan değiştirilemiyor."
  },
  "revenue_unmeasured": true,
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "formula_version": "1.29.0",
- "eligible_for_top": false,
- "missing": [
-  "kullanım kanıtı"
- ],
+ "eligible_for_top": true,
+ "missing": [],
  "penalty": 5.0,
  "bonus": 0.0,
  "contract": {
@@ -61,14 +59,14 @@
    "score": 5.4,
    "has_data": true,
    "weight": 30,
-   "percentile": 0.1825,
+   "percentile": 0.1864,
    "tier": "alt dilim",
    "metrics": [
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
      "value": 0.208831,
-     "percentile": 0.1157,
+     "percentile": 0.1183,
      "basis": "universe",
      "display": "%21",
      "tier": "alt dilim"
@@ -86,7 +84,7 @@
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
      "value": 0.0,
-     "percentile": 0.5711,
+     "percentile": 0.5696,
      "basis": "universe",
      "display": "%0",
      "tier": "orta dilim"
@@ -96,27 +94,37 @@
   {
    "id": "value_capture",
    "name": "Değer yakalama",
-   "score": 7.0,
-   "has_data": false,
+   "score": 15.5,
+   "has_data": true,
    "weight": 10,
-   "percentile": null,
-   "tier": null,
-   "metrics": []
+   "percentile": 0.8538,
+   "tier": "üst dilim",
+   "metrics": [
+    {
+     "id": "token_need",
+     "name": "Token gerekli mi",
+     "value": 1.0,
+     "percentile": 0.7754,
+     "basis": "universe",
+     "display": "Zorunlu",
+     "tier": "üst dilim"
+    }
+   ]
   },
   {
    "id": "usage",
    "name": "Kullanım ve büyüme",
-   "score": 3.2,
+   "score": 3.0,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.0996,
+   "percentile": 0.0959,
    "tier": "alt dilim",
    "metrics": [
     {
      "id": "active_devs",
      "name": "Aktif geliştirici sayısı (90 gün)",
      "value": 1.0,
-     "percentile": 0.1589,
+     "percentile": 0.1519,
      "basis": "universe",
      "display": "1",
      "tier": "alt dilim"
@@ -129,7 +137,7 @@
    "score": 10.4,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.5219,
+   "percentile": 0.527,
    "tier": "orta dilim",
    "metrics": [
     {
@@ -145,7 +153,7 @@
      "id": "spread",
      "name": "Alış-satış farkı",
      "value": 0.4046,
-     "percentile": 0.5785,
+     "percentile": 0.5864,
      "basis": "universe",
      "display": "%0,40",
      "tier": "orta dilim"
@@ -154,7 +162,7 @@
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
      "value": 0.1724,
-     "percentile": 0.4895,
+     "percentile": 0.4869,
      "basis": "universe",
      "display": "%17",
      "tier": "orta dilim"
@@ -163,7 +171,7 @@
      "id": "audits",
      "name": "Denetim sayısı",
      "value": 0.0,
-     "percentile": 0.2767,
+     "percentile": 0.2785,
      "basis": "universe",
      "display": "0",
      "tier": "alt dilim"
@@ -171,7 +179,14 @@
    ]
   }
  ],
- "reasons": [],
+ "reasons": [
+  {
+   "text": "Token gerekli mi verisi artık mevcut.",
+   "part": "value_capture",
+   "delta": 4.25,
+   "label": "Token gerekli mi verisi artık mevcut. (Değer yakalama +4,2)"
+  }
+ ],
  "history": [
   [
    "2026-10-23",
@@ -328,6 +343,10 @@
   [
    "2026-12-01",
    26.24
+  ],
+  [
+   "2026-12-02",
+   30.37
   ]
  ],
  "changes": [
@@ -360,6 +379,21 @@
      "label": "Arzın büyük kısmı az sayıda cüzdanda toplandı. (Uyarı −5,0)"
     }
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "delta": 4.1,
+   "from": 26.2,
+   "to": 30.4,
+   "event": false,
+   "reasons": [
+    {
+     "text": "Token gerekli mi verisi artık mevcut.",
+     "part": "value_capture",
+     "delta": 4.25,
+     "label": "Token gerekli mi verisi artık mevcut. (Değer yakalama +4,2)"
+    }
+   ]
   }
  ],
  "events": [
@@ -379,13 +413,13 @@
   }
  ],
  "trend": {
-  "rank_now": 383,
-  "rank_start": 553,
-  "score": 55,
+  "rank_now": 384,
+  "rank_start": 526,
+  "score": 58,
   "rise": 78,
-  "steady": 50,
+  "steady": 58,
   "calm": 18,
-  "weeks_up": 6,
+  "weeks_up": 7,
   "weeks_down": 5,
   "weeks_total": 12,
   "weekly": [
@@ -398,7 +432,7 @@
    -1,
    1,
    1,
-   0,
+   1,
    -1,
    -1
   ],
@@ -412,7 +446,7 @@
   "supply_share": 0.0,
   "eligible": false,
   "window_days": 90,
-  "score_change": 2.0,
+  "score_change": 6.1,
   "double": false
  },
  "chain": {
@@ -472,40 +506,67 @@
  "angel_investors": [
   "Anatoly Yakovenko",
   "Keone Hon",
-  "Mert Mumtaz",
-  "Santiago Roel Santos",
-  "Kenny Li",
-  "Lucas Bruder"
+  "Santiago R. Santos",
+  "Joe McCann",
+  "Jordi Alexander"
  ],
- "angel_investors_source": "https://defillama.com/protocol/arcium",
- "angel_investors_estimated": true,
+ "angel_investors_source": "https://incrypted.com/en/arcium-review/",
+ "angel_investors_estimated": false,
  "hacks_12m": [],
  "defillama_url": "https://defillama.com/protocol/arcium",
- "research": null,
- "token_utility": null,
- "usage_evidence": null,
- "allocation": null,
+ "research": {
+  "provider": "gemini",
+  "researched_at": "2026-12-01"
+ },
+ "token_utility": {
+  "level": "required",
+  "uses": [
+   "stake_to_operate",
+   "collateral",
+   "governance"
+  ],
+  "source": "https://www.arcium.com/tokenomics",
+  "note": "Düğüm operatörlerinin ağda hesaplama sunabilmesi için ARX teminatı (stake) zorunludur; token ayrıca yönetişimde kullanılır.",
+  "researched_at": "2026-12-01"
+ },
+ "usage_evidence": {
+  "metric": "confidential_computations",
+  "value": 1000000.0,
+  "unit": "computations",
+  "as_of": "2026-06-27",
+  "confirmed": true,
+  "source": "https://solanacompass.com/news/arcium-launches-blackthorn-encrypted-ai-inference-on-any-nvidia-gpu-via-mpc",
+  "note": "Arcium ana ağı Haziran 2026 itibarıyla 1 milyondan fazla gizli hesaplama gerçekleştirmiştir.",
+  "researched_at": "2026-12-01"
+ },
+ "allocation": {
+  "insiders": 0.5379,
+  "vesting_end": "2029-09",
+  "source": "https://app.tokenomics.com/tokenomics/arcium-elusiv/unlocks",
+  "note": "Erken destekçiler (%27.12), çekirdek katkıcılar (%21.07) ve melekler (%5.60) toplam %53.79 alır; hak edişleri Eylül 2029'da biter.",
+  "researched_at": "2026-12-01"
+ },
  "value_transfer_pending": null,
  "usage_share": null,
  "last90": {
-  "end": "2026-12-01",
+  "end": "2026-12-02",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-01",
-   "2026-09-08",
-   "2026-09-15",
-   "2026-09-22",
-   "2026-09-29",
-   "2026-10-06",
-   "2026-10-13",
-   "2026-10-20",
-   "2026-10-27",
-   "2026-11-03",
-   "2026-11-10",
-   "2026-11-17",
-   "2026-11-24",
-   "2026-12-01"
+   "2026-09-02",
+   "2026-09-09",
+   "2026-09-16",
+   "2026-09-23",
+   "2026-09-30",
+   "2026-10-07",
+   "2026-10-14",
+   "2026-10-21",
+   "2026-10-28",
+   "2026-11-04",
+   "2026-11-11",
+   "2026-11-18",
+   "2026-11-25",
+   "2026-12-02"
   ],
   "supply_values": [
    208831000.0,
@@ -538,6 +599,7 @@
  "recorded": {
   "depth_2pct_usd": 40327.99,
   "major_volume_share": 0.3948,
-  "depth_to_mc": 0.00106
+  "depth_to_mc": 0.001063,
+  "insider_share": 0.5379
  }
 }

@@ -12,9 +12,9 @@
  "sector": "l1l2",
  "sector_name": "Katman 1/2",
  "total": 53,
- "total_exact": 53.44,
+ "total_exact": 53.38,
  "band": "Orta",
- "delta": 0.3,
+ "delta": -0.1,
  "confidence": {
   "parts": 3,
   "level": "Düşük"
@@ -27,7 +27,7 @@
   "text": "Kendi blokzinciri: arzını ağın açık kuralı belirler; azami arzın tamamı çıkarıldı, arz artmaz."
  },
  "revenue_unmeasured": false,
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "formula_version": "1.29.0",
  "eligible_for_top": false,
  "missing": [
@@ -51,7 +51,7 @@
   {
    "id": "supply",
    "name": "Arz baskısı",
-   "score": 14.1,
+   "score": 13.9,
    "has_data": true,
    "weight": 25,
    "percentile": 0.8023,
@@ -60,8 +60,8 @@
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
-     "value": 0.984581,
-     "percentile": 0.7407,
+     "value": 0.984589,
+     "percentile": 0.7412,
      "basis": "sector",
      "display": "%98",
      "tier": "üst dilim"
@@ -69,8 +69,8 @@
     {
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
-     "value": 1.01566,
-     "percentile": 0.8056,
+     "value": 1.015652,
+     "percentile": 0.8066,
      "basis": "sector",
      "display": "1,02×",
      "tier": "üst dilim"
@@ -78,11 +78,20 @@
     {
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
-     "value": 0.00057,
-     "percentile": 0.5685,
+     "value": 0.000572,
+     "percentile": 0.5687,
      "basis": "sector",
      "display": "+%0,1",
      "tier": "orta dilim"
+    },
+    {
+     "id": "unlock_12m",
+     "name": "12 ay içindeki kilit açılışı",
+     "value": 0.0,
+     "percentile": 0.6704,
+     "basis": "sector",
+     "display": "%0",
+     "tier": "üst dilim"
     }
    ]
   },
@@ -99,7 +108,7 @@
   {
    "id": "usage",
    "name": "Kullanım ve büyüme",
-   "score": 11.0,
+   "score": 11.2,
    "has_data": true,
    "weight": 25,
    "percentile": 0.5903,
@@ -109,7 +118,7 @@
      "id": "active_devs",
      "name": "Aktif geliştirici sayısı (90 gün)",
      "value": 5.0,
-     "percentile": 0.5519,
+     "percentile": 0.5576,
      "basis": "sector",
      "display": "5",
      "tier": "orta dilim"
@@ -128,17 +137,17 @@
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
-     "value": 326.0,
+     "value": 328.0,
      "percentile": 0.9555,
      "basis": "sector",
-     "display": "326",
+     "display": "328",
      "tier": "üst dilim"
     },
     {
      "id": "spread",
      "name": "Alış-satış farkı",
      "value": 0.4777,
-     "percentile": 0.4753,
+     "percentile": 0.4758,
      "basis": "sector",
      "display": "%0,48",
      "tier": "orta dilim"
@@ -147,7 +156,7 @@
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
      "value": 0.1707,
-     "percentile": 0.5228,
+     "percentile": 0.5223,
      "basis": "sector",
      "display": "%17",
      "tier": "orta dilim"
@@ -248,6 +257,10 @@
   [
    "2026-12-01",
    53.44
+  ],
+  [
+   "2026-12-02",
+   53.38
   ]
  ],
  "changes": [
@@ -275,25 +288,25 @@
  ],
  "events": [],
  "trend": {
-  "rank_now": 188,
+  "rank_now": 183,
   "rank_start": 190,
   "score": 0,
   "rise": 0,
   "steady": 25,
   "calm": 0,
   "weeks_up": 3,
-  "weeks_down": 5,
+  "weeks_down": 7,
   "weeks_total": 12,
   "weekly": [
    1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
    0,
    -1,
    -1,
-   -1,
-   0,
-   -1,
-   -1,
-   0,
    1,
    1,
    0
@@ -303,7 +316,7 @@
   "supply_share": 0.0,
   "eligible": false,
   "window_days": 90,
-  "score_change": 3.0,
+  "score_change": 2.9,
   "double": false
  },
  "chain": null,
@@ -316,52 +329,79 @@
  "funding_rounds": [],
  "investors": [],
  "investors_source": null,
- "angel_investors": [],
- "angel_investors_source": null,
+ "angel_investors": [
+  "Anthony Di Iorio",
+  "Chen Weixing",
+  "Jeremy Gardner",
+  "David Lee Kuo Chuen",
+  "Bo Shen",
+  "Jehan Chu",
+  "Star Xu",
+  "Xiaolai Li"
+ ],
+ "angel_investors_source": "https://www.financemagnates.com/cryptocurrency/innovation/major-bitcoin-investors-back-new-blockchain-platform-qtum/",
  "angel_investors_estimated": false,
  "hacks_12m": [],
  "defillama_url": null,
- "research": null,
+ "research": {
+  "provider": "gemini",
+  "researched_at": "2026-12-01"
+ },
  "token_utility": null,
- "usage_evidence": null,
- "allocation": null,
+ "usage_evidence": {
+  "metric": "Global Nodes",
+  "value": 347.0,
+  "unit": "nodes",
+  "as_of": "2026-12-01",
+  "confirmed": true,
+  "source": "https://qtum.info/",
+  "note": "Resmi blok gezgini qtum.info verilerine göre 1 Aralık 2026 itibarıyla ağda 347 küresel aktif düğüm bulunmaktadır.",
+  "researched_at": "2026-12-01"
+ },
+ "allocation": {
+  "insiders": 0.2,
+  "vesting_end": "2021-09",
+  "source": "https://icodrops.com/qtum/",
+  "note": "İlk arzın %20'si kurucular, erken destekçiler ve ekibe ayrılmış; 4 yıllık kilit süresi 2021'de sona ermiştir.",
+  "researched_at": "2026-12-01"
+ },
  "value_transfer_pending": null,
  "usage_share": null,
  "last90": {
-  "end": "2026-12-01",
+  "end": "2026-12-02",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-01",
-   "2026-09-08",
-   "2026-09-15",
-   "2026-09-22",
-   "2026-09-29",
-   "2026-10-06",
-   "2026-10-13",
-   "2026-10-20",
-   "2026-10-27",
-   "2026-11-03",
-   "2026-11-10",
-   "2026-11-17",
-   "2026-11-24",
-   "2026-12-01"
+   "2026-09-02",
+   "2026-09-09",
+   "2026-09-16",
+   "2026-09-23",
+   "2026-09-30",
+   "2026-10-07",
+   "2026-10-14",
+   "2026-10-21",
+   "2026-10-28",
+   "2026-11-04",
+   "2026-11-11",
+   "2026-11-18",
+   "2026-11-25",
+   "2026-12-02"
   ],
   "supply_values": [
    106099000.0,
-   106103000.0,
-   106108000.0,
-   106113000.0,
+   106104000.0,
+   106109000.0,
+   106114000.0,
    106118000.0,
-   106122000.0,
-   106127000.0,
-   106132000.0,
-   106136000.0,
+   106123000.0,
+   106128000.0,
+   106133000.0,
+   106137000.0,
    106141000.0,
-   106145000.0,
-   106150000.0,
-   106155000.0,
-   106160000.0
+   106146000.0,
+   106151000.0,
+   106156000.0,
+   106161000.0
   ],
   "supply_change": 0.0006,
   "supply_days": 91
@@ -382,6 +422,7 @@
  "recorded": {
   "depth_2pct_usd": 117388.05,
   "major_volume_share": 0.2389,
-  "depth_to_mc": 0.00165
+  "depth_to_mc": 0.001642,
+  "insider_share": 0.2
  }
 }

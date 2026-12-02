@@ -9,13 +9,13 @@
  "us_exchanges": [],
  "sector": "other",
  "sector_name": "Diğer",
- "total": 38,
- "total_exact": 37.79,
+ "total": 39,
+ "total_exact": 38.97,
  "band": "Zayıf",
- "delta": 0.1,
+ "delta": 1.2,
  "confidence": {
-  "parts": 2,
-  "level": "Yetersiz"
+  "parts": 3,
+  "level": "Düşük"
  },
  "flags": [],
  "notes": [],
@@ -25,7 +25,7 @@
   "text": "Kontrat yeni token basamıyor ve sonradan değiştirilemiyor."
  },
  "revenue_unmeasured": true,
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "formula_version": "1.29.0",
  "eligible_for_top": false,
  "missing": [
@@ -54,14 +54,14 @@
    "score": 2.8,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.0238,
+   "percentile": 0.023,
    "tier": "alt dilim",
    "metrics": [
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
-     "value": 0.087258,
-     "percentile": 0.0318,
+     "value": 0.087285,
+     "percentile": 0.0408,
      "basis": "sector",
      "display": "%8,7",
      "tier": "alt dilim"
@@ -69,8 +69,8 @@
     {
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
-     "value": 11.460285,
-     "percentile": 0.0318,
+     "value": 11.456708,
+     "percentile": 0.0408,
      "basis": "sector",
      "display": "11,5×",
      "tier": "alt dilim"
@@ -78,8 +78,8 @@
     {
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
-     "value": 0.013947,
-     "percentile": 0.3523,
+     "value": 0.014104,
+     "percentile": 0.3415,
      "basis": "sector",
      "display": "+%1,4",
      "tier": "orta dilim"
@@ -89,12 +89,22 @@
   {
    "id": "value_capture",
    "name": "Değer yakalama",
-   "score": 7.0,
-   "has_data": false,
+   "score": 8.2,
+   "has_data": true,
    "weight": 20,
-   "percentile": null,
-   "tier": null,
-   "metrics": []
+   "percentile": 0.379,
+   "tier": "orta dilim",
+   "metrics": [
+    {
+     "id": "token_need",
+     "name": "Token gerekli mi",
+     "value": 0.5,
+     "percentile": 0.4077,
+     "basis": "sector",
+     "display": "Kısmen",
+     "tier": "orta dilim"
+    }
+   ]
   },
   {
    "id": "usage",
@@ -112,14 +122,14 @@
    "score": 14.0,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.9405,
+   "percentile": 0.9425,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 23.0,
-     "percentile": 0.2326,
+     "percentile": 0.2354,
      "basis": "sector",
      "display": "23",
      "tier": "alt dilim"
@@ -137,7 +147,7 @@
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
      "value": 0.0,
-     "percentile": 0.8706,
+     "percentile": 0.8649,
      "basis": "sector",
      "display": "%0",
      "tier": "üst dilim"
@@ -302,6 +312,10 @@
   [
    "2026-12-01",
    37.79
+  ],
+  [
+   "2026-12-02",
+   38.97
   ]
  ],
  "changes": [],
@@ -326,48 +340,59 @@
  "hacks_12m": [],
  "defillama_url": null,
  "research": null,
- "token_utility": null,
+ "token_utility": {
+  "level": "partial",
+  "uses": [
+   "network_fees",
+   "collateral",
+   "emission_rewards",
+   "governance"
+  ],
+  "source": "https://cryptoslate.com/coins/wefi/",
+  "note": "WFI; işlem ücretleri, borçlanma teminatı, staking ödülleri ve protokol yönetişiminde kullanılmaktadır.",
+  "researched_at": "2026-12-01"
+ },
  "usage_evidence": null,
  "allocation": null,
  "value_transfer_pending": null,
  "usage_share": null,
  "last90": {
-  "end": "2026-12-01",
+  "end": "2026-12-02",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-01",
-   "2026-09-08",
-   "2026-09-15",
-   "2026-09-22",
-   "2026-09-29",
-   "2026-10-06",
-   "2026-10-13",
-   "2026-10-20",
-   "2026-10-27",
-   "2026-11-03",
-   "2026-11-10",
-   "2026-11-17",
-   "2026-11-24",
-   "2026-12-01"
+   "2026-09-02",
+   "2026-09-09",
+   "2026-09-16",
+   "2026-09-23",
+   "2026-09-30",
+   "2026-10-07",
+   "2026-10-14",
+   "2026-10-21",
+   "2026-10-28",
+   "2026-11-04",
+   "2026-11-11",
+   "2026-11-18",
+   "2026-11-25",
+   "2026-12-02"
   ],
   "supply_values": [
-   86044400.0,
-   86146900.0,
-   86285000.0,
-   86389400.0,
-   86488900.0,
-   86608900.0,
-   86681700.0,
-   86749300.0,
-   86828100.0,
-   86920900.0,
-   86999700.0,
-   87065000.0,
-   87155400.0,
-   87257900.0
+   86063300.0,
+   86170200.0,
+   86303700.0,
+   86401800.0,
+   86513700.0,
+   86617700.0,
+   86696500.0,
+   86758800.0,
+   86843100.0,
+   86926100.0,
+   87007900.0,
+   87076500.0,
+   87165600.0,
+   87285100.0
   ],
-  "supply_change": 0.0141,
+  "supply_change": 0.0142,
   "supply_days": 91
  },
  "exchanges": [

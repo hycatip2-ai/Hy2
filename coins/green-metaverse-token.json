@@ -11,38 +11,33 @@
  ],
  "sector": "l1l2",
  "sector_name": "Katman 1/2",
- "total": 54,
- "total_exact": 54.05,
- "band": "Orta",
- "delta": -0.0,
+ "total": 43,
+ "total_exact": 43.06,
+ "band": "Zayıf",
+ "delta": -11.0,
  "confidence": {
   "parts": 3,
   "level": "Düşük"
  },
  "flags": [],
  "notes": [],
- "earns": {
-  "yield": null,
-  "revenue_90d": null,
-  "source": "research"
- },
+ "earns": null,
  "supply": {
-  "status": "unchecked",
-  "text": "Kaynaklı araştırma: yeni token basma ya da basım oranını değiştirme yetkisi bir grupta, kesin üst sınır belgelenmemiş. Kendin araştır.",
-  "source": "https://tokenomist.ai/stepn",
-  "researched_at": "2026-11-04"
+  "status": "ok",
+  "text": "Kaynaklı araştırma: kimse yeni token basamaz.",
+  "source": "https://whitepaper.stepn.com/other-modules/gmt-vesting-and-utility",
+  "researched_at": "2026-12-01"
  },
  "revenue_unmeasured": false,
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "formula_version": "1.29.0",
  "eligible_for_top": false,
  "missing": [
   "gelir",
-  "gelir trendi",
-  "arz kuralı"
+  "gelir trendi"
  ],
  "penalty": 0.0,
- "bonus": 5.0,
+ "bonus": 0.0,
  "contract": null,
  "parts": [
   {
@@ -58,7 +53,7 @@
   {
    "id": "supply",
    "name": "Arz baskısı",
-   "score": 12.2,
+   "score": 12.1,
    "has_data": true,
    "weight": 25,
    "percentile": 0.6163,
@@ -77,7 +72,7 @@
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
      "value": 1.630729,
-     "percentile": 0.4299,
+     "percentile": 0.4304,
      "basis": "sector",
      "display": "1,63×",
      "tier": "orta dilim"
@@ -86,7 +81,7 @@
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
      "value": -0.0,
-     "percentile": 0.9155,
+     "percentile": 0.9145,
      "basis": "sector",
      "display": "%0",
      "tier": "üst dilim"
@@ -95,8 +90,8 @@
      "id": "unlock_12m",
      "name": "12 ay içindeki kilit açılışı",
      "value": 0.0,
-     "percentile": 0.6791,
-     "basis": "universe",
+     "percentile": 0.6704,
+     "basis": "sector",
      "display": "%0",
      "tier": "üst dilim"
     }
@@ -105,29 +100,29 @@
   {
    "id": "value_capture",
    "name": "Değer yakalama",
-   "score": 14.6,
+   "score": 6.6,
    "has_data": true,
    "weight": 15,
-   "percentile": 0.8167,
-   "tier": "üst dilim",
+   "percentile": 0.2973,
+   "tier": "alt dilim",
    "metrics": [
     {
      "id": "buyback_burn",
      "name": "Geri alım / yakım",
-     "value": 1.0,
-     "percentile": 0.7634,
-     "basis": "universe",
-     "display": "Düzenli",
-     "tier": "üst dilim"
+     "value": 0.5,
+     "percentile": 0.4674,
+     "basis": "sector",
+     "display": "Kısmi",
+     "tier": "orta dilim"
     },
     {
      "id": "token_need",
      "name": "Token gerekli mi",
-     "value": 1.0,
-     "percentile": 0.7097,
+     "value": 0.5,
+     "percentile": 0.2637,
      "basis": "sector",
-     "display": "Zorunlu",
-     "tier": "üst dilim"
+     "display": "Kısmen",
+     "tier": "alt dilim"
     }
    ]
   },
@@ -147,7 +142,7 @@
    "score": 9.6,
    "has_data": true,
    "weight": 15,
-   "percentile": 0.4419,
+   "percentile": 0.4302,
    "tier": "orta dilim",
    "metrics": [
     {
@@ -163,7 +158,7 @@
      "id": "spread",
      "name": "Alış-satış farkı",
      "value": 0.5145,
-     "percentile": 0.4268,
+     "percentile": 0.4273,
      "basis": "sector",
      "display": "%0,51",
      "tier": "orta dilim"
@@ -181,7 +176,7 @@
      "id": "audits",
      "name": "Denetim sayısı",
      "value": 0.0,
-     "percentile": 0.3608,
+     "percentile": 0.3616,
      "basis": "sector",
      "display": "0",
      "tier": "orta dilim"
@@ -189,7 +184,20 @@
    ]
   }
  ],
- "reasons": [],
+ "reasons": [
+  {
+   "text": "Geri alım veya yakım programı durdu ya da zayıfladı.",
+   "part": "value_capture",
+   "delta": -5.94,
+   "label": "Geri alım veya yakım programı durdu ya da zayıfladı. (Değer yakalama −5,9)"
+  },
+  {
+   "text": "Token sahiplerine dönen gelir eşiğin altına indi (altın arma kalktı).",
+   "part": "bonus",
+   "delta": -5.0,
+   "label": "Token sahiplerine dönen gelir eşiğin altına indi (altın arma kalktı). (Altın arma −5,0)"
+  }
+ ],
  "history": [
   [
    "2026-10-23",
@@ -346,6 +354,10 @@
   [
    "2026-12-01",
    54.05
+  ],
+  [
+   "2026-12-02",
+   43.06
   ]
  ],
  "changes": [
@@ -384,6 +396,27 @@
      "label": "Token sahiplerine gerçek gelir dönmeye başladı (altın arma). (Altın arma +5,0)"
     }
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "delta": -11.0,
+   "from": 54.0,
+   "to": 43.1,
+   "event": true,
+   "reasons": [
+    {
+     "text": "Geri alım veya yakım programı durdu ya da zayıfladı.",
+     "part": "value_capture",
+     "delta": -5.94,
+     "label": "Geri alım veya yakım programı durdu ya da zayıfladı. (Değer yakalama −5,9)"
+    },
+    {
+     "text": "Token sahiplerine dönen gelir eşiğin altına indi (altın arma kalktı).",
+     "part": "bonus",
+     "delta": -5.0,
+     "label": "Token sahiplerine dönen gelir eşiğin altına indi (altın arma kalktı). (Altın arma −5,0)"
+    }
+   ]
   }
  ],
  "events": [
@@ -406,38 +439,58 @@
      "label": "Token sahiplerine gerçek gelir dönmeye başladı (altın arma). (Altın arma +5,0)"
     }
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "delta": -11.0,
+   "from": 54.0,
+   "to": 43.1,
+   "reasons": [
+    {
+     "text": "Geri alım veya yakım programı durdu ya da zayıfladı.",
+     "part": "value_capture",
+     "delta": -5.94,
+     "label": "Geri alım veya yakım programı durdu ya da zayıfladı. (Değer yakalama −5,9)"
+    },
+    {
+     "text": "Token sahiplerine dönen gelir eşiğin altına indi (altın arma kalktı).",
+     "part": "bonus",
+     "delta": -5.0,
+     "label": "Token sahiplerine dönen gelir eşiğin altına indi (altın arma kalktı). (Altın arma −5,0)"
+    }
+   ]
   }
  ],
  "trend": {
-  "rank_now": 664,
-  "rank_start": 607,
+  "rank_now": 669,
+  "rank_start": 602,
   "score": 0,
   "rise": 0,
-  "steady": 25,
+  "steady": 33,
   "calm": 0,
-  "weeks_up": 3,
-  "weeks_down": 7,
+  "weeks_up": 4,
+  "weeks_down": 5,
   "weeks_total": 12,
   "weekly": [
    -1,
    -1,
+   1,
    0,
    1,
+   -1,
+   -1,
+   0,
+   0,
    1,
    -1,
-   -1,
-   -1,
-   -1,
-   1,
-   -1,
-   0
+   1
   ],
   "labels": [],
   "trend": "falling",
   "supply_share": 0.0,
   "eligible": false,
   "window_days": 90,
-  "score_change": 11.8,
+  "score_change": 0.8,
   "double": false
  },
  "chain": null,
@@ -450,26 +503,28 @@
   "Binance"
  ],
  "investors_source": "https://www.findas.org/tokenomics-review/the-tokenomics-of-gmt",
- "angel_investors": [],
- "angel_investors_source": null,
+ "angel_investors": [
+  "Santiago R. Santos",
+  "Zhen Cao"
+ ],
+ "angel_investors_source": "https://coinstats.app/blog/how-to-buy-stepn/",
  "angel_investors_estimated": false,
  "hacks_12m": [],
  "defillama_url": "https://defillama.com/protocol/stepn",
  "research": {
-  "provider": "gemini-free",
-  "researched_at": "2026-11-04"
+  "provider": "gemini",
+  "researched_at": "2026-12-01"
  },
  "token_utility": {
-  "level": "required",
+  "level": "partial",
   "uses": [
-   "service_payment",
-   "burn_mint",
    "governance",
+   "service_payment",
    "emission_rewards"
   ],
-  "source": "https://www.findas.org/tokenomics-review/the-tokenomics-of-gmt",
-  "note": "GMT, uygulama içi seviye atlama, mintleme ve marketplace ödemeleri için zorunlu bir yardımcı tokendır.",
-  "researched_at": "2026-11-04"
+  "source": "https://whitepaper.stepn.com/other-modules/gmt-vesting-and-utility",
+  "note": "GMT; üst seviye spor ayakkabı yükseltmeleri, pazar yeri ödemeleri ve DAO yönetişimi için kullanılmaktadır.",
+  "researched_at": "2026-12-01"
  },
  "usage_evidence": {
   "metric": "FSL Mystery Boxes owners",
@@ -491,24 +546,24 @@
  "value_transfer_pending": null,
  "usage_share": null,
  "last90": {
-  "end": "2026-12-01",
+  "end": "2026-12-02",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-01",
-   "2026-09-08",
-   "2026-09-15",
-   "2026-09-22",
-   "2026-09-29",
-   "2026-10-06",
-   "2026-10-13",
-   "2026-10-20",
-   "2026-10-27",
-   "2026-11-03",
-   "2026-11-10",
-   "2026-11-17",
-   "2026-11-24",
-   "2026-12-01"
+   "2026-09-02",
+   "2026-09-09",
+   "2026-09-16",
+   "2026-09-23",
+   "2026-09-30",
+   "2026-10-07",
+   "2026-10-14",
+   "2026-10-21",
+   "2026-10-28",
+   "2026-11-04",
+   "2026-11-11",
+   "2026-11-18",
+   "2026-11-25",
+   "2026-12-02"
   ],
   "supply_values": [
    3111400000.0,
@@ -545,7 +600,7 @@
  "recorded": {
   "depth_2pct_usd": 97478.27,
   "major_volume_share": 0.0701,
-  "depth_to_mc": 0.005958,
+  "depth_to_mc": 0.006135,
   "insider_share": 0.33
  }
 }

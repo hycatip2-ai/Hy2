@@ -1,5 +1,5 @@
 {
- "rank": 1,
+ "rank": 7,
  "slug": "zano",
  "symbol": "ZANO",
  "name": "Zano",
@@ -9,15 +9,20 @@
  "us_exchanges": [],
  "sector": "privacy",
  "sector_name": "Gizlilik",
- "total": 74,
- "total_exact": 74.36,
- "band": "Güçlü",
- "delta": 0.1,
+ "total": 69,
+ "total_exact": 68.67,
+ "band": "Orta",
+ "delta": -5.7,
  "confidence": {
   "parts": 4,
   "level": "Orta"
  },
- "flags": [],
+ "flags": [
+  {
+   "id": "hack_12m",
+   "text": "Son 12 ay içinde bir güvenlik ihlali (hack) yaşandı."
+  }
+ ],
  "notes": [],
  "earns": {
   "yield": null,
@@ -29,11 +34,11 @@
   "text": "Kendi blokzinciri: arzını ağın açık kuralı belirler; arz yılda %2,2 artıyor (sınır %10)."
  },
  "revenue_unmeasured": true,
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "formula_version": "1.29.0",
  "eligible_for_top": true,
  "missing": [],
- "penalty": 0.0,
+ "penalty": 5.0,
  "bonus": 5.0,
  "contract": null,
  "parts": [
@@ -50,17 +55,17 @@
   {
    "id": "supply",
    "name": "Arz baskısı",
-   "score": 15.7,
+   "score": 15.1,
    "has_data": true,
    "weight": 30,
-   "percentile": 0.8766,
+   "percentile": 0.838,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
      "value": 1.0,
-     "percentile": 0.9165,
+     "percentile": 0.9177,
      "basis": "universe",
      "display": "%100",
      "tier": "üst dilim"
@@ -69,7 +74,7 @@
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
      "value": 1.0,
-     "percentile": 0.964,
+     "percentile": 0.9357,
      "basis": "universe",
      "display": "1,00×",
      "tier": "üst dilim"
@@ -77,28 +82,37 @@
     {
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
-     "value": 0.00545,
-     "percentile": 0.4711,
+     "value": 0.005497,
+     "percentile": 0.4672,
      "basis": "universe",
      "display": "+%0,5",
      "tier": "orta dilim"
+    },
+    {
+     "id": "unlock_12m",
+     "name": "12 ay içindeki kilit açılışı",
+     "value": 0.0,
+     "percentile": 0.6915,
+     "basis": "universe",
+     "display": "%0",
+     "tier": "üst dilim"
     }
    ]
   },
   {
    "id": "value_capture",
    "name": "Değer yakalama",
-   "score": 15.4,
+   "score": 15.3,
    "has_data": true,
    "weight": 10,
-   "percentile": 0.7832,
+   "percentile": 0.8008,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "buyback_burn",
      "name": "Geri alım / yakım",
      "value": 1.0,
-     "percentile": 0.7634,
+     "percentile": 0.7409,
      "basis": "universe",
      "display": "Düzenli",
      "tier": "üst dilim"
@@ -107,7 +121,7 @@
      "id": "token_need",
      "name": "Token gerekli mi",
      "value": 1.0,
-     "percentile": 0.777,
+     "percentile": 0.7754,
      "basis": "universe",
      "display": "Zorunlu",
      "tier": "üst dilim"
@@ -117,17 +131,17 @@
   {
    "id": "usage",
    "name": "Kullanım ve büyüme",
-   "score": 17.5,
+   "score": 17.7,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.9309,
+   "percentile": 0.9388,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "active_devs",
      "name": "Aktif geliştirici sayısı (90 gün)",
      "value": 11.0,
-     "percentile": 0.8762,
+     "percentile": 0.8855,
      "basis": "universe",
      "display": "11",
      "tier": "üst dilim"
@@ -137,17 +151,17 @@
   {
    "id": "liquidity",
    "name": "Likidite",
-   "score": 11.0,
+   "score": 11.1,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.6093,
+   "percentile": 0.6247,
    "tier": "orta dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 26.0,
-     "percentile": 0.1157,
+     "percentile": 0.1208,
      "basis": "universe",
      "display": "26",
      "tier": "alt dilim"
@@ -156,7 +170,7 @@
      "id": "spread",
      "name": "Alış-satış farkı",
      "value": 0.389,
-     "percentile": 0.5942,
+     "percentile": 0.6021,
      "basis": "universe",
      "display": "%0,39",
      "tier": "orta dilim"
@@ -173,7 +187,14 @@
    ]
   }
  ],
- "reasons": [],
+ "reasons": [
+  {
+   "text": "Son 12 ay içinde bir güvenlik ihlali (hack) yaşandı.",
+   "part": "penalty",
+   "delta": -5.0,
+   "label": "Son 12 ay içinde bir güvenlik ihlali (hack) yaşandı. (Uyarı −5,0)"
+  }
+ ],
  "history": [
   [
    "2026-10-23",
@@ -330,6 +351,10 @@
   [
    "2026-12-01",
    74.36
+  ],
+  [
+   "2026-12-02",
+   68.67
   ]
  ],
  "changes": [
@@ -404,6 +429,21 @@
      "label": "Şüpheli işlem çiftlerinin oranı azaldı. (Likidite +2,8)"
     }
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "delta": -5.7,
+   "from": 74.4,
+   "to": 68.7,
+   "event": true,
+   "reasons": [
+    {
+     "text": "Son 12 ay içinde bir güvenlik ihlali (hack) yaşandı.",
+     "part": "penalty",
+     "delta": -5.0,
+     "label": "Son 12 ay içinde bir güvenlik ihlali (hack) yaşandı. (Uyarı −5,0)"
+    }
+   ]
   }
  ],
  "events": [
@@ -440,16 +480,30 @@
      "label": "Geri alım / yakım verisi artık mevcut. (Değer yakalama +4,0)"
     }
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "delta": -5.7,
+   "from": 74.4,
+   "to": 68.7,
+   "reasons": [
+    {
+     "text": "Son 12 ay içinde bir güvenlik ihlali (hack) yaşandı.",
+     "part": "penalty",
+     "delta": -5.0,
+     "label": "Son 12 ay içinde bir güvenlik ihlali (hack) yaşandı. (Uyarı −5,0)"
+    }
+   ]
   }
  ],
  "trend": {
-  "rank_now": 316,
-  "rank_start": 245,
+  "rank_now": 330,
+  "rank_start": 246,
   "score": 0,
   "rise": 0,
-  "steady": 33,
+  "steady": 42,
   "calm": 0,
-  "weeks_up": 4,
+  "weeks_up": 5,
   "weeks_down": 7,
   "weeks_total": 12,
   "weekly": [
@@ -457,7 +511,7 @@
    1,
    -1,
    -1,
-   0,
+   1,
    -1,
    -1,
    -1,
@@ -471,7 +525,7 @@
   "supply_share": 0.0,
   "eligible": false,
   "window_days": 90,
-  "score_change": 21.2,
+  "score_change": 15.5,
   "double": false
  },
  "chain": null,
@@ -493,51 +547,61 @@
   "uses": [
    "network_fees",
    "stake_to_operate",
-   "emission_rewards"
+   "emission_rewards",
+   "governance"
   ],
   "source": "https://docs.zano.org/docs/learn/emission/",
-  "note": "Ağdaki işlem ücretleri ZANO ile ödenir ve ağ güvenliğini sağlamak için PoS staking yapılarak ödül kazanılır.",
-  "researched_at": "2026-11-08"
+  "note": "Ağ işlem ücretleri ZANO ile ödenir, PoS doğrulaması için stake edilir ve blok ödülleri alınır.",
+  "researched_at": "2026-12-01"
  },
- "usage_evidence": null,
+ "usage_evidence": {
+  "metric": "total_transactions",
+  "value": 6138130.0,
+  "unit": "transactions",
+  "as_of": "2026-12-01",
+  "confirmed": true,
+  "source": "https://explorer.zano.org/",
+  "note": "Zano blok gezgini verilerine göre ağda toplam 6.138.130 işlem kaydedilmiştir.",
+  "researched_at": "2026-12-01"
+ },
  "allocation": null,
  "value_transfer_pending": null,
  "usage_share": null,
  "last90": {
-  "end": "2026-12-01",
+  "end": "2026-12-02",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-01",
-   "2026-09-08",
-   "2026-09-15",
-   "2026-09-22",
-   "2026-09-29",
-   "2026-10-06",
-   "2026-10-13",
-   "2026-10-20",
-   "2026-10-27",
-   "2026-11-03",
-   "2026-11-10",
-   "2026-11-17",
-   "2026-11-24",
-   "2026-12-01"
+   "2026-09-02",
+   "2026-09-09",
+   "2026-09-16",
+   "2026-09-23",
+   "2026-09-30",
+   "2026-10-07",
+   "2026-10-14",
+   "2026-10-21",
+   "2026-10-28",
+   "2026-11-04",
+   "2026-11-11",
+   "2026-11-18",
+   "2026-11-25",
+   "2026-12-02"
   ],
   "supply_values": [
-   15439500.0,
-   15449300.0,
-   15459200.0,
-   15469200.0,
-   15435500.0,
-   15445400.0,
-   15455400.0,
-   15465300.0,
-   15474100.0,
-   15485200.0,
-   15494200.0,
-   15504200.0,
-   15514200.0,
-   15524600.0
+   15440800.0,
+   15450700.0,
+   15460600.0,
+   15470600.0,
+   15436800.0,
+   15446900.0,
+   15456800.0,
+   15466800.0,
+   15475500.0,
+   15485600.0,
+   15495500.0,
+   15505600.0,
+   15515600.0,
+   15526200.0
   ],
   "supply_change": 0.0055,
   "supply_days": 91

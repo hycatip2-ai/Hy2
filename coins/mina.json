@@ -11,13 +11,13 @@
  ],
  "sector": "l1l2",
  "sector_name": "Katman 1/2",
- "total": 58,
- "total_exact": 58.08,
+ "total": 61,
+ "total_exact": 60.83,
  "band": "Orta",
- "delta": 0.1,
+ "delta": 2.8,
  "confidence": {
-  "parts": 3,
-  "level": "Düşük"
+  "parts": 4,
+  "level": "Orta"
  },
  "flags": [],
  "notes": [],
@@ -27,7 +27,7 @@
   "text": "Kendi blokzinciri: arzını ağın açık kuralı belirler; arz yılda %3,3 artıyor (sınır %10)."
  },
  "revenue_unmeasured": false,
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "formula_version": "1.29.0",
  "eligible_for_top": false,
  "missing": [
@@ -51,17 +51,17 @@
   {
    "id": "supply",
    "name": "Arz baskısı",
-   "score": 14.9,
+   "score": 14.6,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.8721,
+   "percentile": 0.8605,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
      "value": 1.0,
-     "percentile": 0.9135,
+     "percentile": 0.9137,
      "basis": "sector",
      "display": "%100",
      "tier": "üst dilim"
@@ -70,7 +70,7 @@
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
      "value": 1.0,
-     "percentile": 0.9602,
+     "percentile": 0.9763,
      "basis": "sector",
      "display": "1,00×",
      "tier": "üst dilim"
@@ -78,38 +78,66 @@
     {
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
-     "value": 0.018632,
-     "percentile": 0.3583,
+     "value": 0.018428,
+     "percentile": 0.3581,
      "basis": "sector",
-     "display": "+%1,9",
+     "display": "+%1,8",
      "tier": "orta dilim"
+    },
+    {
+     "id": "unlock_12m",
+     "name": "12 ay içindeki kilit açılışı",
+     "value": 0.0,
+     "percentile": 0.6704,
+     "basis": "sector",
+     "display": "%0",
+     "tier": "üst dilim"
     }
    ]
   },
   {
    "id": "value_capture",
    "name": "Değer yakalama",
-   "score": 7.0,
-   "has_data": false,
+   "score": 10.9,
+   "has_data": true,
    "weight": 15,
-   "percentile": null,
-   "tier": null,
-   "metrics": []
+   "percentile": 0.5,
+   "tier": "orta dilim",
+   "metrics": [
+    {
+     "id": "buyback_burn",
+     "name": "Geri alım / yakım",
+     "value": 0.0,
+     "percentile": 0.2085,
+     "basis": "sector",
+     "display": "Yok",
+     "tier": "alt dilim"
+    },
+    {
+     "id": "token_need",
+     "name": "Token gerekli mi",
+     "value": 1.0,
+     "percentile": 0.7166,
+     "basis": "sector",
+     "display": "Zorunlu",
+     "tier": "üst dilim"
+    }
+   ]
   },
   {
    "id": "usage",
    "name": "Kullanım ve büyüme",
-   "score": 12.2,
+   "score": 12.3,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.6875,
+   "percentile": 0.7153,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "active_devs",
      "name": "Aktif geliştirici sayısı (90 gün)",
      "value": 6.0,
-     "percentile": 0.6105,
+     "percentile": 0.6167,
      "basis": "sector",
      "display": "6",
      "tier": "orta dilim"
@@ -137,7 +165,14 @@
    ]
   }
  ],
- "reasons": [],
+ "reasons": [
+  {
+   "text": "Geri alım / yakım verisi artık mevcut.",
+   "part": "value_capture",
+   "delta": 2.96,
+   "label": "Geri alım / yakım verisi artık mevcut. (Değer yakalama +3,0)"
+  }
+ ],
  "history": [
   [
    "2026-10-24",
@@ -290,6 +325,10 @@
   [
    "2026-12-01",
    58.08
+  ],
+  [
+   "2026-12-02",
+   60.83
   ]
  ],
  "changes": [
@@ -337,30 +376,45 @@
      "label": "Aktif geliştirici sayısı sert biçimde arttı. (Kullanım +3,1)"
     }
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "delta": 2.8,
+   "from": 58.1,
+   "to": 60.8,
+   "event": false,
+   "reasons": [
+    {
+     "text": "Geri alım / yakım verisi artık mevcut.",
+     "part": "value_capture",
+     "delta": 2.96,
+     "label": "Geri alım / yakım verisi artık mevcut. (Değer yakalama +3,0)"
+    }
+   ]
   }
  ],
  "events": [],
  "trend": {
-  "rank_now": 310,
-  "rank_start": 187,
+  "rank_now": 318,
+  "rank_start": 186,
   "score": 0,
   "rise": 0,
-  "steady": 25,
+  "steady": 33,
   "calm": 0,
-  "weeks_up": 3,
-  "weeks_down": 7,
+  "weeks_up": 4,
+  "weeks_down": 8,
   "weeks_total": 12,
   "weekly": [
    1,
    1,
    1,
-   0,
    -1,
    -1,
    -1,
    -1,
    -1,
-   0,
+   -1,
+   1,
    -1,
    -1
   ],
@@ -369,7 +423,7 @@
   "supply_share": 0.0,
   "eligible": false,
   "window_days": 90,
-  "score_change": -0.1,
+  "score_change": 2.7,
   "double": false
  },
  "chain": null,
@@ -384,38 +438,81 @@
   ]
  },
  "funding_rounds": [],
- "investors": [],
- "investors_source": null,
- "angel_investors": [],
- "angel_investors_source": null,
+ "investors": [
+  "FTX Ventures",
+  "Three Arrows Capital",
+  "Pantera Capital",
+  "Brevan Howard",
+  "Amber Group",
+  "Blockchain.com Ventures",
+  "Circle Ventures",
+  "Finality Capital Partners",
+  "Polychain Capital",
+  "Paradigm",
+  "Coinbase Ventures"
+ ],
+ "investors_source": "https://minaprotocol.com/blog/92m-raise-for-mina-ecosystem-and-zk-smart-contracts",
+ "angel_investors": [
+  "Alan Howard",
+  "Naval Ravikant"
+ ],
+ "angel_investors_source": "https://minaprotocol.com/blog/92m-raise-for-mina-ecosystem-and-zk-smart-contracts",
  "angel_investors_estimated": false,
  "hacks_12m": [],
  "defillama_url": null,
- "research": null,
- "token_utility": null,
- "usage_evidence": null,
- "allocation": null,
+ "research": {
+  "provider": "gemini",
+  "researched_at": "2026-12-01"
+ },
+ "token_utility": {
+  "level": "required",
+  "uses": [
+   "network_fees",
+   "stake_to_operate",
+   "service_payment"
+  ],
+  "source": "https://minaprotocol.com/blog/mina-token-distribution-and-supply",
+  "note": "MINA; işlem ücretleri, blok üreticisi olarak konsensüse katılma/stake ve Snarketplace pazarında kanıt satın alma için zorunludur.",
+  "researched_at": "2026-12-01"
+ },
+ "usage_evidence": {
+  "metric": "block_height",
+  "value": 568061.0,
+  "unit": "blocks",
+  "as_of": "2026-11-01",
+  "confirmed": true,
+  "source": "https://o1-labs.github.io/mina-explorer/",
+  "note": "o1Labs tarafından geliştirilen Mina Explorer verilerine göre 1 Kasım 2026'da blok yüksekliği 568.061'e ulaşmıştır.",
+  "researched_at": "2026-12-01"
+ },
+ "allocation": {
+  "insiders": 0.441,
+  "vesting_end": "2025-03",
+  "source": "https://minaprotocol.com/blog/mina-token-distribution-and-supply",
+  "note": "İlk arzın %20,5'i destekçilere, %23,6'sı çekirdek ekibe ayrılmıştır; 4 yıllık hak ediş Mart 2025'te tamamlanmıştır.",
+  "researched_at": "2026-12-01"
+ },
  "value_transfer_pending": null,
  "usage_share": null,
  "last90": {
-  "end": "2026-12-01",
+  "end": "2026-12-02",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-01",
-   "2026-09-08",
-   "2026-09-15",
-   "2026-09-22",
-   "2026-09-29",
-   "2026-10-06",
-   "2026-10-13",
-   "2026-10-20",
-   "2026-10-27",
-   "2026-11-03",
-   "2026-11-10",
-   "2026-11-17",
-   "2026-11-24",
-   "2026-12-01"
+   "2026-09-02",
+   "2026-09-09",
+   "2026-09-16",
+   "2026-09-23",
+   "2026-09-30",
+   "2026-10-07",
+   "2026-10-14",
+   "2026-10-21",
+   "2026-10-28",
+   "2026-11-04",
+   "2026-11-11",
+   "2026-11-18",
+   "2026-11-25",
+   "2026-12-02"
   ],
   "supply_values": [
    1287250000.0,
@@ -427,10 +524,10 @@
    1287250000.0,
    1287250000.0,
    1287250000.0,
-   1308950000.0,
-   1309760000.0,
-   1310530000.0,
-   1311210000.0,
+   1308960000.0,
+   1309770000.0,
+   1310540000.0,
+   1311440000.0,
    1311500000.0
   ],
   "supply_change": 0.0188,
@@ -449,5 +546,7 @@
   "Kraken"
  ],
  "delisted": [],
- "recorded": null
+ "recorded": {
+  "insider_share": 0.441
+ }
 }

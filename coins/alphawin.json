@@ -9,13 +9,13 @@
  "us_exchanges": [],
  "sector": "other",
  "sector_name": "Diğer",
- "total": 23,
- "total_exact": 23.1,
+ "total": 33,
+ "total_exact": 33.07,
  "band": "Zayıf",
- "delta": 0.0,
+ "delta": 10.0,
  "confidence": {
-  "parts": 2,
-  "level": "Yetersiz"
+  "parts": 3,
+  "level": "Düşük"
  },
  "flags": [
   {
@@ -30,7 +30,7 @@
   "text": "Kontrat yeni token basamıyor ve sonradan değiştirilemiyor."
  },
  "revenue_unmeasured": true,
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "formula_version": "1.29.0",
  "eligible_for_top": false,
  "missing": [
@@ -57,7 +57,7 @@
   {
    "id": "supply",
    "name": "Arz baskısı",
-   "score": 1.1,
+   "score": 1.2,
    "has_data": true,
    "weight": 20,
    "percentile": 0.0,
@@ -67,7 +67,7 @@
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
      "value": 0.1,
-     "percentile": 0.0536,
+     "percentile": 0.0619,
      "basis": "sector",
      "display": "%10",
      "tier": "alt dilim"
@@ -76,7 +76,7 @@
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
      "value": 10.0,
-     "percentile": 0.0536,
+     "percentile": 0.0619,
      "basis": "sector",
      "display": "10,0×",
      "tier": "alt dilim"
@@ -86,12 +86,22 @@
   {
    "id": "value_capture",
    "name": "Değer yakalama",
-   "score": 7.0,
-   "has_data": false,
+   "score": 16.8,
+   "has_data": true,
    "weight": 20,
-   "percentile": null,
-   "tier": null,
-   "metrics": []
+   "percentile": 0.9435,
+   "tier": "üst dilim",
+   "metrics": [
+    {
+     "id": "token_need",
+     "name": "Token gerekli mi",
+     "value": 1.0,
+     "percentile": 0.8422,
+     "basis": "sector",
+     "display": "Zorunlu",
+     "tier": "üst dilim"
+    }
+   ]
   },
   {
    "id": "usage",
@@ -109,7 +119,7 @@
    "score": 6.0,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.131,
+   "percentile": 0.1264,
    "tier": "alt dilim",
    "metrics": [
     {
@@ -125,7 +135,7 @@
      "id": "spread",
      "name": "Alış-satış farkı",
      "value": 3.9175,
-     "percentile": 0.0337,
+     "percentile": 0.0328,
      "basis": "sector",
      "display": "%3,9",
      "tier": "alt dilim"
@@ -134,7 +144,7 @@
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
      "value": 0.0,
-     "percentile": 0.8706,
+     "percentile": 0.8649,
      "basis": "sector",
      "display": "%0",
      "tier": "üst dilim"
@@ -142,7 +152,14 @@
    ]
   }
  ],
- "reasons": [],
+ "reasons": [
+  {
+   "text": "Token gerekli mi verisi artık mevcut.",
+   "part": "value_capture",
+   "delta": 9.84,
+   "label": "Token gerekli mi verisi artık mevcut. (Değer yakalama +9,8)"
+  }
+ ],
  "history": [
   [
    "2026-10-23",
@@ -299,6 +316,10 @@
   [
    "2026-12-01",
    23.1
+  ],
+  [
+   "2026-12-02",
+   33.07
   ]
  ],
  "changes": [
@@ -331,6 +352,21 @@
      "label": "Arzın büyük kısmı az sayıda cüzdanda toplandı. (Uyarı −5,0)"
     }
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "delta": 10.0,
+   "from": 23.1,
+   "to": 33.1,
+   "event": true,
+   "reasons": [
+    {
+     "text": "Token gerekli mi verisi artık mevcut.",
+     "part": "value_capture",
+     "delta": 9.84,
+     "label": "Token gerekli mi verisi artık mevcut. (Değer yakalama +9,8)"
+    }
+   ]
   }
  ],
  "events": [
@@ -345,6 +381,20 @@
      "part": "liquidity",
      "delta": 6.18,
      "label": "Alış-satış farkı verisi artık mevcut. (Likidite +6,2)"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "delta": 10.0,
+   "from": 23.1,
+   "to": 33.1,
+   "reasons": [
+    {
+     "text": "Token gerekli mi verisi artık mevcut.",
+     "part": "value_capture",
+     "delta": 9.84,
+     "label": "Token gerekli mi verisi artık mevcut. (Değer yakalama +9,8)"
     }
    ]
   }
@@ -369,23 +419,38 @@
  "hacks_12m": [],
  "defillama_url": null,
  "research": null,
- "token_utility": null,
+ "token_utility": {
+  "level": "required",
+  "uses": [
+   "stake_to_operate",
+   "emission_rewards"
+  ],
+  "source": "https://alphawin.org/",
+  "note": "Tahmin modelleri sunmak için AWIN stake edilmesi zorunludur; başarılı tahminler getiri ödülü kazanırken başarısızlar cezalandırılır.",
+  "researched_at": "2026-12-01"
+ },
  "usage_evidence": null,
- "allocation": null,
+ "allocation": {
+  "insiders": 0.2,
+  "vesting_end": null,
+  "source": "https://coinmarketcap.com/currencies/alphawin/",
+  "note": "CoinMarketCap verilerine göre 100 milyonluk toplam arzın %20'si (20.000.000 AWIN) ekip ve danışmanlara ayrılmıştır.",
+  "researched_at": "2026-12-01"
+ },
  "value_transfer_pending": null,
  "usage_share": null,
  "last90": {
-  "end": "2026-12-01",
+  "end": "2026-12-02",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-10-20",
-   "2026-10-27",
-   "2026-11-03",
-   "2026-11-10",
-   "2026-11-17",
-   "2026-11-24",
-   "2026-12-01"
+   "2026-10-21",
+   "2026-10-28",
+   "2026-11-04",
+   "2026-11-11",
+   "2026-11-18",
+   "2026-11-25",
+   "2026-12-02"
   ],
   "supply_values": [
    10000000.0,
@@ -403,6 +468,7 @@
  "delisted": [],
  "recorded": {
   "major_volume_share": 0.0,
-  "holder_count": 1
+  "holder_count": 1,
+  "insider_share": 0.2
  }
 }

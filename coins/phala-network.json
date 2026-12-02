@@ -1,5 +1,5 @@
 {
- "rank": 56,
+ "rank": 36,
  "slug": "phala-network",
  "symbol": "PHA",
  "name": "Phala Network",
@@ -9,13 +9,13 @@
  "us_exchanges": [],
  "sector": "depin",
  "sector_name": "DePIN",
- "total": 50,
- "total_exact": 50.44,
+ "total": 55,
+ "total_exact": 55.26,
  "band": "Orta",
- "delta": -4.8,
+ "delta": 4.8,
  "confidence": {
-  "parts": 3,
-  "level": "Düşük"
+  "parts": 4,
+  "level": "Orta"
  },
  "flags": [],
  "notes": [],
@@ -25,7 +25,7 @@
   "text": "Kendi blokzinciri: arzını ağın açık kuralı belirler; arz son bir yılda artmadı."
  },
  "revenue_unmeasured": true,
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "formula_version": "1.29.0",
  "eligible_for_top": true,
  "missing": [],
@@ -46,7 +46,7 @@
   {
    "id": "supply",
    "name": "Arz baskısı",
-   "score": 12.8,
+   "score": 13.1,
    "has_data": true,
    "weight": 20,
    "percentile": 0.7037,
@@ -55,8 +55,8 @@
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
-     "value": 0.869578,
-     "percentile": 0.7159,
+     "value": 0.869637,
+     "percentile": 0.717,
      "basis": "sector",
      "display": "%87",
      "tier": "üst dilim"
@@ -64,8 +64,8 @@
     {
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
-     "value": 1.149983,
-     "percentile": 0.7774,
+     "value": 1.149905,
+     "percentile": 0.7795,
      "basis": "sector",
      "display": "1,15×",
      "tier": "üst dilim"
@@ -73,28 +73,56 @@
     {
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
-     "value": 0.034214,
-     "percentile": 0.4227,
+     "value": 0.033905,
+     "percentile": 0.4235,
      "basis": "sector",
      "display": "+%3,4",
      "tier": "orta dilim"
+    },
+    {
+     "id": "unlock_12m",
+     "name": "12 ay içindeki kilit açılışı",
+     "value": 0.0,
+     "percentile": 0.6915,
+     "basis": "universe",
+     "display": "%0",
+     "tier": "üst dilim"
     }
    ]
   },
   {
    "id": "value_capture",
    "name": "Değer yakalama",
-   "score": 7.0,
-   "has_data": false,
+   "score": 10.6,
+   "has_data": true,
    "weight": 25,
-   "percentile": null,
-   "tier": null,
-   "metrics": []
+   "percentile": 0.325,
+   "tier": "alt dilim",
+   "metrics": [
+    {
+     "id": "buyback_burn",
+     "name": "Geri alım / yakım",
+     "value": 0.0,
+     "percentile": 0.1955,
+     "basis": "universe",
+     "display": "Yok",
+     "tier": "alt dilim"
+    },
+    {
+     "id": "token_need",
+     "name": "Token gerekli mi",
+     "value": 1.0,
+     "percentile": 0.6954,
+     "basis": "sector",
+     "display": "Zorunlu",
+     "tier": "üst dilim"
+    }
+   ]
   },
   {
    "id": "usage",
    "name": "Kullanım ve büyüme",
-   "score": 13.6,
+   "score": 13.7,
    "has_data": true,
    "weight": 20,
    "percentile": 0.6944,
@@ -104,7 +132,7 @@
      "id": "active_devs",
      "name": "Aktif geliştirici sayısı (90 gün)",
      "value": 6.0,
-     "percentile": 0.6822,
+     "percentile": 0.6858,
      "basis": "sector",
      "display": "6",
      "tier": "üst dilim"
@@ -133,7 +161,7 @@
      "id": "spread",
      "name": "Alış-satış farkı",
      "value": 1.0615,
-     "percentile": 0.1164,
+     "percentile": 0.1175,
      "basis": "sector",
      "display": "%1,1",
      "tier": "alt dilim"
@@ -142,7 +170,7 @@
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
      "value": 0.1087,
-     "percentile": 0.7172,
+     "percentile": 0.7161,
      "basis": "sector",
      "display": "%11",
      "tier": "üst dilim"
@@ -152,10 +180,10 @@
  ],
  "reasons": [
   {
-   "text": "Kod deposundaki çalışma son 3 ayda belirgin biçimde azaldı.",
-   "part": "usage",
-   "delta": -4.8,
-   "label": "Kod deposundaki çalışma son 3 ayda belirgin biçimde azaldı. (Kullanım −4,8)"
+   "text": "Geri alım / yakım verisi artık mevcut.",
+   "part": "value_capture",
+   "delta": 4.47,
+   "label": "Geri alım / yakım verisi artık mevcut. (Değer yakalama +4,5)"
   }
  ],
  "history": [
@@ -314,6 +342,10 @@
   [
    "2026-12-01",
    50.44
+  ],
+  [
+   "2026-12-02",
+   55.26
   ]
  ],
  "changes": [
@@ -412,18 +444,33 @@
      "label": "Kod deposundaki çalışma son 3 ayda belirgin biçimde azaldı. (Kullanım −4,8)"
     }
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "delta": 4.8,
+   "from": 50.4,
+   "to": 55.3,
+   "event": false,
+   "reasons": [
+    {
+     "text": "Geri alım / yakım verisi artık mevcut.",
+     "part": "value_capture",
+     "delta": 4.47,
+     "label": "Geri alım / yakım verisi artık mevcut. (Değer yakalama +4,5)"
+    }
+   ]
   }
  ],
  "events": [],
  "trend": {
-  "rank_now": 504,
-  "rank_start": 645,
-  "score": 46,
-  "rise": 76,
+  "rank_now": 514,
+  "rank_start": 638,
+  "score": 45,
+  "rise": 74,
   "steady": 42,
   "calm": 0,
   "weeks_up": 5,
-  "weeks_down": 5,
+  "weeks_down": 6,
   "weeks_total": 12,
   "weekly": [
    1,
@@ -431,11 +478,11 @@
    1,
    1,
    -1,
-   -1,
    0,
    -1,
    -1,
-   0,
+   -1,
+   -1,
    -1,
    1
   ],
@@ -453,7 +500,7 @@
   "supply_share": 0.08,
   "eligible": false,
   "window_days": 90,
-  "score_change": -6.4,
+  "score_change": -1.6,
   "double": false
  },
  "chain": {
@@ -469,56 +516,82 @@
   "closed": []
  },
  "funding_rounds": [],
- "investors": [],
- "investors_source": null,
+ "investors": [
+  "Candaq Group",
+  "IOSG Ventures",
+  "SNZ Holding",
+  "Waterdrip Capital",
+  "Incuba Alpha Group"
+ ],
+ "investors_source": "https://defillama.com/universal-token-rating/token/pha",
  "angel_investors": [],
  "angel_investors_source": null,
  "angel_investors_estimated": false,
  "hacks_12m": [],
  "defillama_url": null,
- "research": null,
- "token_utility": null,
+ "research": {
+  "provider": "gemini-free",
+  "researched_at": "2026-12-01"
+ },
+ "token_utility": {
+  "level": "required",
+  "uses": [
+   "governance",
+   "stake_to_operate",
+   "collateral",
+   "emission_rewards"
+  ],
+  "source": "https://docs.phala.com/network/compute-providers/introduction",
+  "note": "Token yönetişim, GPU madenciliği için teminat ve staking süreçlerinde zorunludur.",
+  "researched_at": "2026-12-01"
+ },
  "usage_evidence": null,
- "allocation": null,
+ "allocation": {
+  "insiders": 0.2,
+  "vesting_end": "2022-12",
+  "source": "https://defillama.com/universal-token-rating/token/pha",
+  "note": "Ekip (%5) ve yatırımcılar (%15) toplam %20'lik bir paya sahiptir ve hak edişleri 2022'de bitmiştir.",
+  "researched_at": "2026-12-01"
+ },
  "value_transfer_pending": null,
  "usage_share": null,
  "last90": {
-  "end": "2026-12-01",
+  "end": "2026-12-02",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-01",
-   "2026-09-08",
-   "2026-09-15",
-   "2026-09-22",
-   "2026-09-29",
-   "2026-10-06",
-   "2026-10-13",
-   "2026-10-20",
-   "2026-10-27",
-   "2026-11-03",
-   "2026-11-10",
-   "2026-11-17",
-   "2026-11-24",
-   "2026-12-01"
+   "2026-09-02",
+   "2026-09-09",
+   "2026-09-16",
+   "2026-09-23",
+   "2026-09-30",
+   "2026-10-07",
+   "2026-10-14",
+   "2026-10-21",
+   "2026-10-28",
+   "2026-11-04",
+   "2026-11-11",
+   "2026-11-18",
+   "2026-11-25",
+   "2026-12-02"
   ],
   "supply_values": [
    840496000.0,
    840496000.0,
    840496000.0,
-   840496000.0,
-   857191000.0,
-   857527000.0,
-   857864000.0,
-   858200000.0,
-   858495000.0,
-   858922000.0,
-   868552000.0,
-   868890000.0,
-   869230000.0,
-   869578000.0
+   848892000.0,
+   857239000.0,
+   857575000.0,
+   857912000.0,
+   858248000.0,
+   858545000.0,
+   858932000.0,
+   868598000.0,
+   868937000.0,
+   869275000.0,
+   869637000.0
   ],
-  "supply_change": 0.0346,
+  "supply_change": 0.0347,
   "supply_days": 91
  },
  "exchanges": [
@@ -535,6 +608,7 @@
  "recorded": {
   "depth_2pct_usd": 287219.44,
   "major_volume_share": 0.0646,
-  "depth_to_mc": 0.011242
+  "depth_to_mc": 0.011587,
+  "insider_share": 0.2
  }
 }

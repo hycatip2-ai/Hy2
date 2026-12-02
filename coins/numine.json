@@ -9,13 +9,13 @@
  "us_exchanges": [],
  "sector": "other",
  "sector_name": "Diğer",
- "total": 35,
- "total_exact": 35.45,
+ "total": 37,
+ "total_exact": 36.58,
  "band": "Zayıf",
- "delta": 0.1,
+ "delta": 1.1,
  "confidence": {
-  "parts": 2,
-  "level": "Yetersiz"
+  "parts": 3,
+  "level": "Düşük"
  },
  "flags": [],
  "notes": [],
@@ -25,7 +25,7 @@
   "text": "Kontrat yeni token basamıyor ve sonradan değiştirilemiyor."
  },
  "revenue_unmeasured": true,
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "formula_version": "1.29.0",
  "eligible_for_top": false,
  "missing": [
@@ -51,17 +51,17 @@
   {
    "id": "supply",
    "name": "Arz baskısı",
-   "score": 5.3,
+   "score": 5.2,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.2024,
+   "percentile": 0.1954,
    "tier": "alt dilim",
    "metrics": [
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
-     "value": 0.415822,
-     "percentile": 0.3056,
+     "value": 0.417055,
+     "percentile": 0.2965,
      "basis": "sector",
      "display": "%42",
      "tier": "alt dilim"
@@ -69,8 +69,8 @@
     {
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
-     "value": 2.404875,
-     "percentile": 0.3162,
+     "value": 2.397766,
+     "percentile": 0.3068,
      "basis": "sector",
      "display": "2,40×",
      "tier": "alt dilim"
@@ -78,10 +78,10 @@
     {
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
-     "value": 0.085747,
-     "percentile": 0.1764,
+     "value": 0.087923,
+     "percentile": 0.1708,
      "basis": "sector",
-     "display": "+%8,6",
+     "display": "+%8,8",
      "tier": "alt dilim"
     }
    ]
@@ -89,12 +89,22 @@
   {
    "id": "value_capture",
    "name": "Değer yakalama",
-   "score": 7.0,
-   "has_data": false,
+   "score": 8.2,
+   "has_data": true,
    "weight": 20,
-   "percentile": null,
-   "tier": null,
-   "metrics": []
+   "percentile": 0.379,
+   "tier": "orta dilim",
+   "metrics": [
+    {
+     "id": "token_need",
+     "name": "Token gerekli mi",
+     "value": 0.5,
+     "percentile": 0.4077,
+     "basis": "sector",
+     "display": "Kısmen",
+     "tier": "orta dilim"
+    }
+   ]
   },
   {
    "id": "usage",
@@ -109,17 +119,17 @@
   {
    "id": "liquidity",
    "name": "Likidite",
-   "score": 9.1,
+   "score": 9.3,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.4345,
+   "percentile": 0.4368,
    "tier": "orta dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 35.0,
-     "percentile": 0.3093,
+     "percentile": 0.3297,
      "basis": "sector",
      "display": "35",
      "tier": "alt dilim"
@@ -128,7 +138,7 @@
      "id": "spread",
      "name": "Alış-satış farkı",
      "value": 0.7915,
-     "percentile": 0.1899,
+     "percentile": 0.1945,
      "basis": "sector",
      "display": "%0,79",
      "tier": "alt dilim"
@@ -137,7 +147,7 @@
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
      "value": 0.0,
-     "percentile": 0.8706,
+     "percentile": 0.8649,
      "basis": "sector",
      "display": "%0",
      "tier": "üst dilim"
@@ -302,6 +312,10 @@
   [
    "2026-12-01",
    35.45
+  ],
+  [
+   "2026-12-02",
+   36.58
   ]
  ],
  "changes": [
@@ -423,44 +437,65 @@
   "closed": []
  },
  "funding_rounds": [],
- "investors": [],
- "investors_source": null,
+ "investors": [
+  "Wizgate"
+ ],
+ "investors_source": "https://numine.io/",
  "angel_investors": [],
  "angel_investors_source": null,
  "angel_investors_estimated": false,
  "hacks_12m": [],
  "defillama_url": null,
- "research": null,
- "token_utility": null,
+ "research": {
+  "provider": "gemini",
+  "researched_at": "2026-12-01"
+ },
+ "token_utility": {
+  "level": "partial",
+  "uses": [
+   "governance",
+   "service_payment",
+   "emission_rewards"
+  ],
+  "source": "https://docs.numine.io/numine-token/token-information",
+  "note": "NUMI ekosistem içi ödemeler, yönetişim ve katılım ödülleri için kullanılır, ürün kullanımı zorunlu kılınmamıştır.",
+  "researched_at": "2026-12-01"
+ },
  "usage_evidence": null,
- "allocation": null,
+ "allocation": {
+  "insiders": 0.46,
+  "vesting_end": "2030-03",
+  "source": "https://docs.numine.io/numine-token/token-information",
+  "note": "Yatırımcılar, ekip ve danışmanlar arzın %46'sına sahiptir ve danışman vesting süreci Mart 2030'da biter.",
+  "researched_at": "2026-12-01"
+ },
  "value_transfer_pending": null,
  "usage_share": null,
  "last90": {
-  "end": "2026-12-01",
+  "end": "2026-12-02",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-15",
-   "2026-10-20",
-   "2026-10-27",
-   "2026-11-03",
-   "2026-11-10",
-   "2026-11-17",
-   "2026-11-24",
-   "2026-12-01"
+   "2026-09-16",
+   "2026-09-23",
+   "2026-10-28",
+   "2026-11-04",
+   "2026-11-11",
+   "2026-11-18",
+   "2026-11-25",
+   "2026-12-02"
   ],
   "supply_values": [
-   383261000.0,
-   394573000.0,
+   383305000.0,
+   383420000.0,
    394755000.0,
    404230000.0,
    404791000.0,
-   406288000.0,
+   406301000.0,
    406868000.0,
-   415822000.0
+   417055000.0
   ],
-  "supply_change": 0.085,
+  "supply_change": 0.0881,
   "supply_days": 77
  },
  "exchanges": [
@@ -472,6 +507,7 @@
   "depth_2pct_usd": 10329.22,
   "major_volume_share": 0.5763,
   "holder_count": 5316,
-  "depth_to_mc": 0.001154
+  "depth_to_mc": 0.001173,
+  "insider_share": 0.46
  }
 }

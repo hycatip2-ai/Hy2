@@ -1,5 +1,5 @@
 {
- "rank": null,
+ "rank": 93,
  "slug": "superwalk",
  "symbol": "GRND",
  "name": "SuperWalk",
@@ -9,32 +9,34 @@
  "us_exchanges": [],
  "sector": "other",
  "sector_name": "Diğer",
- "total": 49,
- "total_exact": 49.26,
+ "total": 44,
+ "total_exact": 43.54,
  "band": "Zayıf",
- "delta": 0.0,
+ "delta": -5.7,
  "confidence": {
   "parts": 3,
   "level": "Düşük"
  },
  "flags": [],
  "notes": [],
- "earns": null,
+ "earns": {
+  "yield": null,
+  "revenue_90d": null,
+  "source": "research"
+ },
  "supply": {
   "status": "ok",
-  "text": "Kaynaklı araştırma: arzı ağın açık kuralı belirler; arz artmıyor.",
+  "text": "Kaynaklı araştırma: kimse yeni token basamaz.",
   "source": "https://docs.superwalk.io/english/tokenomics/usdgrnd-governance-token",
-  "researched_at": "2026-11-20"
+  "researched_at": "2026-12-01"
  },
  "revenue_unmeasured": true,
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "formula_version": "1.29.0",
- "eligible_for_top": false,
- "missing": [
-  "kullanım kanıtı"
- ],
+ "eligible_for_top": true,
+ "missing": [],
  "penalty": 0.0,
- "bonus": 0.0,
+ "bonus": 5.0,
  "contract": null,
  "parts": [
   {
@@ -50,17 +52,17 @@
   {
    "id": "supply",
    "name": "Arz baskısı",
-   "score": 12.6,
+   "score": 10.7,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.7143,
-   "tier": "üst dilim",
+   "percentile": 0.5057,
+   "tier": "orta dilim",
    "metrics": [
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
      "value": 0.791582,
-     "percentile": 0.6298,
+     "percentile": 0.6313,
      "basis": "sector",
      "display": "%79",
      "tier": "orta dilim"
@@ -69,7 +71,7 @@
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
      "value": 1.263293,
-     "percentile": 0.6737,
+     "percentile": 0.6838,
      "basis": "sector",
      "display": "1,26×",
      "tier": "üst dilim"
@@ -78,39 +80,48 @@
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
      "value": 0.0,
-     "percentile": 0.5918,
+     "percentile": 0.5936,
      "basis": "sector",
      "display": "%0",
      "tier": "orta dilim"
+    },
+    {
+     "id": "unlock_12m",
+     "name": "12 ay içindeki kilit açılışı",
+     "value": 0.1328,
+     "percentile": 0.2221,
+     "basis": "sector",
+     "display": "%13",
+     "tier": "alt dilim"
     }
    ]
   },
   {
    "id": "value_capture",
    "name": "Değer yakalama",
-   "score": 14.4,
+   "score": 5.7,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.75,
-   "tier": "üst dilim",
+   "percentile": 0.0887,
+   "tier": "alt dilim",
    "metrics": [
     {
      "id": "buyback_burn",
      "name": "Geri alım / yakım",
-     "value": 0.5,
-     "percentile": 0.4821,
+     "value": 1.0,
+     "percentile": 0.7217,
      "basis": "sector",
-     "display": "Kısmi",
-     "tier": "orta dilim"
+     "display": "Düzenli",
+     "tier": "üst dilim"
     },
     {
      "id": "token_need",
      "name": "Token gerekli mi",
-     "value": 1.0,
-     "percentile": 0.8429,
+     "value": 0.0,
+     "percentile": 0.0656,
      "basis": "sector",
-     "display": "Zorunlu",
-     "tier": "üst dilim"
+     "display": "Gerekli değil",
+     "tier": "alt dilim"
     }
    ]
   },
@@ -130,14 +141,14 @@
    "score": 8.2,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.2976,
+   "percentile": 0.2989,
    "tier": "alt dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 22.0,
-     "percentile": 0.2222,
+     "percentile": 0.2253,
      "basis": "sector",
      "display": "22",
      "tier": "alt dilim"
@@ -146,7 +157,7 @@
      "id": "spread",
      "name": "Alış-satış farkı",
      "value": 0.948,
-     "percentile": 0.1337,
+     "percentile": 0.1399,
      "basis": "sector",
      "display": "%0,95",
      "tier": "alt dilim"
@@ -155,7 +166,7 @@
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
      "value": 0.0,
-     "percentile": 0.8706,
+     "percentile": 0.8649,
      "basis": "sector",
      "display": "%0",
      "tier": "üst dilim"
@@ -163,7 +174,20 @@
    ]
   }
  ],
- "reasons": [],
+ "reasons": [
+  {
+   "text": "Yeni kaynaklı araştırmaya göre token, ürünü kullanmak için daha az gerekli.",
+   "part": "value_capture",
+   "delta": -8.76,
+   "label": "Yeni kaynaklı araştırmaya göre token, ürünü kullanmak için daha az gerekli. (Değer yakalama −8,8)"
+  },
+  {
+   "text": "Token sahiplerine gerçek gelir dönmeye başladı (altın arma).",
+   "part": "bonus",
+   "delta": 5.0,
+   "label": "Token sahiplerine gerçek gelir dönmeye başladı (altın arma). (Altın arma +5,0)"
+  }
+ ],
  "history": [
   [
    "2026-11-20",
@@ -212,6 +236,10 @@
   [
    "2026-12-01",
    49.26
+  ],
+  [
+   "2026-12-02",
+   43.54
   ]
  ],
  "changes": [
@@ -244,6 +272,27 @@
      "label": "Borsalardaki alış-satış farkı açıldı. (Likidite −5,5)"
     }
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "delta": -5.7,
+   "from": 49.3,
+   "to": 43.5,
+   "event": true,
+   "reasons": [
+    {
+     "text": "Yeni kaynaklı araştırmaya göre token, ürünü kullanmak için daha az gerekli.",
+     "part": "value_capture",
+     "delta": -8.76,
+     "label": "Yeni kaynaklı araştırmaya göre token, ürünü kullanmak için daha az gerekli. (Değer yakalama −8,8)"
+    },
+    {
+     "text": "Token sahiplerine gerçek gelir dönmeye başladı (altın arma).",
+     "part": "bonus",
+     "delta": 5.0,
+     "label": "Token sahiplerine gerçek gelir dönmeye başladı (altın arma). (Altın arma +5,0)"
+    }
+   ]
   }
  ],
  "events": [
@@ -274,6 +323,26 @@
      "label": "Borsalardaki alış-satış farkı açıldı. (Likidite −5,5)"
     }
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "delta": -5.7,
+   "from": 49.3,
+   "to": 43.5,
+   "reasons": [
+    {
+     "text": "Yeni kaynaklı araştırmaya göre token, ürünü kullanmak için daha az gerekli.",
+     "part": "value_capture",
+     "delta": -8.76,
+     "label": "Yeni kaynaklı araştırmaya göre token, ürünü kullanmak için daha az gerekli. (Değer yakalama −8,8)"
+    },
+    {
+     "text": "Token sahiplerine gerçek gelir dönmeye başladı (altın arma).",
+     "part": "bonus",
+     "delta": 5.0,
+     "label": "Token sahiplerine gerçek gelir dönmeye başladı (altın arma). (Altın arma +5,0)"
+    }
+   ]
   }
  ],
  "trend": null,
@@ -283,50 +352,78 @@
   "closed": []
  },
  "funding_rounds": [],
- "investors": [],
- "investors_source": null,
+ "investors": [
+  "ONE Corp",
+  "NAVER Z",
+  "KREAM",
+  "Springcamp",
+  "GBV Capital",
+  "HG Ventures",
+  "Krust Universe",
+  "Altos Ventures",
+  "Hyperithm",
+  "Vestigium"
+ ],
+ "investors_source": "https://superwalk.io/",
  "angel_investors": [],
  "angel_investors_source": null,
  "angel_investors_estimated": false,
  "hacks_12m": [],
  "defillama_url": null,
- "research": null,
+ "research": {
+  "provider": "gemini",
+  "researched_at": "2026-12-01"
+ },
  "token_utility": {
-  "level": "required",
+  "level": "none",
   "uses": [
    "governance",
    "emission_rewards"
   ],
   "source": "https://docs.superwalk.io/english/tokenomics/usdgrnd-governance-token",
-  "note": "GRND tokeni yönetişim, topluluk operasyonları ve oyun içi NFT etkileşimleri için gereklidir.",
-  "researched_at": "2026-11-20"
+  "note": "GRND yönetişim ve xGRND üzerinden stake ödülleri için kullanılır; uygulama kullanımı için zorunlu değildir.",
+  "researched_at": "2026-12-01"
  },
- "usage_evidence": null,
+ "usage_evidence": {
+  "metric": "monthly active users",
+  "value": 100000.0,
+  "unit": "users",
+  "as_of": "2026-11-19",
+  "confirmed": true,
+  "source": "https://www.digitaltoday.co.kr/en/view/128044/one-corp-invests-3-billion-won-in-superwalk-operator-to-pursue-everburn-token-burn-policy",
+  "note": "SuperWalk uygulamasının 100.000'in üzerinde aylık aktif kullanıcısı olduğu resmi ortaklık raporunda teyit edilmiştir.",
+  "researched_at": "2026-12-01"
+ },
  "allocation": {
-  "insiders": 0.2,
-  "vesting_end": "2028-09",
-  "source": "https://app.tokenomics.com/tokenomics/superwalk",
-  "note": "İçeriden öğrenenler (takım ve danışmanlar) toplam arzın %20'sini oluşturmaktadır.",
-  "researched_at": "2026-11-20"
+  "insiders": 0.258,
+  "vesting_end": "2025-09",
+  "source": "https://docs.superwalk.io/english/tokenomics/usdgrnd-governance-token",
+  "note": "Ekip (%15), danışmanlar (%5) ve özel satış (%5,8) için ayrılan toplam %25,8'lik payın hak edişi Eylül 2025'te tamamlanmıştır.",
+  "researched_at": "2026-12-01"
  },
- "value_transfer_pending": null,
+ "value_transfer_pending": {
+  "mechanism": "burn",
+  "status": "announced",
+  "expected": null,
+  "source": "https://www.digitaltoday.co.kr/en/view/128044/one-corp-invests-3-billion-won-in-superwalk-operator-to-pursue-everburn-token-burn-policy",
+  "note": "Kasım 2026'da ONE Corp iş birliğiyle net gelirin GRND geri alımı ve yakımına ayrılacağı 'EVERBURN' politikası duyurulmuştur.",
+  "researched_at": "2026-12-01"
+ },
  "usage_share": null,
  "last90": {
-  "end": "2026-12-01",
+  "end": "2026-12-02",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-15",
-   "2026-11-24",
-   "2026-12-01"
+   "2026-11-25",
+   "2026-12-02"
   ],
   "supply_values": [
-   791582000.0,
    791582000.0,
    791582000.0
   ],
   "supply_change": 0.0,
-  "supply_days": 77
+  "supply_days": 7
  },
  "exchanges": [
   "Gate"
@@ -335,7 +432,7 @@
  "recorded": {
   "depth_2pct_usd": 1226.49,
   "major_volume_share": 0.4812,
-  "depth_to_mc": 0.000151,
-  "insider_share": 0.2
+  "depth_to_mc": 0.000148,
+  "insider_share": 0.258
  }
 }

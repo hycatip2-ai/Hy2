@@ -1,0 +1,96 @@
+{
+ "slug": "pocket-network",
+ "schema": 2,
+ "name": "Pocket Network",
+ "symbol": "POKT",
+ "provider": "gemini-free",
+ "model": "gemini-3.1-flash-lite",
+ "researched_at": "2026-12-02",
+ "pages": [
+  "https://agent.pocket.network/services/infinifi",
+  "https://agent.pocket.network/services/trade-tariff-data",
+  "https://forum.pokt.network/",
+  "https://pocket.network/",
+  "https://docs.pocket.network/token/tokenomics/",
+  "https://pocket.network/pokt-token/",
+  "https://pocket.network/pocket-network-pioneers-the-deflationary-frontier/"
+ ],
+ "fields": {
+  "supply_rule": {
+   "value": {
+    "minting": "protocol_rule",
+    "annual_inflation": null,
+    "max_annual_mint": null,
+    "upgradeable": null
+   },
+   "source": "https://docs.pocket.network/token/tokenomics/",
+   "note": "Yeni tokenlar ağdaki röle hacmine bağlı olarak protokol kuralları ile üretilir.",
+   "check": "sayfada coin adı geçiyor"
+  },
+  "buyback_burn": {
+   "value": 1.0,
+   "source": "https://docs.pocket.network/token/tokenomics/",
+   "note": "Ağ geçitleri rölelere erişmek için POKT yakar, bu süreç otomatiktir.",
+   "check": "sayfada coin adı geçiyor"
+  },
+  "unlock_6m_pct": {
+   "value": 0.0,
+   "source": "https://docs.pocket.network/token/tokenomics/",
+   "note": "Genesis token hak edişleri tamamen tamamlanmıştır, kilitli token yoktur.",
+   "check": "sayfada coin adı geçiyor"
+  },
+  "unlock_12m_pct": {
+   "value": 0.0,
+   "source": "https://docs.pocket.network/token/tokenomics/",
+   "note": "Tüm genesis token hak edişleri sona ermiştir.",
+   "check": "sayfada coin adı geçiyor"
+  },
+  "token_utility": {
+   "value": {
+    "level": "required",
+    "uses": [
+     "network_fees",
+     "stake_to_operate",
+     "burn_mint",
+     "emission_rewards",
+     "governance"
+    ]
+   },
+   "source": "https://docs.pocket.network/token/tokenomics/",
+   "note": "Token, ağ kullanımı, staking ve yönetişim için zorunlu bir yakıttır.",
+   "check": "sayfada coin adı geçiyor"
+  },
+  "usage_evidence": {
+   "value": {
+    "metric": "services agents can call",
+    "value": 121.0,
+    "unit": "services",
+    "as_of": "2026-12-02",
+    "confirmed": true
+   },
+   "source": "https://pocket.network/",
+   "note": "Ajanların bugün kullanabileceği 121 farklı servis bulunmaktadır.",
+   "check": "sayfada coin adı geçiyor"
+  },
+  "github": {
+   "value": "pokt-network",
+   "source": "https://docs.pocket.network/token/tokenomics/",
+   "note": "Projenin ana GitHub deposu resmi dokümantasyon sayfasında belirtilmiştir.",
+   "check": "sayfada coin adı geçiyor"
+  }
+ },
+ "dropped": [
+  {
+   "field": "allocation",
+   "reason": "biçim anlaşılmadı ya da tarih eski"
+  }
+ ],
+ "queue": {
+  "priority": 1,
+  "reason": "ilk 50 için tek eksiği arz kuralı"
+ },
+ "usage": {
+  "input_tokens": 14547,
+  "output_tokens": 837
+ }
+}
