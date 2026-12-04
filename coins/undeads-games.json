@@ -9,13 +9,13 @@
  "us_exchanges": [],
  "sector": "other",
  "sector_name": "Diğer",
- "total": 28,
- "total_exact": 28.04,
+ "total": 29,
+ "total_exact": 29.25,
  "band": "Zayıf",
- "delta": null,
+ "delta": 1.2,
  "confidence": {
-  "parts": 2,
-  "level": "Yetersiz"
+  "parts": 3,
+  "level": "Düşük"
  },
  "flags": [
   {
@@ -30,7 +30,7 @@
   "text": "Kontrat yeni token basamıyor ve sonradan değiştirilemiyor."
  },
  "revenue_unmeasured": true,
- "date": "2026-12-02",
+ "date": "2026-12-04",
  "formula_version": "1.29.0",
  "eligible_for_top": false,
  "missing": [
@@ -56,7 +56,7 @@
   {
    "id": "supply",
    "name": "Arz baskısı",
-   "score": 7.9,
+   "score": 7.8,
    "has_data": true,
    "weight": 20,
    "percentile": 0.3678,
@@ -66,7 +66,7 @@
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
      "value": 0.49894,
-     "percentile": 0.3651,
+     "percentile": 0.3657,
      "basis": "sector",
      "display": "%50",
      "tier": "orta dilim"
@@ -75,7 +75,7 @@
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
      "value": 2.004248,
-     "percentile": 0.3768,
+     "percentile": 0.3775,
      "basis": "sector",
      "display": "2,00×",
      "tier": "orta dilim"
@@ -83,10 +83,10 @@
     {
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
-     "value": 0.001514,
-     "percentile": 0.4372,
+     "value": 0.001482,
+     "percentile": 0.4269,
      "basis": "sector",
-     "display": "+%0,2",
+     "display": "+%0,1",
      "tier": "orta dilim"
     }
    ]
@@ -94,12 +94,22 @@
   {
    "id": "value_capture",
    "name": "Değer yakalama",
-   "score": 7.0,
-   "has_data": false,
+   "score": 8.3,
+   "has_data": true,
    "weight": 20,
-   "percentile": null,
-   "tier": null,
-   "metrics": []
+   "percentile": 0.4015,
+   "tier": "orta dilim",
+   "metrics": [
+    {
+     "id": "token_need",
+     "name": "Token gerekli mi",
+     "value": 0.5,
+     "percentile": 0.4169,
+     "basis": "sector",
+     "display": "Kısmen",
+     "tier": "orta dilim"
+    }
+   ]
   },
   {
    "id": "usage",
@@ -114,17 +124,17 @@
   {
    "id": "liquidity",
    "name": "Likidite",
-   "score": 4.2,
+   "score": 4.1,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.069,
+   "percentile": 0.0575,
    "tier": "alt dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 24.0,
-     "percentile": 0.2504,
+     "percentile": 0.2505,
      "basis": "sector",
      "display": "24",
      "tier": "alt dilim"
@@ -133,7 +143,7 @@
      "id": "spread",
      "name": "Alış-satış farkı",
      "value": 1.1421,
-     "percentile": 0.1161,
+     "percentile": 0.1147,
      "basis": "sector",
      "display": "%1,1",
      "tier": "alt dilim"
@@ -142,7 +152,7 @@
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
      "value": 0.25,
-     "percentile": 0.2606,
+     "percentile": 0.2513,
      "basis": "sector",
      "display": "%25",
      "tier": "alt dilim"
@@ -303,6 +313,10 @@
   [
    "2026-12-02",
    28.04
+  ],
+  [
+   "2026-12-04",
+   29.25
   ]
  ],
  "changes": [
@@ -384,35 +398,35 @@
  ],
  "events": [],
  "trend": {
-  "rank_now": 993,
-  "rank_start": 752,
+  "rank_now": 909,
+  "rank_start": 770,
   "score": 0,
   "rise": 0,
   "steady": 25,
   "calm": 0,
   "weeks_up": 3,
-  "weeks_down": 8,
+  "weeks_down": 9,
   "weeks_total": 12,
   "weekly": [
-   -1,
-   1,
-   -1,
-   -1,
-   1,
    1,
    -1,
    -1,
    -1,
-   0,
+   1,
    -1,
-   -1
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   1
   ],
   "labels": [],
   "trend": "falling",
   "supply_share": 0.0,
   "eligible": false,
   "window_days": 90,
-  "score_change": -6.1,
+  "score_change": -4.9,
   "double": false
  },
  "chain": {
@@ -434,37 +448,53 @@
  "hacks_12m": [],
  "defillama_url": null,
  "research": null,
- "token_utility": null,
+ "token_utility": {
+  "level": "partial",
+  "uses": [
+   "service_payment",
+   "emission_rewards",
+   "governance"
+  ],
+  "source": "https://undeads.com/tokenomics",
+  "note": "UDS; pazar yerinde varlık takası, staking ödülleri ve ekosistem yönetişim oylamaları için kullanılır.",
+  "researched_at": "2026-12-02"
+ },
  "usage_evidence": null,
- "allocation": null,
+ "allocation": {
+  "insiders": 0.24,
+  "vesting_end": null,
+  "source": "https://undeads.com/tokenomics",
+  "note": "Toplam arzın %15'i ekibe ve %9'u tohum turu yatırımcılarına tahsis edilmiştir (toplam %24 insider payı).",
+  "researched_at": "2026-12-02"
+ },
  "value_transfer_pending": null,
  "usage_share": null,
  "last90": {
-  "end": "2026-12-02",
+  "end": "2026-12-04",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-02",
-   "2026-09-09",
-   "2026-09-16",
-   "2026-09-23",
-   "2026-09-30",
-   "2026-10-07",
-   "2026-10-14",
-   "2026-10-21",
-   "2026-10-28",
-   "2026-11-04",
-   "2026-11-11",
-   "2026-11-18",
-   "2026-11-25",
-   "2026-12-02"
+   "2026-09-04",
+   "2026-09-11",
+   "2026-09-18",
+   "2026-09-25",
+   "2026-10-02",
+   "2026-10-09",
+   "2026-10-16",
+   "2026-10-23",
+   "2026-10-30",
+   "2026-11-06",
+   "2026-11-13",
+   "2026-11-20",
+   "2026-11-27",
+   "2026-12-04"
   ],
   "supply_values": [
    124544000.0,
-   124562000.0,
-   124651000.0,
-   124663000.0,
+   124565000.0,
+   124661000.0,
    124662000.0,
+   124667000.0,
    124669000.0,
    124663000.0,
    124667000.0,
@@ -491,6 +521,7 @@
  ],
  "recorded": {
   "major_volume_share": 0.0,
-  "holder_count": 25977
+  "holder_count": 25977,
+  "insider_share": 0.24
  }
 }

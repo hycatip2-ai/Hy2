@@ -4,20 +4,76 @@
  "name": "Momentum",
  "symbol": "MMT",
  "provider": "gemini-free",
- "model": "gemini-3.8-flash",
- "researched_at": "2026-11-04",
+ "model": "gemini-3.1-flash-lite",
+ "researched_at": "2026-12-04",
  "pages": [
+  "https://docs.mmt.finance/overview/mmt-token",
+  "https://docs.mmt.finance/overview/emissions",
+  "https://docs.mmt.finance/",
+  "https://docs.mmt.finance/overview/vemmt-token",
+  "https://docs.mmt.finance/legal/mica-whitepaper",
   "https://www.mmt.finance/",
-  "https://app.mmt.finance/",
   "https://tokenomist.ai/momentum-3",
   "https://app.tokenomics.com/tokenomics/momentum/unlocks",
-  "https://cryptorank.io/news/feed/09843-mmt-tokenomics-unveiled"
+  "https://www.coingecko.com/en/coins/momentum-2"
  ],
- "fields": {},
+ "fields": {
+  "supply_rule": {
+   "value": {
+    "minting": "capped",
+    "annual_inflation": null,
+    "max_annual_mint": null,
+    "upgradeable": null
+   },
+   "source": "https://docs.mmt.finance/overview/emissions",
+   "note": "Protokol, yönetişim tarafından ayarlanabilen bir emisyon programı ile token basımı yapmaktadır.",
+   "check": "sayfada coin adı geçiyor"
+  },
+  "buyback_burn": {
+   "value": 0.5,
+   "source": "https://docs.mmt.finance/overview/vemmt-token",
+   "note": "Protokol, gelirlerin bir kısmını MMT geri alımı için kullanan bir program yürütmektedir.",
+   "check": "sayfada coin adı geçiyor"
+  },
+  "unlock_6m_pct": {
+   "value": 0.103,
+   "source": "https://app.tokenomics.com/tokenomics/momentum/unlocks",
+   "note": "2026-12-04 ile 2027-06-04 arasında yaklaşık 21 milyon token açılması planlanmaktadır.",
+   "check": "sayfada coin adı geçiyor"
+  },
+  "unlock_12m_pct": {
+   "value": 0.206,
+   "source": "https://app.tokenomics.com/tokenomics/momentum/unlocks",
+   "note": "Önümüzdeki 12 ay içinde toplam arzın yaklaşık %20'sinin kilidinin açılması beklenmektedir.",
+   "check": "sayfada coin adı geçiyor"
+  },
+  "token_utility": {
+   "value": {
+    "level": "partial",
+    "uses": [
+     "governance",
+     "emission_rewards",
+     "revenue_share"
+    ]
+   },
+   "source": "https://docs.mmt.finance/overview/mmt-token",
+   "note": "Token yönetişim, ödüller ve protokol gelirlerinden pay almak için kullanılmaktadır.",
+   "check": "sayfada coin adı geçiyor"
+  },
+  "allocation": {
+   "value": {
+    "insiders": 0.428,
+    "vesting_end": "2030-11"
+   },
+   "source": "https://tokenomist.ai/momentum-3",
+   "note": "Ekip ve yatırımcıların toplam payı %42,8 olup hak ediş süreci 2030'da sona ermektedir.",
+   "check": "sayfada coin adı geçiyor"
+  }
+ },
  "dropped": [
   {
-   "field": "*",
-   "reason": "model JSON döndürmedi"
+   "field": "usage_evidence",
+   "reason": "biçim anlaşılmadı ya da tarih eski"
   }
  ],
  "queue": {
@@ -25,7 +81,38 @@
   "reason": "eleme için ikinci görüş"
  },
  "usage": {
-  "input_tokens": 13247,
-  "output_tokens": 516
+  "input_tokens": 15758,
+  "output_tokens": 908
+ },
+ "previous": {
+  "slug": "momentum-token",
+  "schema": 2,
+  "name": "Momentum",
+  "symbol": "MMT",
+  "provider": "gemini-free",
+  "model": "gemini-3.8-flash",
+  "researched_at": "2026-11-04",
+  "pages": [
+   "https://www.mmt.finance/",
+   "https://app.mmt.finance/",
+   "https://tokenomist.ai/momentum-3",
+   "https://app.tokenomics.com/tokenomics/momentum/unlocks",
+   "https://cryptorank.io/news/feed/09843-mmt-tokenomics-unveiled"
+  ],
+  "fields": {},
+  "dropped": [
+   {
+    "field": "*",
+    "reason": "model JSON döndürmedi"
+   }
+  ],
+  "queue": {
+   "priority": 0,
+   "reason": "eleme için ikinci görüş"
+  },
+  "usage": {
+   "input_tokens": 13247,
+   "output_tokens": 516
+  }
  }
 }

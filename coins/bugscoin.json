@@ -9,13 +9,13 @@
  "us_exchanges": [],
  "sector": "other",
  "sector_name": "Diğer",
- "total": 45,
- "total_exact": 44.59,
+ "total": 46,
+ "total_exact": 45.58,
  "band": "Zayıf",
- "delta": null,
+ "delta": 1.0,
  "confidence": {
-  "parts": 2,
-  "level": "Yetersiz"
+  "parts": 3,
+  "level": "Düşük"
  },
  "flags": [],
  "notes": [],
@@ -25,7 +25,7 @@
   "text": "Kontrat yeni token basamıyor ve sonradan değiştirilemiyor."
  },
  "revenue_unmeasured": true,
- "date": "2026-12-02",
+ "date": "2026-12-04",
  "formula_version": "1.29.0",
  "eligible_for_top": false,
  "missing": [
@@ -51,17 +51,17 @@
   {
    "id": "supply",
    "name": "Arz baskısı",
-   "score": 14.3,
+   "score": 14.2,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.7701,
+   "percentile": 0.7586,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
      "value": 0.785668,
-     "percentile": 0.6214,
+     "percentile": 0.6114,
      "basis": "sector",
      "display": "%79",
      "tier": "orta dilim"
@@ -70,7 +70,7 @@
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
      "value": 1.581731,
-     "percentile": 0.5594,
+     "percentile": 0.5596,
      "basis": "sector",
      "display": "1,58×",
      "tier": "orta dilim"
@@ -78,10 +78,10 @@
     {
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
-     "value": -0.082155,
-     "percentile": 0.9588,
+     "value": -0.080479,
+     "percentile": 0.9583,
      "basis": "sector",
-     "display": "−%8,2",
+     "display": "−%8,0",
      "tier": "üst dilim"
     }
    ]
@@ -89,12 +89,31 @@
   {
    "id": "value_capture",
    "name": "Değer yakalama",
-   "score": 7.0,
-   "has_data": false,
+   "score": 8.1,
+   "has_data": true,
    "weight": 20,
-   "percentile": null,
-   "tier": null,
-   "metrics": []
+   "percentile": 0.2273,
+   "tier": "alt dilim",
+   "metrics": [
+    {
+     "id": "buyback_burn",
+     "name": "Geri alım / yakım",
+     "value": 0.5,
+     "percentile": 0.3766,
+     "basis": "sector",
+     "display": "Kısmi",
+     "tier": "orta dilim"
+    },
+    {
+     "id": "token_need",
+     "name": "Token gerekli mi",
+     "value": 0.5,
+     "percentile": 0.4169,
+     "basis": "sector",
+     "display": "Kısmen",
+     "tier": "orta dilim"
+    }
+   ]
   },
   {
    "id": "usage",
@@ -112,14 +131,14 @@
    "score": 9.3,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.4598,
+   "percentile": 0.4368,
    "tier": "orta dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 55.0,
-     "percentile": 0.4641,
+     "percentile": 0.4745,
      "basis": "sector",
      "display": "55",
      "tier": "orta dilim"
@@ -128,7 +147,7 @@
      "id": "spread",
      "name": "Alış-satış farkı",
      "value": 1.5178,
-     "percentile": 0.0694,
+     "percentile": 0.068,
      "basis": "sector",
      "display": "%1,5",
      "tier": "alt dilim"
@@ -137,7 +156,7 @@
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
      "value": 0.0,
-     "percentile": 0.8649,
+     "percentile": 0.8546,
      "basis": "sector",
      "display": "%0",
      "tier": "üst dilim"
@@ -178,6 +197,10 @@
   [
    "2026-12-02",
    44.59
+  ],
+  [
+   "2026-12-04",
+   45.58
   ]
  ],
  "changes": [
@@ -218,24 +241,48 @@
  "hacks_12m": [],
  "defillama_url": null,
  "research": null,
- "token_utility": null,
+ "token_utility": {
+  "level": "partial",
+  "uses": [
+   "emission_rewards",
+   "fee_discount",
+   "governance",
+   "service_payment"
+  ],
+  "source": "https://bugscoin.gitbook.io/whitepaper",
+  "note": "BGSC; AntTalk ve ADEN platformlarında ödül, ücret indirimi, staking ve yönetişim amacıyla kullanılmaktadır.",
+  "researched_at": "2026-12-02"
+ },
  "usage_evidence": null,
- "allocation": null,
- "value_transfer_pending": null,
+ "allocation": {
+  "insiders": 0.15,
+  "vesting_end": "2031-01",
+  "source": "https://bugscoin.gitbook.io/whitepaper",
+  "note": "Tohum turu (%10) ve ekip/operasyon (%5) payı %15 olup kilit açılımı 2031 yılına kadar sürmektedir.",
+  "researched_at": "2026-12-02"
+ },
+ "value_transfer_pending": {
+  "mechanism": "burn",
+  "status": "announced",
+  "expected": null,
+  "source": "https://bugscoin.gitbook.io/whitepaper",
+  "note": "2026-2027 yol haritasında dolaşımdaki arzı azaltmak amacıyla ek token yakımları planlandığı duyurulmuştur.",
+  "researched_at": "2026-12-02"
+ },
  "usage_share": null,
  "last90": {
-  "end": "2026-12-02",
+  "end": "2026-12-04",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-11-25",
-   "2026-12-02"
+   "2026-11-27",
+   "2026-12-04"
   ],
   "supply_values": [
-   10442600000.0,
+   9322570000.0,
    9322570000.0
   ],
-  "supply_change": -0.1073,
+  "supply_change": 0.0,
   "supply_days": 7
  },
  "exchanges": [
@@ -247,6 +294,7 @@
   "depth_2pct_usd": 32006.75,
   "major_volume_share": 0.7314,
   "holder_count": 39984,
-  "depth_to_mc": 0.003465
+  "depth_to_mc": 0.004016,
+  "insider_share": 0.15
  }
 }

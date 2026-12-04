@@ -1,0 +1,65 @@
+{
+ "slug": "holoworld-ai",
+ "schema": 2,
+ "name": "Holoworld AI",
+ "symbol": "HOLO",
+ "provider": "gemini-free",
+ "model": "gemini-3.1-flash-lite",
+ "researched_at": "2026-12-04",
+ "pages": [
+  "https://docs.holoworld.com/holoworld/usdholo",
+  "https://docs.holoworld.com/holoworld/usdholo/token-utilities",
+  "https://docs.holoworld.com/",
+  "https://docs.holoworld.com/api-guide/studio-api",
+  "https://holoworld.com/",
+  "https://app.holoworld.com/stake-holo",
+  "https://www.coincarp.com/currencies/holoworld/",
+  "https://markets.coinpedia.org/holoworld-ai/",
+  "https://trading.bleap.finance/currencies/holo"
+ ],
+ "fields": {
+  "token_utility": {
+   "value": {
+    "level": "required",
+    "uses": [
+     "stake_to_operate",
+     "governance",
+     "service_payment"
+    ]
+   },
+   "source": "https://docs.holoworld.com/holoworld/usdholo/token-utilities",
+   "note": "Token, ağda staking, yönetişim ve hizmet ödemeleri için temel para birimi olarak kullanılmaktadır.",
+   "check": "sayfada coin adı geçiyor"
+  },
+  "usage_evidence": {
+   "value": {
+    "metric": "Creations",
+    "value": 700000.0,
+    "unit": "count",
+    "as_of": "2026-12-04",
+    "confirmed": true
+   },
+   "source": "https://holoworld.com/",
+   "note": "Platform üzerinde oluşturulan içerik sayısı 700 bin olarak belirtilmiştir.",
+   "check": "sayfada sembol geçiyor"
+  }
+ },
+ "dropped": [
+  {
+   "field": "supply_rule",
+   "reason": "biçim anlaşılmadı"
+  },
+  {
+   "field": "allocation",
+   "reason": "biçim anlaşılmadı ya da tarih eski"
+  }
+ ],
+ "queue": {
+  "priority": 1,
+  "reason": "ilk 50 için tek eksiği arz kuralı"
+ },
+ "usage": {
+  "input_tokens": 12299,
+  "output_tokens": 768
+ }
+}

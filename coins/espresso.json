@@ -11,13 +11,13 @@
  ],
  "sector": "infra",
  "sector_name": "Altyapı",
- "total": 50,
- "total_exact": 49.99,
- "band": "Zayıf",
- "delta": 0.1,
+ "total": 56,
+ "total_exact": 56.39,
+ "band": "Orta",
+ "delta": 6.4,
  "confidence": {
-  "parts": 3,
-  "level": "Düşük"
+  "parts": 4,
+  "level": "Orta"
  },
  "flags": [],
  "notes": [],
@@ -27,7 +27,7 @@
   "text": "Kontrat sonradan değiştirilebiliyor ama yetkili (okunamayan bir yetkili) görünmüyor; arz son bir yılda artmadı. Kendin araştır."
  },
  "revenue_unmeasured": false,
- "date": "2026-12-02",
+ "date": "2026-12-04",
  "formula_version": "1.29.0",
  "eligible_for_top": false,
  "missing": [
@@ -83,7 +83,7 @@
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
      "value": 0.0,
-     "percentile": 0.7971,
+     "percentile": 0.7963,
      "basis": "sector",
      "display": "%0",
      "tier": "üst dilim"
@@ -93,12 +93,22 @@
   {
    "id": "value_capture",
    "name": "Değer yakalama",
-   "score": 7.0,
-   "has_data": false,
+   "score": 15.4,
+   "has_data": true,
    "weight": 15,
-   "percentile": null,
-   "tier": null,
-   "metrics": []
+   "percentile": 0.8438,
+   "tier": "üst dilim",
+   "metrics": [
+    {
+     "id": "token_need",
+     "name": "Token gerekli mi",
+     "value": 1.0,
+     "percentile": 0.7703,
+     "basis": "universe",
+     "display": "Zorunlu",
+     "tier": "üst dilim"
+    }
+   ]
   },
   {
    "id": "usage",
@@ -113,7 +123,7 @@
      "id": "active_devs",
      "name": "Aktif geliştirici sayısı (90 gün)",
      "value": 12.0,
-     "percentile": 0.8252,
+     "percentile": 0.8254,
      "basis": "sector",
      "display": "12",
      "tier": "üst dilim"
@@ -123,7 +133,7 @@
   {
    "id": "liquidity",
    "name": "Likidite",
-   "score": 13.4,
+   "score": 13.6,
    "has_data": true,
    "weight": 15,
    "percentile": 0.8889,
@@ -133,7 +143,7 @@
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 152.0,
-     "percentile": 0.4301,
+     "percentile": 0.4296,
      "basis": "sector",
      "display": "152",
      "tier": "orta dilim"
@@ -142,7 +152,7 @@
      "id": "spread",
      "name": "Alış-satış farkı",
      "value": 0.1347,
-     "percentile": 0.9913,
+     "percentile": 0.9902,
      "basis": "sector",
      "display": "%0,13",
      "tier": "üst dilim"
@@ -151,7 +161,7 @@
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
      "value": 0.1429,
-     "percentile": 0.5944,
+     "percentile": 0.6144,
      "basis": "sector",
      "display": "%14",
      "tier": "orta dilim"
@@ -159,7 +169,14 @@
    ]
   }
  ],
- "reasons": [],
+ "reasons": [
+  {
+   "text": "Token gerekli mi verisi artık mevcut.",
+   "part": "value_capture",
+   "delta": 6.3,
+   "label": "Token gerekli mi verisi artık mevcut. (Değer yakalama +6,3)"
+  }
+ ],
  "history": [
   [
    "2026-10-23",
@@ -312,6 +329,10 @@
   [
    "2026-12-02",
    49.99
+  ],
+  [
+   "2026-12-04",
+   56.39
   ]
  ],
  "changes": [
@@ -365,6 +386,21 @@
      "label": "Borsalardaki alış-satış farkı daraldı. (Likidite +2,3)"
     }
    ]
+  },
+  {
+   "date": "2026-12-04",
+   "delta": 6.4,
+   "from": 50.0,
+   "to": 56.4,
+   "event": true,
+   "reasons": [
+    {
+     "text": "Token gerekli mi verisi artık mevcut.",
+     "part": "value_capture",
+     "delta": 6.3,
+     "label": "Token gerekli mi verisi artık mevcut. (Değer yakalama +6,3)"
+    }
+   ]
   }
  ],
  "events": [
@@ -387,27 +423,41 @@
      "label": "Alış-satış farkı verisi artık mevcut. (Likidite +3,1)"
     }
    ]
+  },
+  {
+   "date": "2026-12-04",
+   "delta": 6.4,
+   "from": 50.0,
+   "to": 56.4,
+   "reasons": [
+    {
+     "text": "Token gerekli mi verisi artık mevcut.",
+     "part": "value_capture",
+     "delta": 6.3,
+     "label": "Token gerekli mi verisi artık mevcut. (Değer yakalama +6,3)"
+    }
+   ]
   }
  ],
  "trend": {
-  "rank_now": 349,
-  "rank_start": 394,
-  "score": 33,
-  "rise": 31,
+  "rank_now": 340,
+  "rank_start": 382,
+  "score": 40,
+  "rise": 49,
   "steady": 50,
   "calm": 0,
   "weeks_up": 6,
-  "weeks_down": 4,
+  "weeks_down": 3,
   "weeks_total": 12,
   "weekly": [
    -1,
+   1,
+   1,
+   1,
    -1,
-   1,
-   1,
-   1,
    -1,
    0,
-   -1,
+   0,
    1,
    1,
    0,
@@ -427,7 +477,7 @@
   "supply_share": 0.0,
   "eligible": false,
   "window_days": 90,
-  "score_change": 7.6,
+  "score_change": 14.0,
   "double": false
  },
  "chain": {
@@ -441,38 +491,69 @@
   "closed": []
  },
  "funding_rounds": [],
- "investors": [],
- "investors_source": null,
- "angel_investors": [],
- "angel_investors_source": null,
+ "investors": [
+  "a16z crypto",
+  "Greylock Partners",
+  "Electric Capital",
+  "Sequoia Capital",
+  "Polychain Capital",
+  "Coinbase Ventures",
+  "Blockchain Capital",
+  "Paxos"
+ ],
+ "investors_source": "https://cdn.prod.website-files.com/67acac0e715536e2a7554a9d/698ccbbc6a64ecf8ae2edb9d_8e04a9a39a84786a627e66d3d606474e_token-disclosures.pdf",
+ "angel_investors": [
+  "Balaji Srinivasan",
+  "Meltem Demirors"
+ ],
+ "angel_investors_source": "https://techcrunch.com/2022/03/07/stanford-crypto-researchers-building-espresso-privacy-scalability-blockchain/",
  "angel_investors_estimated": false,
  "hacks_12m": [],
  "defillama_url": null,
- "research": null,
- "token_utility": null,
+ "research": {
+  "provider": "gemini",
+  "researched_at": "2026-12-02"
+ },
+ "token_utility": {
+  "level": "required",
+  "uses": [
+   "stake_to_operate",
+   "network_fees",
+   "governance"
+  ],
+  "source": "https://paragraph.com/@espressofndn/esp-introducing-the-espresso-token",
+  "note": "Doğrulayıcılar stake etmek zorunda olup veri işleme ücretleri ESP ile ödenir ve yönetişimde kullanılır.",
+  "researched_at": "2026-12-02"
+ },
  "usage_evidence": null,
- "allocation": null,
+ "allocation": {
+  "insiders": 0.4168,
+  "vesting_end": "2030-02",
+  "source": "https://paragraph.com/@espressofndn/esp-introducing-the-espresso-token",
+  "note": "Katılımcılara %27,36 ve yatırımcılara %14,32 ayrılmıştır; 4 yıllık vesting Şubat 2030'da tamamlanır.",
+  "researched_at": "2026-12-02"
+ },
  "value_transfer_pending": null,
  "usage_share": null,
  "last90": {
-  "end": "2026-12-02",
+  "end": "2026-12-04",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-02",
-   "2026-09-09",
-   "2026-09-16",
-   "2026-09-23",
-   "2026-09-30",
-   "2026-10-07",
-   "2026-10-14",
-   "2026-10-21",
-   "2026-10-28",
-   "2026-11-04",
-   "2026-11-11",
-   "2026-11-18",
-   "2026-11-25",
-   "2026-12-02"
+   "2026-09-04",
+   "2026-09-11",
+   "2026-09-18",
+   "2026-09-25",
+   "2026-10-02",
+   "2026-10-09",
+   "2026-10-16",
+   "2026-10-23",
+   "2026-10-30",
+   "2026-11-06",
+   "2026-11-13",
+   "2026-11-20",
+   "2026-11-27",
+   "2026-12-04"
   ],
   "supply_values": [
    520550000.0,
@@ -508,6 +589,7 @@
   "depth_2pct_usd": 293992.74,
   "major_volume_share": 0.5424,
   "holder_count": 6159,
-  "depth_to_mc": 0.00664
+  "depth_to_mc": 0.006773,
+  "insider_share": 0.4168
  }
 }

@@ -9,31 +9,40 @@
  "us_exchanges": [],
  "sector": "l1l2",
  "sector_name": "Katman 1/2",
- "total": 48,
- "total_exact": 47.61,
- "band": "Zayıf",
- "delta": 0.8,
+ "total": 53,
+ "total_exact": 53.19,
+ "band": "Orta",
+ "delta": 5.6,
  "confidence": {
-  "parts": 4,
-  "level": "Orta"
+  "parts": 5,
+  "level": "Yüksek"
  },
- "flags": [],
+ "flags": [
+  {
+   "id": "hack_12m",
+   "text": "Son 12 ay içinde bir güvenlik ihlali (hack) yaşandı."
+  }
+ ],
  "notes": [],
- "earns": null,
+ "earns": {
+  "yield": null,
+  "revenue_90d": null,
+  "source": "research"
+ },
  "supply": {
   "status": "ok",
   "text": "Kendi blokzinciri: arzını ağın açık kuralı belirler; azami arza kadar en fazla %5 yer kaldı."
  },
  "revenue_unmeasured": false,
- "date": "2026-12-02",
+ "date": "2026-12-04",
  "formula_version": "1.29.0",
  "eligible_for_top": false,
  "missing": [
   "gelir",
   "gelir trendi"
  ],
- "penalty": 0.0,
- "bonus": 0.0,
+ "penalty": 5.0,
+ "bonus": 5.0,
  "contract": null,
  "parts": [
   {
@@ -42,16 +51,16 @@
    "score": 9.7,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.5098,
+   "percentile": 0.52,
    "tier": "orta dilim",
    "metrics": [
     {
      "id": "mc_to_tvl",
      "name": "Piyasa değeri / kilitli varlık",
-     "value": 25.411515,
-     "percentile": 0.4858,
+     "value": 25.311674,
+     "percentile": 0.4829,
      "basis": "sector",
-     "display": "25,4×",
+     "display": "25,3×",
      "tier": "orta dilim"
     }
    ]
@@ -59,26 +68,26 @@
   {
    "id": "supply",
    "name": "Arz baskısı",
-   "score": 12.4,
+   "score": 12.6,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.6512,
+   "percentile": 0.6607,
    "tier": "orta dilim",
    "metrics": [
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
-     "value": 0.891769,
-     "percentile": 0.671,
+     "value": 0.891774,
+     "percentile": 0.6636,
      "basis": "sector",
      "display": "%89",
-     "tier": "üst dilim"
+     "tier": "orta dilim"
     },
     {
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
-     "value": 1.177797,
-     "percentile": 0.6621,
+     "value": 1.177738,
+     "percentile": 0.6544,
      "basis": "sector",
      "display": "1,18×",
      "tier": "orta dilim"
@@ -86,38 +95,66 @@
     {
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
-     "value": 0.005476,
-     "percentile": 0.5328,
+     "value": 0.005407,
+     "percentile": 0.5327,
      "basis": "sector",
      "display": "+%0,5",
      "tier": "orta dilim"
+    },
+    {
+     "id": "unlock_12m",
+     "name": "12 ay içindeki kilit açılışı",
+     "value": 0.0,
+     "percentile": 0.6719,
+     "basis": "sector",
+     "display": "%0",
+     "tier": "üst dilim"
     }
    ]
   },
   {
    "id": "value_capture",
    "name": "Değer yakalama",
-   "score": 7.0,
-   "has_data": false,
+   "score": 14.2,
+   "has_data": true,
    "weight": 15,
-   "percentile": null,
-   "tier": null,
-   "metrics": []
+   "percentile": 0.8214,
+   "tier": "üst dilim",
+   "metrics": [
+    {
+     "id": "buyback_burn",
+     "name": "Geri alım / yakım",
+     "value": 1.0,
+     "percentile": 0.7532,
+     "basis": "sector",
+     "display": "Düzenli",
+     "tier": "üst dilim"
+    },
+    {
+     "id": "token_need",
+     "name": "Token gerekli mi",
+     "value": 1.0,
+     "percentile": 0.686,
+     "basis": "sector",
+     "display": "Zorunlu",
+     "tier": "üst dilim"
+    }
+   ]
   },
   {
    "id": "usage",
    "name": "Kullanım ve büyüme",
-   "score": 7.7,
+   "score": 7.8,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.3333,
+   "percentile": 0.338,
    "tier": "alt dilim",
    "metrics": [
     {
      "id": "active_devs",
      "name": "Aktif geliştirici sayısı (90 gün)",
      "value": 3.0,
-     "percentile": 0.3853,
+     "percentile": 0.3915,
      "basis": "sector",
      "display": "3",
      "tier": "orta dilim"
@@ -127,17 +164,17 @@
   {
    "id": "liquidity",
    "name": "Likidite",
-   "score": 9.9,
+   "score": 9.8,
    "has_data": true,
    "weight": 15,
-   "percentile": 0.4884,
+   "percentile": 0.4643,
    "tier": "orta dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 65.0,
-     "percentile": 0.1809,
+     "percentile": 0.1758,
      "basis": "sector",
      "display": "65",
      "tier": "alt dilim"
@@ -146,7 +183,7 @@
      "id": "spread",
      "name": "Alış-satış farkı",
      "value": 0.5564,
-     "percentile": 0.3574,
+     "percentile": 0.3438,
      "basis": "sector",
      "display": "%0,56",
      "tier": "orta dilim"
@@ -155,7 +192,7 @@
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
      "value": 0.0,
-     "percentile": 0.9534,
+     "percentile": 0.9516,
      "basis": "sector",
      "display": "%0",
      "tier": "üst dilim"
@@ -163,7 +200,20 @@
    ]
   }
  ],
- "reasons": [],
+ "reasons": [
+  {
+   "text": "Geri alım / yakım verisi artık mevcut.",
+   "part": "value_capture",
+   "delta": 5.38,
+   "label": "Geri alım / yakım verisi artık mevcut. (Değer yakalama +5,4)"
+  },
+  {
+   "text": "Son 12 ay içinde bir güvenlik ihlali (hack) yaşandı.",
+   "part": "penalty",
+   "delta": -5.0,
+   "label": "Son 12 ay içinde bir güvenlik ihlali (hack) yaşandı. (Uyarı −5,0)"
+  }
+ ],
  "history": [
   [
    "2026-10-28",
@@ -304,6 +354,10 @@
   [
    "2026-12-02",
    47.61
+  ],
+  [
+   "2026-12-04",
+   53.19
   ]
  ],
  "changes": [
@@ -351,12 +405,54 @@
      "label": "Şüpheli işlem çiftlerinin oranı azaldı. (Likidite +2,3)"
     }
    ]
+  },
+  {
+   "date": "2026-12-04",
+   "delta": 5.6,
+   "from": 47.6,
+   "to": 53.2,
+   "event": true,
+   "reasons": [
+    {
+     "text": "Geri alım / yakım verisi artık mevcut.",
+     "part": "value_capture",
+     "delta": 5.38,
+     "label": "Geri alım / yakım verisi artık mevcut. (Değer yakalama +5,4)"
+    },
+    {
+     "text": "Son 12 ay içinde bir güvenlik ihlali (hack) yaşandı.",
+     "part": "penalty",
+     "delta": -5.0,
+     "label": "Son 12 ay içinde bir güvenlik ihlali (hack) yaşandı. (Uyarı −5,0)"
+    }
+   ]
   }
  ],
- "events": [],
+ "events": [
+  {
+   "date": "2026-12-04",
+   "delta": 5.6,
+   "from": 47.6,
+   "to": 53.2,
+   "reasons": [
+    {
+     "text": "Geri alım / yakım verisi artık mevcut.",
+     "part": "value_capture",
+     "delta": 5.38,
+     "label": "Geri alım / yakım verisi artık mevcut. (Değer yakalama +5,4)"
+    },
+    {
+     "text": "Son 12 ay içinde bir güvenlik ihlali (hack) yaşandı.",
+     "part": "penalty",
+     "delta": -5.0,
+     "label": "Son 12 ay içinde bir güvenlik ihlali (hack) yaşandı. (Uyarı −5,0)"
+    }
+   ]
+  }
+ ],
  "trend": {
-  "rank_now": 315,
-  "rank_start": 184,
+  "rank_now": 310,
+  "rank_start": 186,
   "score": 0,
   "rise": 0,
   "steady": 17,
@@ -365,17 +461,17 @@
   "weeks_down": 8,
   "weeks_total": 12,
   "weekly": [
-   -1,
-   -1,
-   -1,
-   -1,
-   -1,
-   0,
    0,
    -1,
    -1,
+   -1,
+   -1,
    1,
+   -1,
+   -1,
+   -1,
    1,
+   0,
    -1
   ],
   "labels": [],
@@ -383,7 +479,7 @@
   "supply_share": 0.0,
   "eligible": false,
   "window_days": 90,
-  "score_change": 4.7,
+  "score_change": 10.2,
   "double": false
  },
  "chain": {
@@ -397,56 +493,83 @@
   "closed": []
  },
  "funding_rounds": [],
- "investors": [],
- "investors_source": null,
+ "investors": [
+  "Microsoft",
+  "Shinhan Asset Management",
+  "Kiwoom Securities"
+ ],
+ "investors_source": "https://www.prnewswire.com/news-releases/wemade-attracts-investments-from-shinhan-kiwoom-microsoft-301665722.html",
  "angel_investors": [],
  "angel_investors_source": null,
  "angel_investors_estimated": false,
  "hacks_12m": [],
  "defillama_url": null,
- "research": null,
- "token_utility": null,
- "usage_evidence": null,
+ "research": {
+  "provider": "gemini",
+  "researched_at": "2026-12-02"
+ },
+ "token_utility": {
+  "level": "required",
+  "uses": [
+   "network_fees",
+   "stake_to_operate",
+   "governance",
+   "emission_rewards"
+  ],
+  "source": "https://docs.wemix.com/wemixstake-en/services/wonder-staking",
+  "note": "Ağ işlem ücretleri WEMIX ile ödenir; doğrulayıcı olmak, blok üretmek ve yönetişime katılmak için WEMIX stake edilmesi zorunludur.",
+  "researched_at": "2026-12-02"
+ },
+ "usage_evidence": {
+  "metric": "Total Value Locked",
+  "value": 2.14,
+  "unit": "million USD",
+  "as_of": "2026-11-28",
+  "confirmed": true,
+  "source": "https://defillama.com/chain/wemix3.0",
+  "note": "DefiLlama verilerine göre WEMIX3.0 ağındaki toplam kilitli değer (TVL) 28 Kasım 2026'da 2,14 milyon dolardır.",
+  "researched_at": "2026-12-02"
+ },
  "allocation": null,
  "value_transfer_pending": null,
  "usage_share": null,
  "last90": {
-  "end": "2026-12-02",
+  "end": "2026-12-04",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-02",
-   "2026-09-09",
-   "2026-09-16",
-   "2026-09-23",
-   "2026-09-30",
-   "2026-10-07",
-   "2026-10-14",
-   "2026-10-21",
-   "2026-10-28",
-   "2026-11-04",
-   "2026-11-11",
-   "2026-11-18",
-   "2026-11-25",
-   "2026-12-02"
+   "2026-09-04",
+   "2026-09-11",
+   "2026-09-18",
+   "2026-09-25",
+   "2026-10-02",
+   "2026-10-09",
+   "2026-10-16",
+   "2026-10-23",
+   "2026-10-30",
+   "2026-11-06",
+   "2026-11-13",
+   "2026-11-20",
+   "2026-11-27",
+   "2026-12-04"
   ],
   "supply_values": [
-   498147000.0,
-   499124000.0,
-   499275000.0,
-   499427000.0,
-   499578000.0,
+   499016000.0,
+   499167000.0,
+   499319000.0,
+   499470000.0,
+   499621000.0,
    499707000.0,
-   499707000.0,
-   500031000.0,
+   499923000.0,
+   500075000.0,
    500163000.0,
-   500317000.0,
-   500468000.0,
-   500620000.0,
-   500772000.0,
-   500935000.0
+   500360000.0,
+   500511000.0,
+   500663000.0,
+   500815000.0,
+   500960000.0
   ],
-  "supply_change": 0.0056,
+  "supply_change": 0.0039,
   "supply_days": 91
  },
  "exchanges": [
@@ -459,6 +582,6 @@
  "recorded": {
   "depth_2pct_usd": 13250.55,
   "major_volume_share": 0.2739,
-  "depth_to_mc": 0.000243
+  "depth_to_mc": 0.000247
  }
 }

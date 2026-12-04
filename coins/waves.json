@@ -1,5 +1,5 @@
 {
- "rank": 74,
+ "rank": 79,
  "slug": "waves",
  "symbol": "WAVES",
  "name": "Waves",
@@ -10,59 +10,63 @@
  "sector": "l1l2",
  "sector_name": "Katman 1/2",
  "total": 47,
- "total_exact": 46.83,
+ "total_exact": 47.2,
  "band": "Zayıf",
- "delta": -0.5,
+ "delta": 0.4,
  "confidence": {
-  "parts": 4,
-  "level": "Orta"
+  "parts": 5,
+  "level": "Yüksek"
  },
  "flags": [
   {
    "id": "upbit_warning",
    "text": "Upbit coin için yatırım uyarısı verdi; uyarı kalkmazsa Upbit coini borsadan çıkarabilir."
+  },
+  {
+   "id": "broad_delisted",
+   "text": "Coin son 12 ay içinde çok sayıda coin listeleyen büyük bir borsadan (MEXC, Gate, Bitget, KuCoin ya da HTX) çıkarıldı; ikinci bir büyük borsadan da çıkarılırsa elenir."
   }
  ],
  "notes": [],
  "earns": null,
  "supply": {
   "status": "ok",
-  "text": "Kendi blokzinciri: arzını ağın açık kuralı belirler; arz yılda %8,2 artıyor (sınır %10)."
+  "text": "Kendi blokzinciri: arzını ağın açık kuralı belirler; arz yılda %8,1 artıyor (sınır %10)."
  },
  "revenue_unmeasured": false,
- "date": "2026-12-02",
+ "date": "2026-12-04",
  "formula_version": "1.29.0",
  "eligible_for_top": true,
  "missing": [],
- "penalty": 5.0,
+ "penalty": 10.0,
  "bonus": 0.0,
  "contract": null,
  "parts": [
   {
    "id": "valuation",
    "name": "Değerleme",
-   "score": 12.3,
+   "score": 12.4,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.6667,
-   "tier": "orta dilim",
+   "percentile": 0.72,
+   "tier": "üst dilim",
    "metrics": [
     {
      "id": "mc_to_tvl",
      "name": "Piyasa değeri / kilitli varlık",
-     "value": 3.516984,
-     "percentile": 0.702,
+     "value": 3.952017,
+     "percentile": 0.6849,
      "basis": "sector",
-     "display": "3,52×",
+     "display": "3,95×",
      "tier": "üst dilim"
     },
     {
      "id": "mc_to_fees",
      "name": "Piyasa değeri / yıllık ücret",
-     "value": 2275.827291,
-     "percentile": 0.5271,
+     "value": 2378.144603,
+     "percentile": 0.5543,
      "basis": "sector",
-     "display": "2.276×",
+     "display": "2.378×",
      "tier": "orta dilim"
     }
    ]
@@ -70,17 +74,17 @@
   {
    "id": "supply",
    "name": "Arz baskısı",
-   "score": 14.2,
+   "score": 14.4,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.814,
+   "percentile": 0.8333,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
      "value": 1.0,
-     "percentile": 0.9137,
+     "percentile": 0.9115,
      "basis": "sector",
      "display": "%100",
      "tier": "üst dilim"
@@ -89,7 +93,7 @@
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
      "value": 1.0,
-     "percentile": 0.8758,
+     "percentile": 0.95,
      "basis": "sector",
      "display": "1,00×",
      "tier": "üst dilim"
@@ -97,47 +101,66 @@
     {
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
-     "value": 0.019532,
-     "percentile": 0.348,
+     "value": 0.019346,
+     "percentile": 0.3447,
      "basis": "sector",
-     "display": "+%2,0",
+     "display": "+%1,9",
      "tier": "orta dilim"
+    },
+    {
+     "id": "unlock_12m",
+     "name": "12 ay içindeki kilit açılışı",
+     "value": 0.0,
+     "percentile": 0.6719,
+     "basis": "sector",
+     "display": "%0",
+     "tier": "üst dilim"
     }
    ]
   },
   {
    "id": "value_capture",
    "name": "Değer yakalama",
-   "score": 7.0,
-   "has_data": false,
+   "score": 13.7,
+   "has_data": true,
    "weight": 15,
-   "percentile": null,
-   "tier": null,
-   "metrics": []
+   "percentile": 0.6548,
+   "tier": "orta dilim",
+   "metrics": [
+    {
+     "id": "token_need",
+     "name": "Token gerekli mi",
+     "value": 1.0,
+     "percentile": 0.686,
+     "basis": "sector",
+     "display": "Zorunlu",
+     "tier": "üst dilim"
+    }
+   ]
   },
   {
    "id": "usage",
    "name": "Kullanım ve büyüme",
-   "score": 7.5,
+   "score": 7.6,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.3056,
+   "percentile": 0.3099,
    "tier": "alt dilim",
    "metrics": [
     {
      "id": "revenue_trend",
      "name": "Gelir trendi (90 gün)",
-     "value": 0.423071,
-     "percentile": 0.2715,
+     "value": 0.414207,
+     "percentile": 0.2739,
      "basis": "sector",
-     "display": "−%58",
+     "display": "−%59",
      "tier": "alt dilim"
     },
     {
      "id": "active_devs",
      "name": "Aktif geliştirici sayısı (90 gün)",
      "value": 4.0,
-     "percentile": 0.4784,
+     "percentile": 0.4856,
      "basis": "sector",
      "display": "4",
      "tier": "orta dilim"
@@ -147,17 +170,17 @@
   {
    "id": "liquidity",
    "name": "Likidite",
-   "score": 9.5,
+   "score": 9.4,
    "has_data": true,
    "weight": 15,
-   "percentile": 0.3721,
+   "percentile": 0.369,
    "tier": "orta dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 323.0,
-     "percentile": 0.9356,
+     "percentile": 0.9343,
      "basis": "sector",
      "display": "323",
      "tier": "üst dilim"
@@ -166,7 +189,7 @@
      "id": "spread",
      "name": "Alış-satış farkı",
      "value": 0.5002,
-     "percentile": 0.4386,
+     "percentile": 0.4271,
      "basis": "sector",
      "display": "%0,50",
      "tier": "orta dilim"
@@ -175,7 +198,7 @@
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
      "value": 0.381,
-     "percentile": 0.0458,
+     "percentile": 0.0457,
      "basis": "sector",
      "display": "%38",
      "tier": "alt dilim"
@@ -228,6 +251,10 @@
   [
    "2026-12-02",
    46.83
+  ],
+  [
+   "2026-12-04",
+   47.2
   ]
  ],
  "changes": [
@@ -276,35 +303,35 @@
   }
  ],
  "trend": {
-  "rank_now": 565,
+  "rank_now": 537,
   "rank_start": 506,
   "score": 0,
   "rise": 0,
-  "steady": 33,
+  "steady": 17,
   "calm": 0,
-  "weeks_up": 4,
-  "weeks_down": 5,
+  "weeks_up": 2,
+  "weeks_down": 6,
   "weeks_total": 12,
   "weekly": [
    1,
    -1,
    0,
-   0,
    -1,
    -1,
    0,
    -1,
-   1,
+   0,
+   0,
    -1,
    1,
-   1
+   -1
   ],
   "labels": [],
-  "trend": "flat",
+  "trend": "falling",
   "supply_share": 0.0,
   "eligible": false,
   "window_days": 90,
-  "score_change": -14.6,
+  "score_change": -14.2,
   "double": false
  },
  "chain": {
@@ -328,73 +355,97 @@
  "hacks_12m": [],
  "defillama_url": null,
  "research": null,
- "token_utility": null,
- "usage_evidence": null,
- "allocation": null,
+ "token_utility": {
+  "level": "required",
+  "uses": [
+   "network_fees",
+   "stake_to_operate"
+  ],
+  "source": "https://docs.waves.tech/en/blockchain/token/waves",
+  "note": "WAVES, ağda işlem ücretlerinin ödenmesi ve blok üretim düğümü çalıştırmak için (en az 1.000 WAVES) zorunludur.",
+  "researched_at": "2026-12-02"
+ },
+ "usage_evidence": {
+  "metric": "Total Value Locked",
+  "value": 5970000.0,
+  "unit": "USD",
+  "as_of": "2026-11-30",
+  "confirmed": true,
+  "source": "https://defillama.com/chain/waves",
+  "note": "DefiLlama verilerine göre Waves blokzincirindeki toplam kilitli değer (TVL) 30 Kasım 2026 itibarıyla 5,97 milyon dolardır.",
+  "researched_at": "2026-12-02"
+ },
+ "allocation": {
+  "insiders": 0.15,
+  "vesting_end": "2016-06",
+  "source": "https://blog.waves.tech/how-to-participate-in-the-waves-ico-87d04a6d043c",
+  "note": "100 milyonluk ilk arzın %15'i geliştirici ekip ve stratejik ortaklara ayrılmış, Haziran 2016'da serbest kalmıştır.",
+  "researched_at": "2026-12-02"
+ },
  "value_transfer_pending": null,
  "usage_share": {
   "category": "Chain",
   "peers": "chains",
-  "protocols": 38,
+  "protocols": 37,
   "quarters": [
-   0.003258,
-   0.01192,
-   0.008503,
-   0.005277,
-   0.002328
+   0.003321,
+   0.01201,
+   0.008397,
+   0.00522,
+   0.00226
   ]
  },
  "last90": {
-  "end": "2026-12-02",
+  "end": "2026-12-04",
   "fees_weekly": [
-   351.0,
-   482.0,
-   357.0,
-   150.0,
-   108.0,
-   102.0,
-   164.0,
+   419.0,
+   454.0,
+   292.0,
+   118.0,
+   107.0,
    127.0,
-   120.0,
-   127.76,
-   88.85,
-   90.65,
-   92.71
+   154.0,
+   115.0,
+   135.0,
+   105.72,
+   87.3,
+   93.88,
+   97.7
   ],
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-02",
-   "2026-09-09",
-   "2026-09-16",
-   "2026-09-23",
-   "2026-09-30",
-   "2026-10-07",
-   "2026-10-14",
-   "2026-10-21",
-   "2026-10-28",
-   "2026-11-04",
-   "2026-11-11",
-   "2026-11-18",
-   "2026-11-25",
-   "2026-12-02"
+   "2026-09-04",
+   "2026-09-11",
+   "2026-09-18",
+   "2026-09-25",
+   "2026-10-02",
+   "2026-10-09",
+   "2026-10-16",
+   "2026-10-23",
+   "2026-10-30",
+   "2026-11-06",
+   "2026-11-13",
+   "2026-11-20",
+   "2026-11-27",
+   "2026-12-04"
   ],
   "supply_values": [
-   136682000.0,
-   137288000.0,
-   137887000.0,
-   138248000.0,
-   138309000.0,
-   138369000.0,
-   138430000.0,
-   138490000.0,
-   138543000.0,
-   138605000.0,
-   138699000.0,
-   138901000.0,
-   139106000.0,
-   139324000.0
+   136855000.0,
+   137458000.0,
+   138067000.0,
+   138265000.0,
+   138326000.0,
+   138386000.0,
+   138447000.0,
+   138507000.0,
+   138562000.0,
+   138623000.0,
+   138756000.0,
+   138958000.0,
+   139164000.0,
+   139357000.0
   ],
-  "supply_change": 0.0193,
+  "supply_change": 0.0183,
   "supply_days": 91
  },
  "exchanges": [
@@ -403,10 +454,18 @@
   "KuCoin",
   "HTX"
  ],
- "delisted": [],
+ "delisted": [
+  {
+   "exchange": "MEXC",
+   "date": "2026-12-02",
+   "symbol": "WAVES",
+   "tier": "broad"
+  }
+ ],
  "recorded": {
   "depth_2pct_usd": 1674.55,
   "major_volume_share": 0.2193,
-  "depth_to_mc": 7.8e-05
+  "depth_to_mc": 7.7e-05,
+  "insider_share": 0.15
  }
 }

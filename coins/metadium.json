@@ -9,13 +9,13 @@
  "us_exchanges": [],
  "sector": "infra",
  "sector_name": "Altyapı",
- "total": 52,
- "total_exact": 51.76,
- "band": "Orta",
- "delta": 0.1,
+ "total": 48,
+ "total_exact": 48.0,
+ "band": "Zayıf",
+ "delta": -3.8,
  "confidence": {
-  "parts": 3,
-  "level": "Düşük"
+  "parts": 4,
+  "level": "Orta"
  },
  "flags": [],
  "notes": [],
@@ -25,7 +25,7 @@
   "text": "Kendi blokzinciri: arzını ağın açık kuralı belirler; azami arzın tamamı çıkarıldı, arz artmaz."
  },
  "revenue_unmeasured": false,
- "date": "2026-12-02",
+ "date": "2026-12-04",
  "formula_version": "1.29.0",
  "eligible_for_top": false,
  "missing": [
@@ -59,7 +59,7 @@
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
      "value": 0.874804,
-     "percentile": 0.784,
+     "percentile": 0.7815,
      "basis": "sector",
      "display": "%87",
      "tier": "üst dilim"
@@ -68,7 +68,7 @@
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
      "value": 1.143113,
-     "percentile": 0.8033,
+     "percentile": 0.8008,
      "basis": "sector",
      "display": "1,14×",
      "tier": "üst dilim"
@@ -76,8 +76,8 @@
     {
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
-     "value": 0.003366,
-     "percentile": 0.5469,
+     "value": 0.003294,
+     "percentile": 0.5463,
      "basis": "sector",
      "display": "+%0,3",
      "tier": "orta dilim"
@@ -87,17 +87,36 @@
   {
    "id": "value_capture",
    "name": "Değer yakalama",
-   "score": 7.0,
-   "has_data": false,
+   "score": 11.5,
+   "has_data": true,
    "weight": 15,
-   "percentile": null,
-   "tier": null,
-   "metrics": []
+   "percentile": 0.625,
+   "tier": "orta dilim",
+   "metrics": [
+    {
+     "id": "buyback_burn",
+     "name": "Geri alım / yakım",
+     "value": 0.0,
+     "percentile": 0.1808,
+     "basis": "universe",
+     "display": "Yok",
+     "tier": "alt dilim"
+    },
+    {
+     "id": "token_need",
+     "name": "Token gerekli mi",
+     "value": 1.0,
+     "percentile": 0.7703,
+     "basis": "universe",
+     "display": "Zorunlu",
+     "tier": "üst dilim"
+    }
+   ]
   },
   {
    "id": "usage",
    "name": "Kullanım ve büyüme",
-   "score": 11.2,
+   "score": 11.3,
    "has_data": true,
    "weight": 25,
    "percentile": 0.619,
@@ -107,7 +126,7 @@
      "id": "active_devs",
      "name": "Aktif geliştirici sayısı (90 gün)",
      "value": 5.0,
-     "percentile": 0.5604,
+     "percentile": 0.5635,
      "basis": "sector",
      "display": "5",
      "tier": "orta dilim"
@@ -117,17 +136,17 @@
   {
    "id": "liquidity",
    "name": "Likidite",
-   "score": 10.3,
+   "score": 0.8,
    "has_data": true,
    "weight": 15,
-   "percentile": 0.3333,
+   "percentile": 0.0,
    "tier": "alt dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 13.0,
-     "percentile": 0.0204,
+     "percentile": 0.0193,
      "basis": "sector",
      "display": "13",
      "tier": "alt dilim"
@@ -135,25 +154,38 @@
     {
      "id": "spread",
      "name": "Alış-satış farkı",
-     "value": 0.3679,
-     "percentile": 0.5492,
+     "value": 0.8495,
+     "percentile": 0.0916,
      "basis": "sector",
-     "display": "%0,37",
-     "tier": "orta dilim"
+     "display": "%0,85",
+     "tier": "alt dilim"
     },
     {
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
-     "value": 0.0,
-     "percentile": 0.9727,
+     "value": 0.75,
+     "percentile": 0.0022,
      "basis": "sector",
-     "display": "%0",
-     "tier": "üst dilim"
+     "display": "%75",
+     "tier": "alt dilim"
     }
    ]
   }
  ],
- "reasons": [],
+ "reasons": [
+  {
+   "text": "Şüpheli işlem çiftlerinin oranı arttı.",
+   "part": "liquidity",
+   "delta": -7.14,
+   "label": "Şüpheli işlem çiftlerinin oranı arttı. (Likidite −7,1)"
+  },
+  {
+   "text": "Geri alım / yakım verisi artık mevcut.",
+   "part": "value_capture",
+   "delta": 3.36,
+   "label": "Geri alım / yakım verisi artık mevcut. (Değer yakalama +3,4)"
+  }
+ ],
  "history": [
   [
    "2026-10-23",
@@ -238,6 +270,10 @@
   [
    "2026-12-02",
    51.76
+  ],
+  [
+   "2026-12-04",
+   48.0
   ]
  ],
  "changes": [
@@ -259,6 +295,27 @@
      "part": "liquidity",
      "delta": 4.88,
      "label": "Alış-satış farkı verisi artık mevcut. (Likidite +4,9)"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "delta": -3.8,
+   "from": 51.8,
+   "to": 48.0,
+   "event": false,
+   "reasons": [
+    {
+     "text": "Şüpheli işlem çiftlerinin oranı arttı.",
+     "part": "liquidity",
+     "delta": -7.14,
+     "label": "Şüpheli işlem çiftlerinin oranı arttı. (Likidite −7,1)"
+    },
+    {
+     "text": "Geri alım / yakım verisi artık mevcut.",
+     "part": "value_capture",
+     "delta": 3.36,
+     "label": "Geri alım / yakım verisi artık mevcut. (Değer yakalama +3,4)"
     }
    ]
   }
@@ -286,44 +343,35 @@
   }
  ],
  "trend": {
-  "rank_now": 797,
-  "rank_start": 817,
-  "score": 22,
-  "rise": 22,
+  "rank_now": 802,
+  "rank_start": 827,
+  "score": 17,
+  "rise": 11,
   "steady": 33,
   "calm": 0,
   "weeks_up": 4,
-  "weeks_down": 4,
+  "weeks_down": 3,
   "weeks_total": 12,
   "weekly": [
    1,
    -1,
    -1,
    -1,
+   1,
    0,
    0,
    0,
    0,
-   -1,
    1,
    1,
-   1
+   0
   ],
-  "labels": [
-   {
-    "id": "spike",
-    "text": "Ani sıçrama"
-   },
-   {
-    "id": "wavy",
-    "text": "Dalgalı"
-   }
-  ],
-  "trend": "rising",
-  "supply_share": 0.02,
+  "labels": [],
+  "trend": "flat",
+  "supply_share": 0.05,
   "eligible": false,
   "window_days": 90,
-  "score_change": 11.8,
+  "score_change": 8.0,
   "double": false
  },
  "chain": {
@@ -339,38 +387,71 @@
   "closed": []
  },
  "funding_rounds": [],
- "investors": [],
- "investors_source": null,
+ "investors": [
+  "1kx",
+  "500 Startups",
+  "Arrington Capital",
+  "BitScale Capital"
+ ],
+ "investors_source": "https://icodrops.com/metadium/",
  "angel_investors": [],
  "angel_investors_source": null,
  "angel_investors_estimated": false,
  "hacks_12m": [],
  "defillama_url": null,
- "research": null,
- "token_utility": null,
- "usage_evidence": null,
- "allocation": null,
+ "research": {
+  "provider": "gemini",
+  "researched_at": "2026-12-02"
+ },
+ "token_utility": {
+  "level": "required",
+  "uses": [
+   "network_fees",
+   "stake_to_operate",
+   "governance"
+  ],
+  "source": "https://metadium.com/whitepaper",
+  "note": "META, blokzincir işlem ücretlerini ödemek, madenci/doğrulayıcı olmak için stake etmek ve yönetişim için zorunludur.",
+  "researched_at": "2026-12-02"
+ },
+ "usage_evidence": {
+  "metric": "Total Transactions",
+  "value": 183173740.0,
+  "unit": "transactions",
+  "as_of": "2026-12-02",
+  "confirmed": true,
+  "source": "https://explorer.metadium.com/",
+  "note": "Metadium ana ağ blok gezgini verilerine göre ağda toplam 183.173.740 adet işlem kaydedilmiştir.",
+  "researched_at": "2026-12-02"
+ },
+ "allocation": {
+  "insiders": 0.67,
+  "vesting_end": null,
+  "source": "https://icodrops.com/metadium/",
+  "note": "Arzın %50'si özel satış yatırımcılarına, %17'si ise ekip ve danışmanlara ayrılmıştır.",
+  "researched_at": "2026-12-02"
+ },
  "value_transfer_pending": null,
  "usage_share": null,
  "last90": {
-  "end": "2026-12-02",
+  "end": "2026-12-04",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-02",
-   "2026-09-09",
-   "2026-09-16",
-   "2026-09-23",
-   "2026-09-30",
-   "2026-10-07",
-   "2026-10-14",
-   "2026-10-21",
-   "2026-10-28",
-   "2026-11-04",
-   "2026-11-11",
-   "2026-11-18",
-   "2026-11-25",
-   "2026-12-02"
+   "2026-09-04",
+   "2026-09-11",
+   "2026-09-18",
+   "2026-09-25",
+   "2026-10-02",
+   "2026-10-09",
+   "2026-10-16",
+   "2026-10-23",
+   "2026-10-30",
+   "2026-11-06",
+   "2026-11-13",
+   "2026-11-20",
+   "2026-11-27",
+   "2026-12-04"
   ],
   "supply_values": [
    1743610000.0,
@@ -397,8 +478,9 @@
  ],
  "delisted": [],
  "recorded": {
-  "depth_2pct_usd": 2217.57,
-  "major_volume_share": 0.9908,
-  "depth_to_mc": 0.000197
+  "depth_2pct_usd": 5258.19,
+  "major_volume_share": 1.0,
+  "depth_to_mc": 0.000484,
+  "insider_share": 0.67
  }
 }

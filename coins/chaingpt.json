@@ -1,5 +1,5 @@
 {
- "rank": 70,
+ "rank": 74,
  "slug": "chaingpt",
  "symbol": "CGPT",
  "name": "ChainGPT",
@@ -10,12 +10,12 @@
  "sector": "ai",
  "sector_name": "Yapay zekâ",
  "total": 48,
- "total_exact": 47.88,
+ "total_exact": 47.91,
  "band": "Zayıf",
- "delta": 0.5,
+ "delta": 0.0,
  "confidence": {
-  "parts": 4,
-  "level": "Orta"
+  "parts": 5,
+  "level": "Yüksek"
  },
  "flags": [],
  "notes": [],
@@ -25,7 +25,7 @@
   "text": "Kontrat yeni token basamıyor ve sonradan değiştirilemiyor."
  },
  "revenue_unmeasured": true,
- "date": "2026-12-02",
+ "date": "2026-12-04",
  "formula_version": "1.29.0",
  "eligible_for_top": true,
  "missing": [],
@@ -39,19 +39,19 @@
   {
    "id": "valuation",
    "name": "Değerleme",
-   "score": 3.0,
+   "score": 2.9,
    "has_data": true,
    "weight": 15,
-   "percentile": 0.1349,
+   "percentile": 0.1301,
    "tier": "alt dilim",
    "metrics": [
     {
      "id": "mc_to_tvl",
      "name": "Piyasa değeri / kilitli varlık",
-     "value": 296.483631,
-     "percentile": 0.15,
+     "value": 292.113252,
+     "percentile": 0.1441,
      "basis": "universe",
-     "display": "296×",
+     "display": "292×",
      "tier": "alt dilim"
     }
    ]
@@ -59,7 +59,7 @@
   {
    "id": "supply",
    "name": "Arz baskısı",
-   "score": 13.3,
+   "score": 13.7,
    "has_data": true,
    "weight": 30,
    "percentile": 0.7619,
@@ -68,8 +68,8 @@
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
-     "value": 0.935003,
-     "percentile": 0.7551,
+     "value": 0.935005,
+     "percentile": 0.7532,
      "basis": "sector",
      "display": "%94",
      "tier": "üst dilim"
@@ -77,8 +77,8 @@
     {
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
-     "value": 1.071911,
-     "percentile": 0.786,
+     "value": 1.071909,
+     "percentile": 0.7842,
      "basis": "sector",
      "display": "1,07×",
      "tier": "üst dilim"
@@ -86,28 +86,47 @@
     {
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
-     "value": 1e-06,
-     "percentile": 0.4575,
+     "value": 3e-06,
+     "percentile": 0.4554,
      "basis": "sector",
      "display": "%0",
      "tier": "orta dilim"
+    },
+    {
+     "id": "unlock_12m",
+     "name": "12 ay içindeki kilit açılışı",
+     "value": 0.0,
+     "percentile": 0.7426,
+     "basis": "sector",
+     "display": "%0",
+     "tier": "üst dilim"
     }
    ]
   },
   {
    "id": "value_capture",
    "name": "Değer yakalama",
-   "score": 7.0,
-   "has_data": false,
+   "score": 5.8,
+   "has_data": true,
    "weight": 10,
-   "percentile": null,
-   "tier": null,
-   "metrics": []
+   "percentile": 0.2031,
+   "tier": "alt dilim",
+   "metrics": [
+    {
+     "id": "token_need",
+     "name": "Token gerekli mi",
+     "value": 0.5,
+     "percentile": 0.2895,
+     "basis": "sector",
+     "display": "Kısmen",
+     "tier": "alt dilim"
+    }
+   ]
   },
   {
    "id": "usage",
    "name": "Kullanım ve büyüme",
-   "score": 9.2,
+   "score": 9.3,
    "has_data": true,
    "weight": 30,
    "percentile": 0.4643,
@@ -117,7 +136,7 @@
      "id": "active_devs",
      "name": "Aktif geliştirici sayısı (90 gün)",
      "value": 3.0,
-     "percentile": 0.4579,
+     "percentile": 0.4651,
      "basis": "universe",
      "display": "3",
      "tier": "orta dilim"
@@ -137,7 +156,7 @@
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 230.0,
-     "percentile": 0.858,
+     "percentile": 0.8579,
      "basis": "sector",
      "display": "230",
      "tier": "üst dilim"
@@ -146,7 +165,7 @@
      "id": "spread",
      "name": "Alış-satış farkı",
      "value": 0.5203,
-     "percentile": 0.3343,
+     "percentile": 0.3329,
      "basis": "sector",
      "display": "%0,52",
      "tier": "alt dilim"
@@ -155,7 +174,7 @@
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
      "value": 0.0789,
-     "percentile": 0.7702,
+     "percentile": 0.7683,
      "basis": "sector",
      "display": "%7,9",
      "tier": "üst dilim"
@@ -164,7 +183,7 @@
      "id": "audits",
      "name": "Denetim sayısı",
      "value": 0.0,
-     "percentile": 0.2785,
+     "percentile": 0.277,
      "basis": "universe",
      "display": "0",
      "tier": "alt dilim"
@@ -333,6 +352,10 @@
   [
    "2026-12-02",
    47.88
+  ],
+  [
+   "2026-12-04",
+   47.91
   ]
  ],
  "changes": [
@@ -475,26 +498,26 @@
   }
  ],
  "trend": {
-  "rank_now": 801,
-  "rank_start": 687,
+  "rank_now": 795,
+  "rank_start": 663,
   "score": 0,
   "rise": 0,
-  "steady": 42,
+  "steady": 25,
   "calm": 0,
-  "weeks_up": 5,
-  "weeks_down": 6,
+  "weeks_up": 3,
+  "weeks_down": 7,
   "weeks_total": 12,
   "weekly": [
    -1,
-   -1,
+   0,
    0,
    1,
    1,
-   1,
    -1,
    -1,
+   -1,
    1,
-   1,
+   -1,
    -1,
    -1
   ],
@@ -503,7 +526,7 @@
   "supply_share": 0.0,
   "eligible": false,
   "window_days": 90,
-  "score_change": 0.1,
+  "score_change": 0.2,
   "double": false
  },
  "chain": {
@@ -517,54 +540,91 @@
   "closed": []
  },
  "funding_rounds": [],
- "investors": [],
- "investors_source": null,
+ "investors": [
+  "Outlier Ventures",
+  "Waterdrip Capital",
+  "X21 Digital",
+  "Dutch Crypto Investors",
+  "OIG Capital",
+  "PAKA",
+  "NewTribe Capital",
+  "Founderheads"
+ ],
+ "investors_source": "https://www.rootdata.com/projects/detail/ChainGPT?k=OTkzMQ%3D%3D",
  "angel_investors": [],
  "angel_investors_source": null,
  "angel_investors_estimated": false,
  "hacks_12m": [],
  "defillama_url": "https://defillama.com/protocol/chaingpt",
- "research": null,
- "token_utility": null,
- "usage_evidence": null,
- "allocation": null,
+ "research": {
+  "provider": "gemini",
+  "researched_at": "2026-12-02"
+ },
+ "token_utility": {
+  "level": "partial",
+  "uses": [
+   "service_payment",
+   "governance",
+   "emission_rewards"
+  ],
+  "source": "https://docs.chaingpt.org/",
+  "note": "CGPT, yapay zekâ araçlarına erişim ödemelerinde, DAO yönetiminde oylamada ve staking ödüllerinde kullanılır.",
+  "researched_at": "2026-12-02"
+ },
+ "usage_evidence": {
+  "metric": "TVL",
+  "value": 37633.0,
+  "unit": "USD",
+  "as_of": "2026-12-02",
+  "confirmed": true,
+  "source": "https://defillama.com/protocol/chaingpt",
+  "note": "DefiLlama verilerine göre 2 Aralık 2026 itibarıyla ChainGPT genelinde kilitli toplam değer 37.633 USD'dir.",
+  "researched_at": "2026-12-02"
+ },
+ "allocation": {
+  "insiders": 0.334,
+  "vesting_end": "2026-10",
+  "source": "https://dropstab.com/coins/chaingpt/vesting",
+  "note": "Ekip (%10), danışmanlar (%3), özel satışlar (%15,9) ve KOL'lara (%4,5) ayrılan kilitler Ekim 2026 itibarıyla tamamlanmıştır.",
+  "researched_at": "2026-12-02"
+ },
  "value_transfer_pending": null,
  "usage_share": null,
  "last90": {
-  "end": "2026-12-02",
+  "end": "2026-12-04",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-02",
-   "2026-09-09",
-   "2026-09-16",
-   "2026-09-23",
-   "2026-09-30",
-   "2026-10-07",
-   "2026-10-14",
-   "2026-10-21",
-   "2026-10-28",
-   "2026-11-04",
-   "2026-11-11",
-   "2026-11-18",
-   "2026-11-25",
-   "2026-12-02"
+   "2026-09-04",
+   "2026-09-11",
+   "2026-09-18",
+   "2026-09-25",
+   "2026-10-02",
+   "2026-10-09",
+   "2026-10-16",
+   "2026-10-23",
+   "2026-10-30",
+   "2026-11-06",
+   "2026-11-13",
+   "2026-11-20",
+   "2026-11-27",
+   "2026-12-04"
   ],
   "supply_values": [
    932912000.0,
-   932978000.0,
    932983000.0,
-   933064000.0,
-   933068000.0,
-   932792000.0,
-   932932000.0,
-   932945000.0,
-   932956000.0,
-   933009000.0,
-   933017000.0,
+   933050000.0,
+   933067000.0,
+   933067000.0,
+   932797000.0,
+   932933000.0,
+   932951000.0,
+   932957000.0,
+   933010000.0,
    933020000.0,
-   933035000.0,
-   932914000.0
+   933030000.0,
+   933036000.0,
+   932915000.0
   ],
   "supply_change": 0.0,
   "supply_days": 91
@@ -582,6 +642,7 @@
   "depth_2pct_usd": 42691.04,
   "major_volume_share": 0.1858,
   "holder_count": 75788,
-  "depth_to_mc": 0.003826
+  "depth_to_mc": 0.003885,
+  "insider_share": 0.334
  }
 }

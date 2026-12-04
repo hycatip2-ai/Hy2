@@ -11,10 +11,10 @@
  ],
  "sector": "l1l2",
  "sector_name": "Katman 1/2",
- "total": 50,
- "total_exact": 49.53,
+ "total": 44,
+ "total_exact": 44.23,
  "band": "Zayıf",
- "delta": 0.0,
+ "delta": -5.3,
  "confidence": {
   "parts": 4,
   "level": "Orta"
@@ -23,6 +23,10 @@
   {
    "id": "top10_concentration",
    "text": "Arzın büyük kısmı az sayıda cüzdanda toplandı."
+  },
+  {
+   "id": "hack_12m",
+   "text": "Son 12 ay içinde bir güvenlik ihlali (hack) yaşandı."
   }
  ],
  "notes": [],
@@ -34,7 +38,7 @@
   "researched_at": "2026-11-29"
  },
  "revenue_unmeasured": false,
- "date": "2026-12-02",
+ "date": "2026-12-04",
  "formula_version": "1.29.0",
  "eligible_for_top": false,
  "missing": [
@@ -42,7 +46,7 @@
   "gelir trendi",
   "arz kuralı"
  ],
- "penalty": 5.0,
+ "penalty": 10.0,
  "bonus": 0.0,
  "contract": {
   "chain": "Ethereum",
@@ -62,17 +66,17 @@
   {
    "id": "supply",
    "name": "Arz baskısı",
-   "score": 6.6,
+   "score": 6.7,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.2558,
+   "percentile": 0.2619,
    "tier": "alt dilim",
    "metrics": [
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
      "value": 0.278222,
-     "percentile": 0.1405,
+     "percentile": 0.1438,
      "basis": "sector",
      "display": "%28",
      "tier": "alt dilim"
@@ -81,7 +85,7 @@
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
      "value": 3.59425,
-     "percentile": 0.1429,
+     "percentile": 0.1463,
      "basis": "sector",
      "display": "3,59×",
      "tier": "alt dilim"
@@ -90,7 +94,7 @@
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
      "value": 0.0,
-     "percentile": 0.7058,
+     "percentile": 0.7095,
      "basis": "sector",
      "display": "%0",
      "tier": "üst dilim"
@@ -100,17 +104,17 @@
   {
    "id": "value_capture",
    "name": "Değer yakalama",
-   "score": 10.9,
+   "score": 10.5,
    "has_data": true,
    "weight": 15,
-   "percentile": 0.5,
+   "percentile": 0.4405,
    "tier": "orta dilim",
    "metrics": [
     {
      "id": "buyback_burn",
      "name": "Geri alım / yakım",
      "value": 0.0,
-     "percentile": 0.2085,
+     "percentile": 0.2056,
      "basis": "sector",
      "display": "Yok",
      "tier": "alt dilim"
@@ -119,7 +123,7 @@
      "id": "token_need",
      "name": "Token gerekli mi",
      "value": 1.0,
-     "percentile": 0.7166,
+     "percentile": 0.686,
      "basis": "sector",
      "display": "Zorunlu",
      "tier": "üst dilim"
@@ -132,14 +136,14 @@
    "score": 19.2,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.9583,
+   "percentile": 0.9577,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "active_devs",
      "name": "Aktif geliştirici sayısı (90 gün)",
      "value": 25.0,
-     "percentile": 0.9585,
+     "percentile": 0.9581,
      "basis": "sector",
      "display": "25",
      "tier": "üst dilim"
@@ -149,17 +153,17 @@
   {
    "id": "liquidity",
    "name": "Likidite",
-   "score": 9.5,
+   "score": 9.4,
    "has_data": true,
    "weight": 15,
-   "percentile": 0.3895,
+   "percentile": 0.381,
    "tier": "orta dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 147.0,
-     "percentile": 0.5089,
+     "percentile": 0.499,
      "basis": "sector",
      "display": "147",
      "tier": "orta dilim"
@@ -168,7 +172,7 @@
      "id": "spread",
      "name": "Alış-satış farkı",
      "value": 0.4874,
-     "percentile": 0.458,
+     "percentile": 0.4469,
      "basis": "sector",
      "display": "%0,49",
      "tier": "orta dilim"
@@ -177,7 +181,7 @@
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
      "value": 0.2059,
-     "percentile": 0.4568,
+     "percentile": 0.4661,
      "basis": "sector",
      "display": "%21",
      "tier": "orta dilim"
@@ -185,7 +189,14 @@
    ]
   }
  ],
- "reasons": [],
+ "reasons": [
+  {
+   "text": "Son 12 ay içinde bir güvenlik ihlali (hack) yaşandı.",
+   "part": "penalty",
+   "delta": -5.0,
+   "label": "Son 12 ay içinde bir güvenlik ihlali (hack) yaşandı. (Uyarı −5,0)"
+  }
+ ],
  "history": [
   [
    "2026-10-23",
@@ -346,6 +357,10 @@
   [
    "2026-12-02",
    49.53
+  ],
+  [
+   "2026-12-04",
+   44.23
   ]
  ],
  "changes": [
@@ -399,6 +414,21 @@
      "label": "Geri alım / yakım verisi artık mevcut. (Değer yakalama +3,0)"
     }
    ]
+  },
+  {
+   "date": "2026-12-04",
+   "delta": -5.3,
+   "from": 49.5,
+   "to": 44.2,
+   "event": true,
+   "reasons": [
+    {
+     "text": "Son 12 ay içinde bir güvenlik ihlali (hack) yaşandı.",
+     "part": "penalty",
+     "delta": -5.0,
+     "label": "Son 12 ay içinde bir güvenlik ihlali (hack) yaşandı. (Uyarı −5,0)"
+    }
+   ]
   }
  ],
  "events": [
@@ -415,16 +445,30 @@
      "label": "Arzın büyük kısmı az sayıda cüzdanda toplandı. (Uyarı −5,0)"
     }
    ]
+  },
+  {
+   "date": "2026-12-04",
+   "delta": -5.3,
+   "from": 49.5,
+   "to": 44.2,
+   "reasons": [
+    {
+     "text": "Son 12 ay içinde bir güvenlik ihlali (hack) yaşandı.",
+     "part": "penalty",
+     "delta": -5.0,
+     "label": "Son 12 ay içinde bir güvenlik ihlali (hack) yaşandı. (Uyarı −5,0)"
+    }
+   ]
   }
  ],
  "trend": {
-  "rank_now": 534,
-  "rank_start": 406,
+  "rank_now": 521,
+  "rank_start": 413,
   "score": 0,
   "rise": 0,
-  "steady": 33,
+  "steady": 25,
   "calm": 0,
-  "weeks_up": 4,
+  "weeks_up": 3,
   "weeks_down": 8,
   "weeks_total": 12,
   "weekly": [
@@ -433,7 +477,7 @@
    1,
    -1,
    1,
-   1,
+   0,
    -1,
    -1,
    -1,
@@ -446,7 +490,7 @@
   "supply_share": 0.0,
   "eligible": false,
   "window_days": 90,
-  "score_change": 2.2,
+  "score_change": -3.1,
   "double": false
  },
  "chain": {
@@ -464,14 +508,42 @@
   "closed": []
  },
  "funding_rounds": [],
- "investors": [],
- "investors_source": null,
- "angel_investors": [],
- "angel_investors_source": null,
+ "investors": [
+  "Paradigm",
+  "Andreessen Horowitz (a16z)",
+  "Coinbase Ventures",
+  "HashKey Capital",
+  "A Capital",
+  "Ethereal Ventures",
+  "Libertus Capital",
+  "Variant Fund",
+  "Nascent",
+  "imToken",
+  "Scalar Capital",
+  "DeFi Alliance",
+  "IOSG Ventures",
+  "ZK Validator",
+  "Fenbushi Capital",
+  "ConsenSys"
+ ],
+ "investors_source": "https://dropstab.com/coins/aztec",
+ "angel_investors": [
+  "Vitalik Buterin",
+  "Anthony Sassano",
+  "Stani Kulechov",
+  "Charlie Songhurst",
+  "Jeffrey Tarrant",
+  "Mariano Conti",
+  "DeFi Dad"
+ ],
+ "angel_investors_source": "https://icodrops.com/aztec/",
  "angel_investors_estimated": false,
  "hacks_12m": [],
  "defillama_url": null,
- "research": null,
+ "research": {
+  "provider": "gemini",
+  "researched_at": "2026-12-02"
+ },
  "token_utility": {
   "level": "required",
   "uses": [
@@ -495,33 +567,33 @@
   "researched_at": "2026-11-29"
  },
  "allocation": {
-  "insiders": 0.4831,
-  "vesting_end": "2028-02",
-  "source": "https://aztec.network/technical-whitepaper",
-  "note": "İçeriden öğrenenler (ekip ve yatırımcılar) toplam arzın %48,31'ine sahiptir ve kilit açılımları 2028'e kadar sürmektedir.",
-  "researched_at": "2026-11-29"
+  "insiders": 0.4832,
+  "vesting_end": "2028-11",
+  "source": "https://dropstab.com/coins/aztec",
+  "note": "Yatırımcı (%27,26) ve çekirdek ekip (%21,06) payı toplam %48,32 olup 12 ay kilit ve 24 ay lineer hak edişle Kasım 2028'de tamamlanır.",
+  "researched_at": "2026-12-02"
  },
  "value_transfer_pending": null,
  "usage_share": null,
  "last90": {
-  "end": "2026-12-02",
+  "end": "2026-12-04",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-02",
-   "2026-09-09",
-   "2026-09-16",
-   "2026-09-23",
-   "2026-09-30",
-   "2026-10-07",
-   "2026-10-14",
-   "2026-10-21",
-   "2026-10-28",
-   "2026-11-04",
-   "2026-11-11",
-   "2026-11-18",
-   "2026-11-25",
-   "2026-12-02"
+   "2026-09-04",
+   "2026-09-11",
+   "2026-09-18",
+   "2026-09-25",
+   "2026-10-02",
+   "2026-10-09",
+   "2026-10-16",
+   "2026-10-23",
+   "2026-10-30",
+   "2026-11-06",
+   "2026-11-13",
+   "2026-11-20",
+   "2026-11-27",
+   "2026-12-04"
   ],
   "supply_values": [
    2879600000.0,
@@ -556,7 +628,7 @@
   "depth_2pct_usd": 56677.28,
   "major_volume_share": 0.1506,
   "holder_count": 2,
-  "depth_to_mc": 0.002415,
-  "insider_share": 0.4831
+  "depth_to_mc": 0.002432,
+  "insider_share": 0.4832
  }
 }

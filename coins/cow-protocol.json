@@ -11,30 +11,34 @@
  ],
  "sector": "defi",
  "sector_name": "DeFi",
- "total": 48,
- "total_exact": 47.62,
- "band": "Zayıf",
- "delta": 0.1,
+ "total": 57,
+ "total_exact": 57.12,
+ "band": "Orta",
+ "delta": 9.5,
  "confidence": {
   "parts": 4,
   "level": "Orta"
  },
  "flags": [],
  "notes": [],
- "earns": null,
+ "earns": {
+  "yield": null,
+  "revenue_90d": null,
+  "source": "research"
+ },
  "supply": {
   "status": "unchecked",
   "text": "Kontrat sonradan değiştirilebiliyor ama yetkili (okunamayan bir yetkili) görünmüyor; arz son bir yılda artmadı. Kendin araştır."
  },
  "revenue_unmeasured": false,
- "date": "2026-12-02",
+ "date": "2026-12-04",
  "formula_version": "1.29.0",
  "eligible_for_top": false,
  "missing": [
   "arz kuralı"
  ],
  "penalty": 0.0,
- "bonus": 0.0,
+ "bonus": 5.0,
  "contract": {
   "chain": "Ethereum",
   "address": "0xdef1ca1fb7fbcdc777520aa7f396b4e015f497ab"
@@ -53,17 +57,17 @@
   {
    "id": "supply",
    "name": "Arz baskısı",
-   "score": 9.8,
+   "score": 10.8,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.5632,
+   "percentile": 0.6067,
    "tier": "orta dilim",
    "metrics": [
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
-     "value": 0.576194,
-     "percentile": 0.5071,
+     "value": 0.57765,
+     "percentile": 0.5072,
      "basis": "sector",
      "display": "%58",
      "tier": "orta dilim"
@@ -71,102 +75,129 @@
     {
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
-     "value": 1.735528,
-     "percentile": 0.5213,
+     "value": 1.731152,
+     "percentile": 0.5211,
      "basis": "sector",
-     "display": "1,74×",
+     "display": "1,73×",
      "tier": "orta dilim"
     },
     {
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
-     "value": 0.003644,
-     "percentile": 0.449,
+     "value": 0.005995,
+     "percentile": 0.4176,
      "basis": "sector",
-     "display": "+%0,4",
+     "display": "+%0,6",
      "tier": "orta dilim"
+    },
+    {
+     "id": "unlock_12m",
+     "name": "12 ay içindeki kilit açılışı",
+     "value": 0.0,
+     "percentile": 0.722,
+     "basis": "sector",
+     "display": "%0",
+     "tier": "üst dilim"
     }
    ]
   },
   {
    "id": "value_capture",
    "name": "Değer yakalama",
-   "score": 10.2,
+   "score": 12.5,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.5463,
-   "tier": "orta dilim",
+   "percentile": 0.7455,
+   "tier": "üst dilim",
    "metrics": [
     {
      "id": "holders_revenue_share",
      "name": "Token sahibine dönen gelir payı",
      "value": 0.0,
-     "percentile": 0.3296,
+     "percentile": 0.3237,
      "basis": "sector",
      "display": "%0",
      "tier": "alt dilim"
     },
     {
+     "id": "buyback_burn",
+     "name": "Geri alım / yakım",
+     "value": 1.0,
+     "percentile": 0.7323,
+     "basis": "sector",
+     "display": "Düzenli",
+     "tier": "üst dilim"
+    },
+    {
      "id": "net_holder_yield",
      "name": "Sahibe net getiri (seyrelme düşülmüş)",
-     "value": -0.014777,
-     "percentile": 0.5478,
+     "value": -0.024312,
+     "percentile": 0.5603,
      "basis": "sector",
-     "display": "−%1,5",
+     "display": "−%2,4",
      "tier": "orta dilim"
     },
     {
      "id": "revenue_to_emissions",
      "name": "Gelirin yeni arzın değerine oranı",
-     "value": 20.831558,
-     "percentile": 0.5655,
+     "value": 12.633723,
+     "percentile": 0.5568,
      "basis": "sector",
-     "display": "20,8×",
+     "display": "12,6×",
      "tier": "orta dilim"
+    },
+    {
+     "id": "token_need",
+     "name": "Token gerekli mi",
+     "value": 1.0,
+     "percentile": 0.8598,
+     "basis": "sector",
+     "display": "Zorunlu",
+     "tier": "üst dilim"
     }
    ]
   },
   {
    "id": "usage",
    "name": "Kullanım ve büyüme",
-   "score": 12.3,
+   "score": 13.5,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.7,
+   "percentile": 0.8732,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "revenue_trend",
      "name": "Gelir trendi (90 gün)",
-     "value": 1.259851,
-     "percentile": 0.7005,
+     "value": 1.34646,
+     "percentile": 0.7628,
      "basis": "sector",
-     "display": "+%26",
+     "display": "+%35",
      "tier": "üst dilim"
     },
     {
      "id": "category_share_change",
      "name": "Kategorideki ücret payının değişimi (90 gün)",
-     "value": -0.266887,
-     "percentile": 0.441,
+     "value": -0.238972,
+     "percentile": 0.4873,
      "basis": "sector",
-     "display": "−%27",
+     "display": "−%24",
      "tier": "orta dilim"
     },
     {
      "id": "fee_consistency",
      "name": "Kullanımın sürekliliği (13 hafta)",
-     "value": 0.640745,
-     "percentile": 0.1087,
+     "value": 0.853692,
+     "percentile": 0.3146,
      "basis": "sector",
-     "display": "%64",
+     "display": "%85",
      "tier": "alt dilim"
     },
     {
      "id": "active_devs",
      "name": "Aktif geliştirici sayısı (90 gün)",
      "value": 12.0,
-     "percentile": 0.9355,
+     "percentile": 0.9364,
      "basis": "sector",
      "display": "12",
      "tier": "üst dilim"
@@ -185,17 +216,17 @@
   {
    "id": "liquidity",
    "name": "Likidite",
-   "score": 8.7,
+   "score": 8.6,
    "has_data": true,
    "weight": 15,
-   "percentile": 0.3276,
+   "percentile": 0.3146,
    "tier": "alt dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 230.0,
-     "percentile": 0.8148,
+     "percentile": 0.8182,
      "basis": "sector",
      "display": "230",
      "tier": "üst dilim"
@@ -204,7 +235,7 @@
      "id": "spread",
      "name": "Alış-satış farkı",
      "value": 0.5004,
-     "percentile": 0.3247,
+     "percentile": 0.3184,
      "basis": "sector",
      "display": "%0,50",
      "tier": "alt dilim"
@@ -213,7 +244,7 @@
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
      "value": 0.2,
-     "percentile": 0.4234,
+     "percentile": 0.4154,
      "basis": "sector",
      "display": "%20",
      "tier": "orta dilim"
@@ -222,7 +253,7 @@
      "id": "audits",
      "name": "Denetim sayısı",
      "value": 0.0,
-     "percentile": 0.1766,
+     "percentile": 0.1743,
      "basis": "sector",
      "display": "0",
      "tier": "alt dilim"
@@ -230,7 +261,20 @@
    ]
   }
  ],
- "reasons": [],
+ "reasons": [
+  {
+   "text": "Token sahiplerine gerçek gelir dönmeye başladı (altın arma).",
+   "part": "bonus",
+   "delta": 5.0,
+   "label": "Token sahiplerine gerçek gelir dönmeye başladı (altın arma). (Altın arma +5,0)"
+  },
+  {
+   "text": "Geri alım / yakım verisi artık mevcut.",
+   "part": "value_capture",
+   "delta": 2.3,
+   "label": "Geri alım / yakım verisi artık mevcut. (Değer yakalama +2,3)"
+  }
+ ],
  "history": [
   [
    "2026-10-23",
@@ -379,6 +423,10 @@
   [
    "2026-12-02",
    47.62
+  ],
+  [
+   "2026-12-04",
+   57.12
   ]
  ],
  "changes": [
@@ -417,6 +465,27 @@
      "label": "Kendi verisi belirgin biçimde değişmedi; sektördeki diğer coinler güçlendi. (Arz −1,7)"
     }
    ]
+  },
+  {
+   "date": "2026-12-04",
+   "delta": 9.5,
+   "from": 47.6,
+   "to": 57.1,
+   "event": true,
+   "reasons": [
+    {
+     "text": "Token sahiplerine gerçek gelir dönmeye başladı (altın arma).",
+     "part": "bonus",
+     "delta": 5.0,
+     "label": "Token sahiplerine gerçek gelir dönmeye başladı (altın arma). (Altın arma +5,0)"
+    },
+    {
+     "text": "Geri alım / yakım verisi artık mevcut.",
+     "part": "value_capture",
+     "delta": 2.3,
+     "label": "Geri alım / yakım verisi artık mevcut. (Değer yakalama +2,3)"
+    }
+   ]
   }
  ],
  "events": [
@@ -439,27 +508,47 @@
      "label": "Arz artışı (90 gün) verisi artık mevcut. (Arz +2,5)"
     }
    ]
+  },
+  {
+   "date": "2026-12-04",
+   "delta": 9.5,
+   "from": 47.6,
+   "to": 57.1,
+   "reasons": [
+    {
+     "text": "Token sahiplerine gerçek gelir dönmeye başladı (altın arma).",
+     "part": "bonus",
+     "delta": 5.0,
+     "label": "Token sahiplerine gerçek gelir dönmeye başladı (altın arma). (Altın arma +5,0)"
+    },
+    {
+     "text": "Geri alım / yakım verisi artık mevcut.",
+     "part": "value_capture",
+     "delta": 2.3,
+     "label": "Geri alım / yakım verisi artık mevcut. (Değer yakalama +2,3)"
+    }
+   ]
   }
  ],
  "trend": {
-  "rank_now": 306,
-  "rank_start": 281,
+  "rank_now": 299,
+  "rank_start": 273,
   "score": 0,
   "rise": 0,
-  "steady": 33,
+  "steady": 50,
   "calm": 0,
-  "weeks_up": 4,
+  "weeks_up": 6,
   "weeks_down": 5,
   "weeks_total": 12,
   "weekly": [
    1,
    1,
+   1,
+   -1,
    -1,
    0,
    -1,
-   -1,
-   0,
-   0,
+   1,
    -1,
    -1,
    1,
@@ -470,7 +559,7 @@
   "supply_share": 0.0,
   "eligible": false,
   "window_days": 90,
-  "score_change": 3.2,
+  "score_change": 12.7,
   "double": false
  },
  "chain": {
@@ -498,44 +587,81 @@
   "Greenfield Capital"
  ],
  "investors_source": "https://defillama.com/protocol/cowswap",
- "angel_investors": [],
- "angel_investors_source": null,
+ "angel_investors": [
+  "Cobie",
+  "Gonçalo Sá",
+  "Hasu",
+  "Poolpitako",
+  "Shreyas",
+  "Will Price",
+  "Will Villanueva"
+ ],
+ "angel_investors_source": "https://blog.cow.fi/cowdao-closes-a-23m-investment-round-9b841abcdbbe",
  "angel_investors_estimated": false,
  "hacks_12m": [],
  "defillama_url": "https://defillama.com/protocol/cowswap",
- "research": null,
- "token_utility": null,
- "usage_evidence": null,
- "allocation": null,
+ "research": {
+  "provider": "gemini",
+  "researched_at": "2026-12-02"
+ },
+ "token_utility": {
+  "level": "required",
+  "uses": [
+   "stake_to_operate",
+   "collateral",
+   "governance",
+   "emission_rewards"
+  ],
+  "source": "https://docs.cow.fi/cow-protocol/reference/core/auctions/bonding-pools",
+  "note": "Ağ operatörleri (solver) yarışmaya katılabilmek için teminat havuzuna 1.5M COW kilitlemek zorundadır; ayrıca yönetişimde kullanılır.",
+  "researched_at": "2026-12-02"
+ },
+ "usage_evidence": {
+  "metric": "DEX Aggregator Volume 24h",
+  "value": 155.55,
+  "unit": "million USD",
+  "as_of": "2026-12-02",
+  "confirmed": true,
+  "source": "https://defillama.com/protocol/cowswap",
+  "note": "DefiLlama verilerine göre CoW Swap son 24 saat içinde 155.55 milyon dolarlık DEX toplayıcı hacmi işlemiştir.",
+  "researched_at": "2026-12-02"
+ },
+ "allocation": {
+  "insiders": 0.256,
+  "vesting_end": "2026-02",
+  "source": "https://docs.cow.fi/governance/token",
+  "note": "Ekip (%15), danışmanlar (%0.6) ve yatırımcılar (%10) toplam %25.6 pay almıştır; 4 yıllık hak ediş Şubat 2026'da tamamlanmıştır.",
+  "researched_at": "2026-12-02"
+ },
  "value_transfer_pending": null,
  "usage_share": {
   "category": "DEX Aggregator",
   "peers": "category",
-  "protocols": 67,
+  "protocols": 68,
   "quarters": [
-   0.3033,
-   0.3659,
-   0.3004,
-   0.2884,
-   0.2114
+   0.3054,
+   0.3647,
+   0.3109,
+   0.2749,
+   0.2092
   ]
  },
  "last90": {
-  "end": "2026-12-02",
+  "end": "2026-12-04",
   "fees_weekly": [
-   279811.0,
-   509193.0,
-   709984.0,
-   406493.0,
-   390472.0,
-   409604.0,
-   376541.0,
-   420371.0,
-   656814.0,
-   626252.0,
-   1092290.0,
-   914279.0,
-   549139.0
+   345814.0,
+   471016.0,
+   722828.0,
+   402904.0,
+   487825.0,
+   323560.0,
+   371827.0,
+   616523.0,
+   520442.0,
+   588188.0,
+   1055010.0,
+   953924.0,
+   402166.0
   ],
   "holders_weekly": [
    0.0,
@@ -553,38 +679,38 @@
    0.0
   ],
   "supply_dates": [
-   "2026-09-02",
-   "2026-09-09",
-   "2026-09-16",
-   "2026-09-23",
-   "2026-09-30",
-   "2026-10-07",
-   "2026-10-14",
-   "2026-10-21",
-   "2026-10-28",
-   "2026-11-04",
-   "2026-11-11",
-   "2026-11-18",
-   "2026-11-25",
-   "2026-12-02"
+   "2026-09-04",
+   "2026-09-11",
+   "2026-09-18",
+   "2026-09-25",
+   "2026-10-02",
+   "2026-10-09",
+   "2026-10-16",
+   "2026-10-23",
+   "2026-10-30",
+   "2026-11-06",
+   "2026-11-13",
+   "2026-11-20",
+   "2026-11-27",
+   "2026-12-04"
   ],
   "supply_values": [
-   574201000.0,
-   573508000.0,
-   572786000.0,
-   575249000.0,
-   575927000.0,
-   575195000.0,
-   576348000.0,
-   574096000.0,
+   573371000.0,
+   573427000.0,
+   573425000.0,
+   576286000.0,
+   575251000.0,
+   575873000.0,
+   574544000.0,
    574072000.0,
-   575179000.0,
-   577274000.0,
-   576235000.0,
-   576113000.0,
-   576194000.0
+   575167000.0,
+   577270000.0,
+   578344000.0,
+   578679000.0,
+   577873000.0,
+   577650000.0
   ],
-  "supply_change": 0.0035,
+  "supply_change": 0.0075,
   "supply_days": 91
  },
  "exchanges": [
@@ -603,6 +729,7 @@
   "depth_2pct_usd": 266940.16,
   "major_volume_share": 0.1599,
   "holder_count": 7434,
-  "depth_to_mc": 0.004695
+  "depth_to_mc": 0.004757,
+  "insider_share": 0.256
  }
 }

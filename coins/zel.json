@@ -1,5 +1,5 @@
 {
- "rank": 77,
+ "rank": 49,
  "slug": "zel",
  "symbol": "FLUX",
  "name": "Flux",
@@ -11,23 +11,23 @@
  ],
  "sector": "depin",
  "sector_name": "DePIN",
- "total": 46,
- "total_exact": 46.1,
- "band": "Zayıf",
- "delta": 0.3,
+ "total": 54,
+ "total_exact": 54.31,
+ "band": "Orta",
+ "delta": 8.2,
  "confidence": {
-  "parts": 3,
-  "level": "Düşük"
+  "parts": 4,
+  "level": "Orta"
  },
  "flags": [],
  "notes": [],
  "earns": null,
  "supply": {
   "status": "ok",
-  "text": "Kendi blokzinciri: arzını ağın açık kuralı belirler; arz yılda %6,9 artıyor (sınır %10)."
+  "text": "Kendi blokzinciri: arzını ağın açık kuralı belirler; arz yılda %6,8 artıyor (sınır %10)."
  },
  "revenue_unmeasured": true,
- "date": "2026-12-02",
+ "date": "2026-12-04",
  "formula_version": "1.29.0",
  "eligible_for_top": true,
  "missing": [],
@@ -48,7 +48,7 @@
   {
    "id": "supply",
    "name": "Arz baskısı",
-   "score": 14.1,
+   "score": 14.0,
    "has_data": true,
    "weight": 20,
    "percentile": 0.7778,
@@ -58,7 +58,7 @@
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
      "value": 1.0,
-     "percentile": 0.9225,
+     "percentile": 0.9214,
      "basis": "sector",
      "display": "%100",
      "tier": "üst dilim"
@@ -66,8 +66,8 @@
     {
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
-     "value": 1.316509,
-     "percentile": 0.6956,
+     "value": 1.316252,
+     "percentile": 0.6941,
      "basis": "sector",
      "display": "1,32×",
      "tier": "üst dilim"
@@ -75,28 +75,47 @@
     {
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
-     "value": 0.016588,
-     "percentile": 0.4911,
+     "value": 0.016423,
+     "percentile": 0.4904,
      "basis": "sector",
-     "display": "+%1,7",
+     "display": "+%1,6",
      "tier": "orta dilim"
+    },
+    {
+     "id": "unlock_12m",
+     "name": "12 ay içindeki kilit açılışı",
+     "value": 0.0,
+     "percentile": 0.6957,
+     "basis": "universe",
+     "display": "%0",
+     "tier": "üst dilim"
     }
    ]
   },
   {
    "id": "value_capture",
    "name": "Değer yakalama",
-   "score": 7.0,
-   "has_data": false,
+   "score": 13.6,
+   "has_data": true,
    "weight": 25,
-   "percentile": null,
-   "tier": null,
-   "metrics": []
+   "percentile": 0.6591,
+   "tier": "orta dilim",
+   "metrics": [
+    {
+     "id": "token_need",
+     "name": "Token gerekli mi",
+     "value": 1.0,
+     "percentile": 0.6786,
+     "basis": "sector",
+     "display": "Zorunlu",
+     "tier": "üst dilim"
+    }
+   ]
   },
   {
    "id": "usage",
    "name": "Kullanım ve büyüme",
-   "score": 8.2,
+   "score": 8.3,
    "has_data": true,
    "weight": 20,
    "percentile": 0.3611,
@@ -106,7 +125,7 @@
      "id": "active_devs",
      "name": "Aktif geliştirici sayısı (90 gün)",
      "value": 3.0,
-     "percentile": 0.4108,
+     "percentile": 0.4144,
      "basis": "sector",
      "display": "3",
      "tier": "orta dilim"
@@ -116,7 +135,7 @@
   {
    "id": "liquidity",
    "name": "Likidite",
-   "score": 10.8,
+   "score": 10.7,
    "has_data": true,
    "weight": 15,
    "percentile": 0.6296,
@@ -126,7 +145,7 @@
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 220.0,
-     "percentile": 0.8461,
+     "percentile": 0.8459,
      "basis": "sector",
      "display": "220",
      "tier": "üst dilim"
@@ -135,7 +154,7 @@
      "id": "spread",
      "name": "Alış-satış farkı",
      "value": 0.8646,
-     "percentile": 0.205,
+     "percentile": 0.2018,
      "basis": "sector",
      "display": "%0,86",
      "tier": "alt dilim"
@@ -144,7 +163,7 @@
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
      "value": 0.1429,
-     "percentile": 0.5633,
+     "percentile": 0.5617,
      "basis": "sector",
      "display": "%14",
      "tier": "orta dilim"
@@ -152,7 +171,14 @@
    ]
   }
  ],
- "reasons": [],
+ "reasons": [
+  {
+   "text": "Token gerekli mi verisi artık mevcut.",
+   "part": "value_capture",
+   "delta": 8.21,
+   "label": "Token gerekli mi verisi artık mevcut. (Değer yakalama +8,2)"
+  }
+ ],
  "history": [
   [
    "2026-10-23",
@@ -313,6 +339,10 @@
   [
    "2026-12-02",
    46.1
+  ],
+  [
+   "2026-12-04",
+   54.31
   ]
  ],
  "changes": [
@@ -432,6 +462,21 @@
      "label": "Kod deposundaki çalışma son 3 ayda belirgin biçimde azaldı. (Kullanım −2,7)"
     }
    ]
+  },
+  {
+   "date": "2026-12-04",
+   "delta": 8.2,
+   "from": 46.1,
+   "to": 54.3,
+   "event": true,
+   "reasons": [
+    {
+     "text": "Token gerekli mi verisi artık mevcut.",
+     "part": "value_capture",
+     "delta": 8.21,
+     "label": "Token gerekli mi verisi artık mevcut. (Değer yakalama +8,2)"
+    }
+   ]
   }
  ],
  "events": [
@@ -462,13 +507,27 @@
      "label": "Aktif geliştirici sayısı sert biçimde arttı. (Kullanım +5,6)"
     }
    ]
+  },
+  {
+   "date": "2026-12-04",
+   "delta": 8.2,
+   "from": 46.1,
+   "to": 54.3,
+   "reasons": [
+    {
+     "text": "Token gerekli mi verisi artık mevcut.",
+     "part": "value_capture",
+     "delta": 8.21,
+     "label": "Token gerekli mi verisi artık mevcut. (Değer yakalama +8,2)"
+    }
+   ]
   }
  ],
  "trend": {
-  "rank_now": 579,
-  "rank_start": 640,
-  "score": 44,
-  "rise": 56,
+  "rank_now": 595,
+  "rank_start": 643,
+  "score": 41,
+  "rise": 47,
   "steady": 58,
   "calm": 0,
   "weeks_up": 7,
@@ -484,9 +543,9 @@
    -1,
    -1,
    -1,
-   0,
    1,
-   1
+   1,
+   0
   ],
   "labels": [
    {
@@ -502,7 +561,7 @@
   "supply_share": 0.06,
   "eligible": false,
   "window_days": 90,
-  "score_change": -4.3,
+  "score_change": 3.9,
   "double": false
  },
  "chain": null,
@@ -519,48 +578,74 @@
  "hacks_12m": [],
  "defillama_url": null,
  "research": null,
- "token_utility": null,
+ "token_utility": {
+  "level": "required",
+  "uses": [
+   "network_fees",
+   "service_payment",
+   "stake_to_operate",
+   "collateral",
+   "governance",
+   "emission_rewards"
+  ],
+  "source": "https://runonflux.com/fluxnodes/",
+  "note": "FLUX, ağ ve bulut dağıtım ödemelerinde, düğüm teminatı kilitlemede ve XDAO yönetişiminde zorunlu olarak kullanılır.",
+  "researched_at": "2026-12-02"
+ },
  "usage_evidence": null,
- "allocation": null,
- "value_transfer_pending": null,
+ "allocation": {
+  "insiders": 0.007,
+  "vesting_end": null,
+  "source": "https://coinmarketcap.com/currencies/zel/",
+  "note": "Ekip payı %0,7 ile sınırlı olup arzın %94,7'si doğrudan kullanıcılara/madencilere aittir.",
+  "researched_at": "2026-12-02"
+ },
+ "value_transfer_pending": {
+  "mechanism": "revenue_share",
+  "status": "announced",
+  "expected": "2027-07",
+  "source": "https://runonflux.com/from-zelcash-to-flux-eight-years-of-building-a-decentralized-cloud/",
+  "note": "Progressive Node Rewards ile Temmuz 2027'den itibaren uygulama gelirlerinin %20'si düğüm operatörlerine dağıtılacaktır.",
+  "researched_at": "2026-12-02"
+ },
  "usage_share": null,
  "last90": {
-  "end": "2026-12-02",
+  "end": "2026-12-04",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-02",
-   "2026-09-09",
-   "2026-09-16",
-   "2026-09-23",
-   "2026-09-30",
-   "2026-10-07",
-   "2026-10-14",
-   "2026-10-21",
-   "2026-10-28",
-   "2026-11-04",
-   "2026-11-11",
-   "2026-11-18",
-   "2026-11-25",
-   "2026-12-02"
+   "2026-09-04",
+   "2026-09-11",
+   "2026-09-18",
+   "2026-09-25",
+   "2026-10-02",
+   "2026-10-09",
+   "2026-10-16",
+   "2026-10-23",
+   "2026-10-30",
+   "2026-11-06",
+   "2026-11-13",
+   "2026-11-20",
+   "2026-11-27",
+   "2026-12-04"
   ],
   "supply_values": [
-   418354000.0,
-   418917000.0,
-   419480000.0,
-   420044000.0,
-   420608000.0,
-   421171000.0,
-   421734000.0,
-   422297000.0,
-   422783000.0,
-   423292000.0,
-   423799000.0,
-   424309000.0,
-   424820000.0,
-   425367000.0
+   418515000.0,
+   419078000.0,
+   419641000.0,
+   420205000.0,
+   420769000.0,
+   421332000.0,
+   421895000.0,
+   422458000.0,
+   422928000.0,
+   423438000.0,
+   423945000.0,
+   424454000.0,
+   424965000.0,
+   425450000.0
   ],
-  "supply_change": 0.0168,
+  "supply_change": 0.0166,
   "supply_days": 91
  },
  "exchanges": [
@@ -576,6 +661,7 @@
  "recorded": {
   "depth_2pct_usd": 102217.41,
   "major_volume_share": 0.1314,
-  "depth_to_mc": 0.004886
+  "depth_to_mc": 0.005211,
+  "insider_share": 0.007
  }
 }
