@@ -11,25 +11,29 @@
  ],
  "sector": "l1l2",
  "sector_name": "Katman 1/2",
- "total": 57,
- "total_exact": 57.37,
+ "total": 60,
+ "total_exact": 60.38,
  "band": "Orta",
- "delta": 0.0,
+ "delta": 3.0,
  "confidence": {
-  "parts": 3,
-  "level": "Düşük"
+  "parts": 4,
+  "level": "Orta"
  },
  "flags": [],
  "notes": [],
- "earns": null,
+ "earns": {
+  "yield": null,
+  "revenue_90d": null,
+  "source": "research"
+ },
  "supply": {
   "status": "unchecked",
-  "text": "Kaynaklı araştırma: token kontratını bir kişi ya da grup değiştirebiliyor (sınırsız basım eklenebilir); ikinci bir araştırmayla doğrulanmadı. Kendin araştır.",
+  "text": "Kaynaklı araştırma: araştırmalar çelişiyor (biri: token kontratını bir kişi ya da grup değiştirebiliyor (sınırsız basım eklenebilir)). Kendin araştır.",
   "source": "https://diligence.security/audits/2025/07/linea-token-and-airdrop-contracts/",
   "researched_at": "2026-11-02"
  },
  "revenue_unmeasured": false,
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "formula_version": "1.29.0",
  "eligible_for_top": false,
  "missing": [
@@ -38,7 +42,7 @@
   "arz kuralı"
  ],
  "penalty": 0.0,
- "bonus": 0.0,
+ "bonus": 5.0,
  "contract": null,
  "parts": [
   {
@@ -54,17 +58,17 @@
   {
    "id": "supply",
    "name": "Arz baskısı",
-   "score": 9.0,
+   "score": 8.2,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.4286,
+   "percentile": 0.369,
    "tier": "orta dilim",
    "metrics": [
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
-     "value": 0.321761,
-     "percentile": 0.184,
+     "value": 0.321767,
+     "percentile": 0.1733,
      "basis": "sector",
      "display": "%32",
      "tier": "alt dilim"
@@ -72,8 +76,8 @@
     {
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
-     "value": 3.224984,
-     "percentile": 0.182,
+     "value": 3.2249,
+     "percentile": 0.1713,
      "basis": "sector",
      "display": "3,22×",
      "tier": "alt dilim"
@@ -81,23 +85,51 @@
     {
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
-     "value": -0.009523,
-     "percentile": 0.982,
+     "value": -0.009399,
+     "percentile": 0.9829,
      "basis": "sector",
-     "display": "−%1,0",
+     "display": "−%0,9",
      "tier": "üst dilim"
+    },
+    {
+     "id": "unlock_12m",
+     "name": "12 ay içindeki kilit açılışı",
+     "value": 0.0195,
+     "percentile": 0.3219,
+     "basis": "sector",
+     "display": "%1,9",
+     "tier": "alt dilim"
     }
    ]
   },
   {
    "id": "value_capture",
    "name": "Değer yakalama",
-   "score": 7.0,
-   "has_data": false,
+   "score": 5.7,
+   "has_data": true,
    "weight": 15,
-   "percentile": null,
-   "tier": null,
-   "metrics": []
+   "percentile": 0.1932,
+   "tier": "alt dilim",
+   "metrics": [
+    {
+     "id": "buyback_burn",
+     "name": "Geri alım / yakım",
+     "value": 1.0,
+     "percentile": 0.7474,
+     "basis": "sector",
+     "display": "Düzenli",
+     "tier": "üst dilim"
+    },
+    {
+     "id": "token_need",
+     "name": "Token gerekli mi",
+     "value": 0.0,
+     "percentile": 0.0503,
+     "basis": "sector",
+     "display": "Gerekli değil",
+     "tier": "alt dilim"
+    }
+   ]
   },
   {
    "id": "usage",
@@ -122,17 +154,17 @@
   {
    "id": "liquidity",
    "name": "Likidite",
-   "score": 12.8,
+   "score": 12.7,
    "has_data": true,
    "weight": 15,
-   "percentile": 0.8214,
+   "percentile": 0.8274,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 228.0,
-     "percentile": 0.8178,
+     "percentile": 0.8176,
      "basis": "sector",
      "display": "228",
      "tier": "üst dilim"
@@ -141,7 +173,7 @@
      "id": "spread",
      "name": "Alış-satış farkı",
      "value": 0.2103,
-     "percentile": 0.9036,
+     "percentile": 0.8915,
      "basis": "sector",
      "display": "%0,21",
      "tier": "üst dilim"
@@ -150,7 +182,7 @@
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
      "value": 0.2857,
-     "percentile": 0.1955,
+     "percentile": 0.1969,
      "basis": "sector",
      "display": "%29",
      "tier": "alt dilim"
@@ -158,7 +190,20 @@
    ]
   }
  ],
- "reasons": [],
+ "reasons": [
+  {
+   "text": "Token sahiplerine gerçek gelir dönmeye başladı (altın arma).",
+   "part": "bonus",
+   "delta": 5.0,
+   "label": "Token sahiplerine gerçek gelir dönmeye başladı (altın arma). (Altın arma +5,0)"
+  },
+  {
+   "text": "Geri alım / yakım verisi artık mevcut.",
+   "part": "value_capture",
+   "delta": -1.01,
+   "label": "Geri alım / yakım verisi artık mevcut. (Değer yakalama −1,0)"
+  }
+ ],
  "history": [
   [
    "2026-10-23",
@@ -323,6 +368,10 @@
   [
    "2026-12-04",
    57.37
+  ],
+  [
+   "2026-12-05",
+   60.38
   ]
  ],
  "changes": [
@@ -406,18 +455,39 @@
      "label": "Kendi verisi belirgin biçimde değişmedi; sektördeki diğer coinler zayıfladı. (Arz +3,9)"
     }
    ]
+  },
+  {
+   "date": "2026-12-05",
+   "delta": 3.0,
+   "from": 57.4,
+   "to": 60.4,
+   "event": false,
+   "reasons": [
+    {
+     "text": "Token sahiplerine gerçek gelir dönmeye başladı (altın arma).",
+     "part": "bonus",
+     "delta": 5.0,
+     "label": "Token sahiplerine gerçek gelir dönmeye başladı (altın arma). (Altın arma +5,0)"
+    },
+    {
+     "text": "Geri alım / yakım verisi artık mevcut.",
+     "part": "value_capture",
+     "delta": -1.01,
+     "label": "Geri alım / yakım verisi artık mevcut. (Değer yakalama −1,0)"
+    }
+   ]
   }
  ],
  "events": [],
  "trend": {
-  "rank_now": 374,
-  "rank_start": 315,
+  "rank_now": 380,
+  "rank_start": 324,
   "score": 0,
   "rise": 0,
   "steady": 25,
   "calm": 0,
   "weeks_up": 3,
-  "weeks_down": 8,
+  "weeks_down": 7,
   "weeks_total": 12,
   "weekly": [
    -1,
@@ -427,7 +497,7 @@
    1,
    -1,
    -1,
-   -1,
+   0,
    -1,
    1,
    -1,
@@ -438,7 +508,7 @@
   "supply_share": 0.0,
   "eligible": false,
   "window_days": 90,
-  "score_change": 3.1,
+  "score_change": 6.1,
   "double": false
  },
  "chain": {
@@ -460,46 +530,61 @@
  "hacks_12m": [],
  "defillama_url": null,
  "research": null,
- "token_utility": null,
+ "token_utility": {
+  "level": "none",
+  "uses": [
+   "burn_mint",
+   "emission_rewards"
+  ],
+  "source": "https://docs.linea.build/network/overview/tokenomics",
+  "note": "Token ağ kullanımı için gerekli değildir; gas ücretleri ETH ile ödenir.",
+  "researched_at": "2026-12-04"
+ },
  "usage_evidence": null,
- "allocation": null,
+ "allocation": {
+  "insiders": 0.15,
+  "vesting_end": "2030-07",
+  "source": "https://linea.build/blog/linea-tokenomics",
+  "note": "Consensys hazinesi %15 paya sahiptir ve 5 yıllık kilit süresi bulunmaktadır.",
+  "researched_at": "2026-12-04"
+ },
  "value_transfer_pending": null,
  "usage_share": null,
  "last90": {
-  "end": "2026-12-04",
+  "end": "2026-12-05",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-04",
-   "2026-09-11",
-   "2026-09-18",
-   "2026-09-25",
-   "2026-10-02",
-   "2026-10-09",
-   "2026-10-16",
-   "2026-10-23",
-   "2026-10-30",
-   "2026-11-06",
-   "2026-11-13",
-   "2026-11-20",
-   "2026-11-27",
-   "2026-12-04"
+   "2026-09-05",
+   "2026-09-12",
+   "2026-09-19",
+   "2026-09-26",
+   "2026-10-03",
+   "2026-10-10",
+   "2026-10-17",
+   "2026-10-24",
+   "2026-10-31",
+   "2026-11-07",
+   "2026-11-14",
+   "2026-11-21",
+   "2026-11-28",
+   "2026-12-05"
   ],
   "supply_values": [
    22547200000.0,
-   22509700000.0,
+   22509200000.0,
    22488800000.0,
-   22474900000.0,
-   22419800000.0,
+   22474700000.0,
+   22419600000.0,
    22414700000.0,
    22391600000.0,
    22380000000.0,
    22373100000.0,
-   22364600000.0,
-   22366100000.0,
+   22364300000.0,
+   22367500000.0,
    22359200000.0,
    22328900000.0,
-   22328800000.0
+   22329400000.0
   ],
   "supply_change": -0.0097,
   "supply_days": 91
@@ -520,6 +605,7 @@
  "recorded": {
   "depth_2pct_usd": 422151.31,
   "major_volume_share": 0.1814,
-  "depth_to_mc": 0.01137
+  "depth_to_mc": 0.013219,
+  "insider_share": 0.15
  }
 }
