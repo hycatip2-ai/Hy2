@@ -9,10 +9,10 @@
  "us_exchanges": [],
  "sector": "depin",
  "sector_name": "DePIN",
- "total": 29,
- "total_exact": 29.18,
+ "total": 33,
+ "total_exact": 32.53,
  "band": "Zayıf",
- "delta": 0.0,
+ "delta": 3.4,
  "confidence": {
   "parts": 4,
   "level": "Orta"
@@ -25,7 +25,7 @@
   "text": "Yeni token basılabiliyor ama yetkili (okunamayan bir yetkili) ve kuralı görünmüyor; arz son bir yılda artmadı. Kendin araştır."
  },
  "revenue_unmeasured": true,
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "formula_version": "1.29.0",
  "eligible_for_top": false,
  "missing": [
@@ -51,7 +51,7 @@
   {
    "id": "supply",
    "name": "Arz baskısı",
-   "score": 4.6,
+   "score": 4.7,
    "has_data": true,
    "weight": 20,
    "percentile": 0.2222,
@@ -60,8 +60,8 @@
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
-     "value": 0.4171,
-     "percentile": 0.3341,
+     "value": 0.417039,
+     "percentile": 0.3366,
      "basis": "sector",
      "display": "%42",
      "tier": "alt dilim"
@@ -69,8 +69,8 @@
     {
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
-     "value": 2.404346,
-     "percentile": 0.3578,
+     "value": 2.404949,
+     "percentile": 0.3603,
      "basis": "sector",
      "display": "2,40×",
      "tier": "orta dilim"
@@ -78,10 +78,10 @@
     {
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
-     "value": 2.215405,
+     "value": 2.175776,
      "percentile": 0.0023,
      "basis": "sector",
-     "display": "+%222",
+     "display": "+%218",
      "tier": "alt dilim"
     }
    ]
@@ -99,7 +99,7 @@
      "id": "token_need",
      "name": "Token gerekli mi",
      "value": 0.5,
-     "percentile": 0.1943,
+     "percentile": 0.1969,
      "basis": "sector",
      "display": "Kısmen",
      "tier": "alt dilim"
@@ -109,37 +109,37 @@
   {
    "id": "usage",
    "name": "Kullanım ve büyüme",
-   "score": 10.9,
+   "score": 13.9,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.5278,
-   "tier": "orta dilim",
+   "percentile": 0.6944,
+   "tier": "üst dilim",
    "metrics": [
     {
      "id": "active_devs",
      "name": "Aktif geliştirici sayısı (90 gün)",
-     "value": 4.0,
-     "percentile": 0.5468,
+     "value": 6.0,
+     "percentile": 0.6951,
      "basis": "sector",
-     "display": "4",
-     "tier": "orta dilim"
+     "display": "6",
+     "tier": "üst dilim"
     }
    ]
   },
   {
    "id": "liquidity",
    "name": "Likidite",
-   "score": 2.4,
+   "score": 2.7,
    "has_data": true,
    "weight": 15,
-   "percentile": 0.0,
+   "percentile": 0.037,
    "tier": "alt dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 10.0,
-     "percentile": 0.0378,
+     "percentile": 0.0388,
      "basis": "sector",
      "display": "10",
      "tier": "alt dilim"
@@ -147,17 +147,17 @@
     {
      "id": "spread",
      "name": "Alış-satış farkı",
-     "value": 0.6048,
-     "percentile": 0.3017,
+     "value": 0.6049,
+     "percentile": 0.3576,
      "basis": "sector",
      "display": "%0,60",
-     "tier": "alt dilim"
+     "tier": "orta dilim"
     },
     {
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
      "value": 0.5,
-     "percentile": 0.0129,
+     "percentile": 0.0118,
      "basis": "sector",
      "display": "%50",
      "tier": "alt dilim"
@@ -165,7 +165,14 @@
    ]
   }
  ],
- "reasons": [],
+ "reasons": [
+  {
+   "text": "Aktif geliştirici sayısı sert biçimde arttı.",
+   "part": "usage",
+   "delta": 2.96,
+   "label": "Aktif geliştirici sayısı sert biçimde arttı. (Kullanım +3,0)"
+  }
+ ],
  "history": [
   [
    "2026-11-14",
@@ -250,6 +257,10 @@
   [
    "2026-12-05",
    29.18
+  ],
+  [
+   "2026-12-06",
+   32.53
   ]
  ],
  "changes": [
@@ -295,6 +306,21 @@
      "part": "value_capture",
      "delta": -2.61,
      "label": "Kendi verisi belirgin biçimde değişmedi; sektördeki diğer coinler güçlendi. (Değer yakalama −2,6)"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "delta": 3.4,
+   "from": 29.2,
+   "to": 32.5,
+   "event": false,
+   "reasons": [
+    {
+     "text": "Aktif geliştirici sayısı sert biçimde arttı.",
+     "part": "usage",
+     "delta": 2.96,
+     "label": "Aktif geliştirici sayısı sert biçimde arttı. (Kullanım +3,0)"
     }
    ]
   }
@@ -345,28 +371,28 @@
  "value_transfer_pending": null,
  "usage_share": null,
  "last90": {
-  "end": "2026-12-05",
+  "end": "2026-12-06",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-11-14",
-   "2026-11-21",
-   "2026-11-28",
-   "2026-12-05"
+   "2026-11-15",
+   "2026-11-22",
+   "2026-11-29",
+   "2026-12-06"
   ],
   "supply_values": [
-   4341400000.0,
-   4150580000.0,
-   4140050000.0,
-   4159130000.0
+   4305440000.0,
+   4148870000.0,
+   4138950000.0,
+   4158090000.0
   ],
-  "supply_change": -0.042,
+  "supply_change": -0.0342,
   "supply_days": 21
  },
  "exchanges": [],
  "delisted": [],
  "recorded": {
   "major_volume_share": 0.0,
-  "holder_count": 31731
+  "holder_count": 31695
  }
 }
