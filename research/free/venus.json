@@ -4,31 +4,130 @@
  "name": "Venus",
  "symbol": "XVS",
  "provider": "gemini-free",
- "model": "gemini-3.8-flash",
- "researched_at": "2026-11-07",
+ "model": "gemini-3.1-flash-lite",
+ "researched_at": "2026-12-07",
  "pages": [
-  "https://docs-v4.venus.io/whats-new/prime-yield",
-  "https://docs-v4.venus.io/governance/tokenomics",
-  "https://docs-v4.venus.io/tokens/xvs",
-  "https://docs-v4.venus.io/technical-reference/reference-xvs-bridge/tokencontroller",
+  "https://github.com/VenusProtocol/venus-protocol-documentation/tree/main/whitepapers",
+  "https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2FVenusProtocol%2Fvenus-protocol-documentation%2Ftree%2Fmain%2Fwhitepapers",
+  "https://github.com/VenusProtocol/venus-protocol-documentation/commits/main/whitepapers",
+  "https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2FVenusProtocol%2Fvenus-protocol-documentation%2Fcommits%2Fmain%2Fwhitepapers",
   "https://venus.io/",
   "https://app.venus.io/",
+  "https://docs-v4.venus.io/governance/tokenomics",
   "https://tokenomist.ai/venus",
-  "https://tokenradar.ai/tokens/venus/tokenomics"
+  "https://www.cryptohopper.com/currencies/detail?currency=XVS"
  ],
- "fields": {},
- "dropped": [
-  {
-   "field": "*",
-   "reason": "model JSON döndürmedi"
+ "fields": {
+  "supply_rule": {
+   "value": {
+    "minting": "capped",
+    "annual_inflation": null,
+    "max_annual_mint": null,
+    "upgradeable": null
+   },
+   "source": "https://tokenomist.ai/venus",
+   "note": "Token arzı 30 milyon ile sınırlıdır ve vesting programı 2024 yılında sona ermiştir.",
+   "check": "sayfada coin adı geçiyor"
+  },
+  "buyback_burn": {
+   "value": 0.0,
+   "source": "https://docs-v4.venus.io/governance/tokenomics",
+   "note": "VIP-585 ile BNB yakım tahsisatı sona erdirilmiştir.",
+   "check": "sayfada coin adı geçiyor"
+  },
+  "unlock_6m_pct": {
+   "value": 0.0,
+   "source": "https://tokenomist.ai/venus",
+   "note": "Vesting programı 2024 yılında sona erdiği için gelecek 6 ayda kilit açılımı yoktur.",
+   "check": "sayfada coin adı geçiyor"
+  },
+  "unlock_12m_pct": {
+   "value": 0.0,
+   "source": "https://tokenomist.ai/venus",
+   "note": "Vesting programı 2024 yılında sona erdiği için gelecek 12 ayda kilit açılımı yoktur.",
+   "check": "sayfada coin adı geçiyor"
+  },
+  "token_utility": {
+   "value": {
+    "level": "partial",
+    "uses": [
+     "governance",
+     "emission_rewards"
+    ]
+   },
+   "source": "https://docs-v4.venus.io/governance/tokenomics",
+   "note": "Token yönetişim ve ödül dağıtımı için kullanılmaktadır.",
+   "check": "sayfada coin adı geçiyor"
+  },
+  "usage_evidence": {
+   "value": {
+    "metric": "Liquidity",
+    "value": 12.41,
+    "unit": "M",
+    "as_of": "2026-12-07",
+    "confirmed": true
+   },
+   "source": "https://venus.io/",
+   "note": "Protokol üzerindeki varlık likiditesi 12.41 milyon dolar seviyesindedir.",
+   "check": "sayfada coin adı geçiyor"
+  },
+  "allocation": {
+   "value": {
+    "insiders": 0.21,
+    "vesting_end": "2024-12"
+   },
+   "source": "https://tokenomist.ai/venus",
+   "note": "Binance LaunchPool ve ekosistem hibeleri toplam arzın %21'ini oluşturmaktadır.",
+   "check": "sayfada coin adı geçiyor"
+  },
+  "github": {
+   "value": "VenusProtocol/venus-protocol-documentation",
+   "source": "https://github.com/VenusProtocol/venus-protocol-documentation/tree/main/whitepapers",
+   "note": "Projenin resmi GitHub organizasyonu ve dokümantasyon deposudur.",
+   "check": "sayfada coin adı geçiyor"
   }
- ],
+ },
+ "dropped": [],
  "queue": {
   "priority": 3,
   "reason": "ilk 100: geri alım, kilit açılışı, hack"
  },
  "usage": {
-  "input_tokens": 14991,
-  "output_tokens": 160
+  "input_tokens": 17245,
+  "output_tokens": 855
+ },
+ "previous": {
+  "slug": "venus",
+  "schema": 2,
+  "name": "Venus",
+  "symbol": "XVS",
+  "provider": "gemini-free",
+  "model": "gemini-3.8-flash",
+  "researched_at": "2026-11-07",
+  "pages": [
+   "https://docs-v4.venus.io/whats-new/prime-yield",
+   "https://docs-v4.venus.io/governance/tokenomics",
+   "https://docs-v4.venus.io/tokens/xvs",
+   "https://docs-v4.venus.io/technical-reference/reference-xvs-bridge/tokencontroller",
+   "https://venus.io/",
+   "https://app.venus.io/",
+   "https://tokenomist.ai/venus",
+   "https://tokenradar.ai/tokens/venus/tokenomics"
+  ],
+  "fields": {},
+  "dropped": [
+   {
+    "field": "*",
+    "reason": "model JSON döndürmedi"
+   }
+  ],
+  "queue": {
+   "priority": 3,
+   "reason": "ilk 100: geri alım, kilit açılışı, hack"
+  },
+  "usage": {
+   "input_tokens": 14991,
+   "output_tokens": 160
+  }
  }
 }
