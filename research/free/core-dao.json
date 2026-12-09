@@ -1,0 +1,82 @@
+{
+ "slug": "core-dao",
+ "schema": 2,
+ "name": "Core",
+ "symbol": "CORE",
+ "provider": "gemini-free",
+ "model": "gemini-3.1-flash-lite",
+ "researched_at": "2026-12-09",
+ "pages": [
+  "https://whitepaper.coredao.org/core-white-paper-v1.0.7/tokenomics",
+  "https://whitepaper.coredao.org/core-white-paper-v1.0.7",
+  "https://docs.coredao.org/core-white-paper-v1.0.5/",
+  "https://scan.coredao.org/",
+  "https://coredao.org/",
+  "https://stake.coredao.org/",
+  "https://www.findas.org/tokenomics-review/the-tokenomics-of-core",
+  "https://www.reddit.com/r/CryptoCurrency/comments/zjwuow/every_two_months_i_like_to_calculate_the_yearly/"
+ ],
+ "fields": {
+  "supply_rule": {
+   "value": {
+    "minting": "protocol_rule",
+    "annual_inflation": null,
+    "max_annual_mint": null,
+    "upgradeable": null
+   },
+   "source": "https://whitepaper.coredao.org/core-white-paper-v1.0.7/tokenomics",
+   "note": "CORE arzı 2.1 milyar ile sınırlandırılmıştır ve blok ödülleri 81 yıllık bir programa göre dağıtılmaktadır.",
+   "check": "sayfada coin adı geçiyor"
+  },
+  "buyback_burn": {
+   "value": 0.0,
+   "source": "https://whitepaper.coredao.org/core-white-paper-v1.0.7/tokenomics",
+   "note": "Core, yakma mekanizmasından uzaklaşarak ödülleri ağ operasyonlarını desteklemek için yeniden kullanmaya geçmektedir.",
+   "check": "sayfada coin adı geçiyor"
+  },
+  "token_utility": {
+   "value": {
+    "level": "required",
+    "uses": [
+     "network_fees",
+     "stake_to_operate",
+     "governance",
+     "emission_rewards"
+    ]
+   },
+   "source": "https://whitepaper.coredao.org/core-white-paper-v1.0.7/tokenomics",
+   "note": "CORE, ağda işlem ücretleri, staking ve yönetişim için kullanılan temel yardımcı program tokenıdır.",
+   "check": "sayfada coin adı geçiyor"
+  },
+  "usage_evidence": {
+   "value": {
+    "metric": "Active Validators",
+    "value": 10.0,
+    "unit": "validators",
+    "as_of": "2026-12-09",
+    "confirmed": true
+   },
+   "source": "https://scan.coredao.org/",
+   "note": "Core Scan verilerine göre ağda 10 aktif doğrulayıcı bulunmaktadır.",
+   "check": "sayfada coin adı geçiyor"
+  },
+  "allocation": {
+   "value": {
+    "insiders": 0.2448,
+    "vesting_end": null
+   },
+   "source": "https://www.findas.org/tokenomics-review/the-tokenomics-of-core",
+   "note": "İçeriden öğrenenler (katkıda bulunanlar ve relayer ödülleri) toplam arzın yaklaşık %15.476'sını oluşturmaktadır.",
+   "check": "sayfada coin adı geçiyor"
+  }
+ },
+ "dropped": [],
+ "queue": {
+  "priority": 3,
+  "reason": "ilk 100: geri alım, kilit açılışı, hack"
+ },
+ "usage": {
+  "input_tokens": 11447,
+  "output_tokens": 949
+ }
+}
