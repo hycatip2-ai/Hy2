@@ -9,10 +9,10 @@
  "us_exchanges": [],
  "sector": "ai",
  "sector_name": "Yapay zekâ",
- "total": 40,
- "total_exact": 39.88,
+ "total": 36,
+ "total_exact": 36.1,
  "band": "Zayıf",
- "delta": -0.2,
+ "delta": -3.8,
  "confidence": {
   "parts": 4,
   "level": "Orta"
@@ -29,7 +29,7 @@
   "text": "Kontrat yeni token basamıyor ve sonradan değiştirilemiyor."
  },
  "revenue_unmeasured": true,
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "formula_version": "1.29.0",
  "eligible_for_top": false,
  "missing": [
@@ -55,17 +55,17 @@
   {
    "id": "supply",
    "name": "Arz baskısı",
-   "score": 10.6,
+   "score": 10.7,
    "has_data": true,
    "weight": 30,
-   "percentile": 0.6818,
+   "percentile": 0.6744,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
-     "value": 0.989198,
-     "percentile": 0.7939,
+     "value": 0.989394,
+     "percentile": 0.8059,
      "basis": "sector",
      "display": "%99",
      "tier": "üst dilim"
@@ -73,8 +73,8 @@
     {
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
-     "value": 1.01092,
-     "percentile": 0.8238,
+     "value": 1.01072,
+     "percentile": 0.8372,
      "basis": "sector",
      "display": "1,01×",
      "tier": "üst dilim"
@@ -82,17 +82,17 @@
     {
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
-     "value": 0.255747,
-     "percentile": 0.0693,
+     "value": 0.253114,
+     "percentile": 0.0536,
      "basis": "sector",
-     "display": "+%26",
+     "display": "+%25",
      "tier": "alt dilim"
     },
     {
      "id": "unlock_12m",
      "name": "12 ay içindeki kilit açılışı",
      "value": 0.017,
-     "percentile": 0.4324,
+     "percentile": 0.4384,
      "basis": "sector",
      "display": "%1,7",
      "tier": "orta dilim"
@@ -105,14 +105,14 @@
    "score": 8.8,
    "has_data": true,
    "weight": 10,
-   "percentile": 0.4848,
+   "percentile": 0.4688,
    "tier": "orta dilim",
    "metrics": [
     {
      "id": "buyback_burn",
      "name": "Geri alım / yakım",
      "value": 1.0,
-     "percentile": 0.7273,
+     "percentile": 0.734,
      "basis": "universe",
      "display": "Düzenli",
      "tier": "üst dilim"
@@ -121,7 +121,7 @@
      "id": "token_need",
      "name": "Token gerekli mi",
      "value": 0.5,
-     "percentile": 0.2978,
+     "percentile": 0.2939,
      "basis": "sector",
      "display": "Kısmen",
      "tier": "alt dilim"
@@ -131,19 +131,19 @@
   {
    "id": "usage",
    "name": "Kullanım ve büyüme",
-   "score": 3.5,
+   "score": 0.9,
    "has_data": true,
    "weight": 30,
-   "percentile": 0.0667,
+   "percentile": 0.0,
    "tier": "alt dilim",
    "metrics": [
     {
      "id": "active_devs",
      "name": "Aktif geliştirici sayısı (90 gün)",
-     "value": 1.0,
-     "percentile": 0.1766,
+     "value": 0.0,
+     "percentile": 0.0463,
      "basis": "universe",
-     "display": "1",
+     "display": "0",
      "tier": "alt dilim"
     }
    ]
@@ -154,14 +154,14 @@
    "score": 5.4,
    "has_data": true,
    "weight": 15,
-   "percentile": 0.0909,
+   "percentile": 0.093,
    "tier": "alt dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 34.0,
-     "percentile": 0.1161,
+     "percentile": 0.1193,
      "basis": "sector",
      "display": "34",
      "tier": "alt dilim"
@@ -170,7 +170,7 @@
      "id": "spread",
      "name": "Alış-satış farkı",
      "value": 0.4436,
-     "percentile": 0.5507,
+     "percentile": 0.547,
      "basis": "sector",
      "display": "%0,44",
      "tier": "orta dilim"
@@ -179,7 +179,7 @@
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
      "value": 0.375,
-     "percentile": 0.139,
+     "percentile": 0.1415,
      "basis": "sector",
      "display": "%38",
      "tier": "alt dilim"
@@ -187,7 +187,14 @@
    ]
   }
  ],
- "reasons": [],
+ "reasons": [
+  {
+   "text": "Kod deposundaki çalışma son 3 ayda sert biçimde azaldı.",
+   "part": "usage",
+   "delta": -3.91,
+   "label": "Kod deposundaki çalışma son 3 ayda sert biçimde azaldı. (Kullanım −3,9)"
+  }
+ ],
  "history": [
   [
    "2026-10-23",
@@ -372,6 +379,10 @@
   [
    "2026-12-09",
    39.88
+  ],
+  [
+   "2026-12-10",
+   36.1
   ]
  ],
  "changes": [
@@ -491,6 +502,21 @@
      "label": "Şüpheli işlem çiftlerinin oranı arttı. (Likidite −3,2)"
     }
    ]
+  },
+  {
+   "date": "2026-12-10",
+   "delta": -3.8,
+   "from": 39.9,
+   "to": 36.1,
+   "event": false,
+   "reasons": [
+    {
+     "text": "Kod deposundaki çalışma son 3 ayda sert biçimde azaldı.",
+     "part": "usage",
+     "delta": -3.91,
+     "label": "Kod deposundaki çalışma son 3 ayda sert biçimde azaldı. (Kullanım −3,9)"
+    }
+   ]
   }
  ],
  "events": [
@@ -516,14 +542,14 @@
   }
  ],
  "trend": {
-  "rank_now": 963,
-  "rank_start": 744,
+  "rank_now": 981,
+  "rank_start": 754,
   "score": 0,
   "rise": 0,
   "steady": 17,
   "calm": 0,
   "weeks_up": 2,
-  "weeks_down": 9,
+  "weeks_down": 10,
   "weeks_total": 12,
   "weekly": [
    1,
@@ -533,7 +559,7 @@
    -1,
    -1,
    1,
-   0,
+   -1,
    -1,
    -1,
    -1,
@@ -544,7 +570,7 @@
   "supply_share": 0.0,
   "eligible": false,
   "window_days": 90,
-  "score_change": -4.8,
+  "score_change": -8.6,
   "double": false
  },
  "chain": {
@@ -589,24 +615,24 @@
  "value_transfer_pending": null,
  "usage_share": null,
  "last90": {
-  "end": "2026-12-09",
+  "end": "2026-12-10",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-09",
-   "2026-09-16",
-   "2026-09-23",
-   "2026-09-30",
-   "2026-10-07",
-   "2026-10-14",
-   "2026-10-21",
-   "2026-10-28",
-   "2026-11-04",
-   "2026-11-11",
-   "2026-11-18",
-   "2026-11-25",
-   "2026-12-02",
-   "2026-12-09"
+   "2026-09-10",
+   "2026-09-17",
+   "2026-09-24",
+   "2026-10-01",
+   "2026-10-08",
+   "2026-10-15",
+   "2026-10-22",
+   "2026-10-29",
+   "2026-11-05",
+   "2026-11-12",
+   "2026-11-19",
+   "2026-11-26",
+   "2026-12-03",
+   "2026-12-10"
   ],
   "supply_values": [
    770000000.0,
@@ -618,13 +644,13 @@
    900000000.0,
    900000000.0,
    982099000.0,
-   983936000.0,
+   984158000.0,
    985414000.0,
-   986510000.0,
+   986805000.0,
    987928000.0,
-   989198000.0
+   989394000.0
   ],
-  "supply_change": 0.2847,
+  "supply_change": 0.2849,
   "supply_days": 91
  },
  "exchanges": [
