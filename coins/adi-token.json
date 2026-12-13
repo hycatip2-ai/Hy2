@@ -1,5 +1,5 @@
 {
- "rank": 100,
+ "rank": 74,
  "slug": "adi-token",
  "symbol": "ADI",
  "name": "ADI",
@@ -9,20 +9,15 @@
  "us_exchanges": [],
  "sector": "other",
  "sector_name": "Diğer",
- "total": 43,
- "total_exact": 43.18,
+ "total": 48,
+ "total_exact": 48.35,
  "band": "Zayıf",
- "delta": 0.1,
+ "delta": 5.2,
  "confidence": {
   "parts": 3,
   "level": "Düşük"
  },
- "flags": [
-  {
-   "id": "dev_decline",
-   "text": "Geliştirme neredeyse durdu; son 3 ayda kod yazan geliştirici sayısı önceki 3 aya göre %70'ten fazla düştü."
-  }
- ],
+ "flags": [],
  "notes": [],
  "earns": null,
  "supply": {
@@ -30,11 +25,11 @@
   "text": "Kendi blokzinciri: arzını ağın açık kuralı belirler; azami arzın tamamı çıkarıldı, arz artmaz."
  },
  "revenue_unmeasured": true,
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "formula_version": "1.29.0",
  "eligible_for_top": true,
  "missing": [],
- "penalty": 5.0,
+ "penalty": 0.0,
  "bonus": 0.0,
  "contract": null,
  "parts": [
@@ -51,10 +46,10 @@
   {
    "id": "supply",
    "name": "Arz baskısı",
-   "score": 6.5,
+   "score": 6.4,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.2857,
+   "percentile": 0.2588,
    "tier": "alt dilim",
    "metrics": [
     {
@@ -70,7 +65,7 @@
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
      "value": 115.559594,
-     "percentile": 0.0106,
+     "percentile": 0.0105,
      "basis": "sector",
      "display": "116×",
      "tier": "alt dilim"
@@ -79,7 +74,7 @@
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
      "value": -0.082778,
-     "percentile": 0.957,
+     "percentile": 0.9467,
      "basis": "sector",
      "display": "−%8,3",
      "tier": "üst dilim"
@@ -99,19 +94,19 @@
   {
    "id": "usage",
    "name": "Kullanım ve büyüme",
-   "score": 17.6,
+   "score": 17.7,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.9615,
+   "percentile": 0.96,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "active_devs",
      "name": "Aktif geliştirici sayısı (90 gün)",
-     "value": 8.0,
-     "percentile": 0.8785,
+     "value": 9.0,
+     "percentile": 0.8832,
      "basis": "sector",
-     "display": "8",
+     "display": "9",
      "tier": "üst dilim"
     }
    ]
@@ -119,17 +114,17 @@
   {
    "id": "liquidity",
    "name": "Likidite",
-   "score": 10.2,
+   "score": 10.3,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.5476,
+   "percentile": 0.6,
    "tier": "orta dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 21.0,
-     "percentile": 0.2281,
+     "percentile": 0.2202,
      "basis": "sector",
      "display": "21",
      "tier": "alt dilim"
@@ -137,17 +132,17 @@
     {
      "id": "spread",
      "name": "Alış-satış farkı",
-     "value": 0.0455,
-     "percentile": 0.9857,
+     "value": 0.0211,
+     "percentile": 0.9863,
      "basis": "sector",
-     "display": "%0,05",
+     "display": "%0,02",
      "tier": "üst dilim"
     },
     {
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
      "value": 0.25,
-     "percentile": 0.3092,
+     "percentile": 0.3386,
      "basis": "sector",
      "display": "%25",
      "tier": "alt dilim"
@@ -155,7 +150,14 @@
    ]
   }
  ],
- "reasons": [],
+ "reasons": [
+  {
+   "text": "Geliştirici faaliyeti yeniden arttı.",
+   "part": "penalty",
+   "delta": 5.0,
+   "label": "Geliştirici faaliyeti yeniden arttı. (Uyarı +5,0)"
+  }
+ ],
  "history": [
   [
    "2026-10-23",
@@ -352,6 +354,10 @@
   [
    "2026-12-12",
    43.18
+  ],
+  [
+   "2026-12-13",
+   48.35
   ]
  ],
  "changes": [
@@ -462,6 +468,21 @@
      "label": "Kod deposundaki çalışma son 3 ayda belirgin biçimde azaldı. (Kullanım −3,1)"
     }
    ]
+  },
+  {
+   "date": "2026-12-13",
+   "delta": 5.2,
+   "from": 43.2,
+   "to": 48.4,
+   "event": true,
+   "reasons": [
+    {
+     "text": "Geliştirici faaliyeti yeniden arttı.",
+     "part": "penalty",
+     "delta": 5.0,
+     "label": "Geliştirici faaliyeti yeniden arttı. (Uyarı +5,0)"
+    }
+   ]
   }
  ],
  "events": [
@@ -524,17 +545,31 @@
      "label": "Kod deposundaki çalışma son 3 ayda belirgin biçimde azaldı. (Kullanım −1,3)"
     }
    ]
+  },
+  {
+   "date": "2026-12-13",
+   "delta": 5.2,
+   "from": 43.2,
+   "to": 48.4,
+   "reasons": [
+    {
+     "text": "Geliştirici faaliyeti yeniden arttı.",
+     "part": "penalty",
+     "delta": 5.0,
+     "label": "Geliştirici faaliyeti yeniden arttı. (Uyarı +5,0)"
+    }
+   ]
   }
  ],
  "trend": {
   "rank_now": 283,
   "rank_start": 270,
   "score": 59,
-  "rise": 60,
+  "rise": 59,
   "steady": 73,
   "calm": 30,
   "weeks_up": 8,
-  "weeks_down": 3,
+  "weeks_down": 2,
   "weeks_total": 11,
   "weekly": [
    -1,
@@ -546,7 +581,7 @@
    1,
    -1,
    1,
-   -1,
+   0,
    1
   ],
   "labels": [],
@@ -554,7 +589,7 @@
   "supply_share": 0.0,
   "eligible": true,
   "window_days": 90,
-  "score_change": 6.7,
+  "score_change": 11.8,
   "double": false
  },
  "chain": {
@@ -582,22 +617,22 @@
  "value_transfer_pending": null,
  "usage_share": null,
  "last90": {
-  "end": "2026-12-12",
+  "end": "2026-12-13",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-26",
-   "2026-10-03",
-   "2026-10-10",
-   "2026-10-17",
-   "2026-10-24",
-   "2026-10-31",
-   "2026-11-07",
-   "2026-11-14",
-   "2026-11-21",
-   "2026-11-28",
-   "2026-12-05",
-   "2026-12-12"
+   "2026-09-27",
+   "2026-10-04",
+   "2026-10-11",
+   "2026-10-18",
+   "2026-10-25",
+   "2026-11-01",
+   "2026-11-08",
+   "2026-11-15",
+   "2026-11-22",
+   "2026-11-29",
+   "2026-12-06",
+   "2026-12-13"
   ],
   "supply_values": [
    9434510.0,
@@ -623,8 +658,8 @@
  ],
  "delisted": [],
  "recorded": {
-  "depth_2pct_usd": 109891.47,
-  "major_volume_share": 0.8761,
-  "depth_to_mc": 0.001814
+  "depth_2pct_usd": 122933.79,
+  "major_volume_share": 0.8634,
+  "depth_to_mc": 0.00204
  }
 }

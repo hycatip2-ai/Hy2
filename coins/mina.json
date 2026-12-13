@@ -11,10 +11,10 @@
  ],
  "sector": "l1l2",
  "sector_name": "Katman 1/2",
- "total": 61,
- "total_exact": 61.29,
+ "total": 59,
+ "total_exact": 58.99,
  "band": "Orta",
- "delta": -0.0,
+ "delta": -2.3,
  "confidence": {
   "parts": 4,
   "level": "Orta"
@@ -27,7 +27,7 @@
   "text": "Kendi blokzinciri: arzını ağın açık kuralı belirler; arz yılda %3,3 artıyor (sınır %10)."
  },
  "revenue_unmeasured": false,
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "formula_version": "1.29.0",
  "eligible_for_top": false,
  "missing": [
@@ -51,17 +51,17 @@
   {
    "id": "supply",
    "name": "Arz baskısı",
-   "score": 14.5,
+   "score": 14.3,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.8734,
+   "percentile": 0.85,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
      "value": 1.0,
-     "percentile": 0.9068,
+     "percentile": 0.9074,
      "basis": "sector",
      "display": "%100",
      "tier": "üst dilim"
@@ -70,7 +70,7 @@
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
      "value": 1.0,
-     "percentile": 0.9689,
+     "percentile": 0.9148,
      "basis": "sector",
      "display": "1,00×",
      "tier": "üst dilim"
@@ -78,17 +78,17 @@
     {
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
-     "value": 0.016606,
-     "percentile": 0.3651,
+     "value": 0.016444,
+     "percentile": 0.3614,
      "basis": "sector",
-     "display": "+%1,7",
+     "display": "+%1,6",
      "tier": "orta dilim"
     },
     {
      "id": "unlock_12m",
      "name": "12 ay içindeki kilit açılışı",
      "value": 0.0,
-     "percentile": 0.6677,
+     "percentile": 0.6689,
      "basis": "sector",
      "display": "%0",
      "tier": "orta dilim"
@@ -108,7 +108,7 @@
      "id": "buyback_burn",
      "name": "Geri alım / yakım",
      "value": 0.0,
-     "percentile": 0.2191,
+     "percentile": 0.2198,
      "basis": "sector",
      "display": "Yok",
      "tier": "alt dilim"
@@ -117,7 +117,7 @@
      "id": "token_need",
      "name": "Token gerekli mi",
      "value": 1.0,
-     "percentile": 0.6897,
+     "percentile": 0.6894,
      "basis": "sector",
      "display": "Zorunlu",
      "tier": "üst dilim"
@@ -127,19 +127,19 @@
   {
    "id": "usage",
    "name": "Kullanım ve büyüme",
-   "score": 13.1,
+   "score": 11.5,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.7164,
-   "tier": "üst dilim",
+   "percentile": 0.5956,
+   "tier": "orta dilim",
    "metrics": [
     {
      "id": "active_devs",
      "name": "Aktif geliştirici sayısı (90 gün)",
-     "value": 6.0,
-     "percentile": 0.6557,
+     "value": 5.0,
+     "percentile": 0.5763,
      "basis": "sector",
-     "display": "6",
+     "display": "5",
      "tier": "orta dilim"
     }
    ]
@@ -147,17 +147,17 @@
   {
    "id": "liquidity",
    "name": "Likidite",
-   "score": 15.6,
+   "score": 15.7,
    "has_data": true,
    "weight": 15,
-   "percentile": 0.9873,
+   "percentile": 0.9875,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 219.0,
-     "percentile": 0.7819,
+     "percentile": 0.784,
      "basis": "sector",
      "display": "219",
      "tier": "üst dilim"
@@ -165,7 +165,14 @@
    ]
   }
  ],
- "reasons": [],
+ "reasons": [
+  {
+   "text": "Kod deposundaki çalışma son 3 ayda hafifçe azaldı.",
+   "part": "usage",
+   "delta": -1.98,
+   "label": "Kod deposundaki çalışma son 3 ayda hafifçe azaldı. (Kullanım −2,0)"
+  }
+ ],
  "history": [
   [
    "2026-10-24",
@@ -358,6 +365,10 @@
   [
    "2026-12-12",
    61.29
+  ],
+  [
+   "2026-12-13",
+   58.99
   ]
  ],
  "changes": [
@@ -420,12 +431,27 @@
      "label": "Geri alım / yakım verisi artık mevcut. (Değer yakalama +3,0)"
     }
    ]
+  },
+  {
+   "date": "2026-12-13",
+   "delta": -2.3,
+   "from": 61.3,
+   "to": 59.0,
+   "event": false,
+   "reasons": [
+    {
+     "text": "Kod deposundaki çalışma son 3 ayda hafifçe azaldı.",
+     "part": "usage",
+     "delta": -1.98,
+     "label": "Kod deposundaki çalışma son 3 ayda hafifçe azaldı. (Kullanım −2,0)"
+    }
+   ]
   }
  ],
  "events": [],
  "trend": {
-  "rank_now": 308,
-  "rank_start": 174,
+  "rank_now": 309,
+  "rank_start": 172,
   "score": 0,
   "rise": 0,
   "steady": 25,
@@ -452,7 +478,7 @@
   "supply_share": 0.0,
   "eligible": false,
   "window_days": 90,
-  "score_change": 3.2,
+  "score_change": 0.9,
   "double": false
  },
  "chain": null,
@@ -524,24 +550,24 @@
  "value_transfer_pending": null,
  "usage_share": null,
  "last90": {
-  "end": "2026-12-12",
+  "end": "2026-12-13",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-12",
-   "2026-09-19",
-   "2026-09-26",
-   "2026-10-03",
-   "2026-10-10",
-   "2026-10-17",
-   "2026-10-24",
-   "2026-10-31",
-   "2026-11-07",
-   "2026-11-14",
-   "2026-11-21",
-   "2026-11-28",
-   "2026-12-05",
-   "2026-12-12"
+   "2026-09-13",
+   "2026-09-20",
+   "2026-09-27",
+   "2026-10-04",
+   "2026-10-11",
+   "2026-10-18",
+   "2026-10-25",
+   "2026-11-01",
+   "2026-11-08",
+   "2026-11-15",
+   "2026-11-22",
+   "2026-11-29",
+   "2026-12-06",
+   "2026-12-13"
   ],
   "supply_values": [
    1287250000.0,
@@ -551,10 +577,10 @@
    1287250000.0,
    1287250000.0,
    1287250000.0,
-   1308340000.0,
-   1309210000.0,
-   1309980000.0,
-   1310810000.0,
+   1308530000.0,
+   1309240000.0,
+   1310100000.0,
+   1310920000.0,
    1311500000.0,
    1311500000.0,
    1311500000.0

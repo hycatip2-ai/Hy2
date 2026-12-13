@@ -9,15 +9,20 @@
  "us_exchanges": [],
  "sector": "defi",
  "sector_name": "DeFi",
- "total": 31,
- "total_exact": 31.48,
+ "total": 17,
+ "total_exact": 16.82,
  "band": "Zayıf",
- "delta": -0.1,
+ "delta": -14.7,
  "confidence": {
   "parts": 4,
   "level": "Orta"
  },
- "flags": [],
+ "flags": [
+  {
+   "id": "dev_decline",
+   "text": "Geliştirme neredeyse durdu; son 3 ayda kod yazan geliştirici sayısı önceki 3 aya göre %70'ten fazla düştü."
+  }
+ ],
  "notes": [],
  "earns": null,
  "supply": {
@@ -25,14 +30,14 @@
   "text": "Kontrat yeni token basamıyor ve sonradan değiştirilemiyor."
  },
  "revenue_unmeasured": false,
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "formula_version": "1.29.0",
  "eligible_for_top": false,
  "missing": [
   "gelir",
   "gelir trendi"
  ],
- "penalty": 0.0,
+ "penalty": 5.0,
  "bonus": 0.0,
  "contract": {
   "chain": "Ethereum",
@@ -45,16 +50,16 @@
    "score": 1.2,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.0536,
+   "percentile": 0.0545,
    "tier": "alt dilim",
    "metrics": [
     {
      "id": "mc_to_tvl",
      "name": "Piyasa değeri / kilitli varlık",
-     "value": 1380.825252,
-     "percentile": 0.058,
+     "value": 1289.82008,
+     "percentile": 0.059,
      "basis": "sector",
-     "display": "1.381×",
+     "display": "1.290×",
      "tier": "alt dilim"
     }
    ]
@@ -72,7 +77,7 @@
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
      "value": 0.121312,
-     "percentile": 0.0349,
+     "percentile": 0.0353,
      "basis": "sector",
      "display": "%12",
      "tier": "alt dilim"
@@ -81,7 +86,7 @@
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
      "value": 8.243206,
-     "percentile": 0.0353,
+     "percentile": 0.0358,
      "basis": "sector",
      "display": "8,24×",
      "tier": "alt dilim"
@@ -89,10 +94,10 @@
     {
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
-     "value": 4.041616,
+     "value": 3.963051,
      "percentile": 0.0,
      "basis": "sector",
-     "display": "+%404",
+     "display": "+%396",
      "tier": "alt dilim"
     }
    ]
@@ -110,37 +115,37 @@
   {
    "id": "usage",
    "name": "Kullanım ve büyüme",
-   "score": 16.6,
+   "score": 9.7,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.9863,
-   "tier": "üst dilim",
+   "percentile": 0.4863,
+   "tier": "orta dilim",
    "metrics": [
     {
      "id": "active_devs",
      "name": "Aktif geliştirici sayısı (90 gün)",
-     "value": 7.0,
-     "percentile": 0.829,
+     "value": 2.0,
+     "percentile": 0.4857,
      "basis": "sector",
-     "display": "7",
-     "tier": "üst dilim"
+     "display": "2",
+     "tier": "orta dilim"
     }
    ]
   },
   {
    "id": "liquidity",
    "name": "Likidite",
-   "score": 8.0,
+   "score": 4.2,
    "has_data": true,
    "weight": 15,
-   "percentile": 0.2333,
+   "percentile": 0.0333,
    "tier": "alt dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 6.0,
-     "percentile": 0.0119,
+     "percentile": 0.0124,
      "basis": "sector",
      "display": "6",
      "tier": "alt dilim"
@@ -148,26 +153,26 @@
     {
      "id": "spread",
      "name": "Alış-satış farkı",
-     "value": 0.3478,
-     "percentile": 0.6585,
+     "value": 0.8671,
+     "percentile": 0.1168,
      "basis": "sector",
-     "display": "%0,35",
-     "tier": "orta dilim"
+     "display": "%0,87",
+     "tier": "alt dilim"
     },
     {
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
-     "value": 0.25,
-     "percentile": 0.2531,
+     "value": 0.5,
+     "percentile": 0.0352,
      "basis": "sector",
-     "display": "%25",
+     "display": "%50",
      "tier": "alt dilim"
     },
     {
      "id": "audits",
      "name": "Denetim sayısı",
      "value": 2.0,
-     "percentile": 0.6716,
+     "percentile": 0.6776,
      "basis": "sector",
      "display": "2",
      "tier": "üst dilim"
@@ -175,7 +180,20 @@
    ]
   }
  ],
- "reasons": [],
+ "reasons": [
+  {
+   "text": "Kod deposundaki çalışma son 3 ayda sert biçimde azaldı.",
+   "part": "usage",
+   "delta": -6.87,
+   "label": "Kod deposundaki çalışma son 3 ayda sert biçimde azaldı. (Kullanım −6,9)"
+  },
+  {
+   "text": "Geliştirme neredeyse durdu; son 3 ayda kod yazan geliştirici sayısı önceki 3 aya göre %70'ten fazla düştü.",
+   "part": "penalty",
+   "delta": -5.0,
+   "label": "Geliştirme neredeyse durdu; son 3 ayda kod yazan geliştirici sayısı önceki 3 aya göre %70'ten fazla düştü. (Uyarı −5,0)"
+  }
+ ],
  "history": [
   [
    "2026-10-23",
@@ -372,6 +390,10 @@
   [
    "2026-12-12",
    31.48
+  ],
+  [
+   "2026-12-13",
+   16.82
   ]
  ],
  "changes": [
@@ -470,6 +492,27 @@
      "label": "Şüpheli işlem çiftlerinin oranı arttı. (Likidite −3,8)"
     }
    ]
+  },
+  {
+   "date": "2026-12-13",
+   "delta": -14.7,
+   "from": 31.5,
+   "to": 16.8,
+   "event": true,
+   "reasons": [
+    {
+     "text": "Kod deposundaki çalışma son 3 ayda sert biçimde azaldı.",
+     "part": "usage",
+     "delta": -6.87,
+     "label": "Kod deposundaki çalışma son 3 ayda sert biçimde azaldı. (Kullanım −6,9)"
+    },
+    {
+     "text": "Geliştirme neredeyse durdu; son 3 ayda kod yazan geliştirici sayısı önceki 3 aya göre %70'ten fazla düştü.",
+     "part": "penalty",
+     "delta": -5.0,
+     "label": "Geliştirme neredeyse durdu; son 3 ayda kod yazan geliştirici sayısı önceki 3 aya göre %70'ten fazla düştü. (Uyarı −5,0)"
+    }
+   ]
   }
  ],
  "events": [
@@ -506,6 +549,26 @@
      "label": "Aktif geliştirici sayısı (90 gün) verisi artık mevcut. (Kullanım +9,8)"
     }
    ]
+  },
+  {
+   "date": "2026-12-13",
+   "delta": -14.7,
+   "from": 31.5,
+   "to": 16.8,
+   "reasons": [
+    {
+     "text": "Kod deposundaki çalışma son 3 ayda sert biçimde azaldı.",
+     "part": "usage",
+     "delta": -6.87,
+     "label": "Kod deposundaki çalışma son 3 ayda sert biçimde azaldı. (Kullanım −6,9)"
+    },
+    {
+     "text": "Geliştirme neredeyse durdu; son 3 ayda kod yazan geliştirici sayısı önceki 3 aya göre %70'ten fazla düştü.",
+     "part": "penalty",
+     "delta": -5.0,
+     "label": "Geliştirme neredeyse durdu; son 3 ayda kod yazan geliştirici sayısı önceki 3 aya göre %70'ten fazla düştü. (Uyarı −5,0)"
+    }
+   ]
   }
  ],
  "trend": null,
@@ -534,20 +597,20 @@
  "value_transfer_pending": null,
  "usage_share": null,
  "last90": {
-  "end": "2026-12-12",
+  "end": "2026-12-13",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-10-10",
-   "2026-10-17",
-   "2026-10-24",
-   "2026-10-31",
-   "2026-11-07",
-   "2026-11-14",
-   "2026-11-21",
-   "2026-11-28",
-   "2026-12-05",
-   "2026-12-12"
+   "2026-10-11",
+   "2026-10-18",
+   "2026-10-25",
+   "2026-11-01",
+   "2026-11-08",
+   "2026-11-15",
+   "2026-11-22",
+   "2026-11-29",
+   "2026-12-06",
+   "2026-12-13"
   ],
   "supply_values": [
    318936000.0,
