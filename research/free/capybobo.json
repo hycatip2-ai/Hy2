@@ -5,14 +5,48 @@
  "symbol": "PYBOBO",
  "provider": "gemini-free",
  "model": "gemini-3.1-flash-lite",
- "researched_at": "2026-11-14",
+ "researched_at": "2026-12-14",
  "pages": [
   "https://capybobo.io/",
-  "https://coinmarketcap.com/cmc-ai/capybobo/price-prediction/",
+  "https://doc.capybobo.io/",
+  "https://www.gitbook.com/powered-by?utm_source=content&utm_medium=trademark&utm_campaign=FJNDWp1HzSNXnE6S7Q2o&utm_content=site_q3OmN",
+  "https://www.coingecko.com/en/coins/capybobo",
   "https://3commas.io/predictions/capybobo",
-  "https://markets.coinpedia.org/capybobo/"
+  "https://www.coinglass.com/currencies/PYBOBO/vesting"
  ],
  "fields": {
+  "supply_rule": {
+   "value": {
+    "minting": "none",
+    "annual_inflation": 0.0,
+    "max_annual_mint": null,
+    "upgradeable": null
+   },
+   "source": "https://www.coinglass.com/currencies/PYBOBO/vesting",
+   "note": "Toplam arz 100 milyar PYBOBO olarak sabitlenmiştir ve ek minting bilgisi bulunmamaktadır.",
+   "check": "sayfada coin adı geçiyor"
+  },
+  "unlock_6m_pct": {
+   "value": 0.3332,
+   "source": "https://www.coinglass.com/currencies/PYBOBO/vesting",
+   "note": "2026-12-21 ile 2027-05-21 tarihleri arasındaki kilit açılımları toplamı 15.88 milyar tokendır.",
+   "check": "sayfada coin adı geçiyor"
+  },
+  "unlock_12m_pct": {
+   "value": 0.5236,
+   "source": "https://www.coinglass.com/currencies/PYBOBO/vesting",
+   "note": "Toplam arzın %52.36'sı kilitli durumdadır ve 2029'a kadar açılacaktır.",
+   "check": "sayfada coin adı geçiyor"
+  },
+  "allocation": {
+   "value": {
+    "insiders": 0.13,
+    "vesting_end": "2029-01"
+   },
+   "source": "https://www.coinglass.com/currencies/PYBOBO/vesting",
+   "note": "Ekip payı %13 olarak belirtilmiş olup kilit açılımı 2029 Ocak ayında tamamlanacaktır.",
+   "check": "sayfada coin adı geçiyor"
+  },
   "token_utility": {
    "value": {
     "level": "partial",
@@ -22,25 +56,71 @@
    },
    "source": "https://coinmarketcap.com/cmc-ai/capybobo/price-prediction/",
    "note": "Token'ın oyun içi satın alımlar ve aktiviteler için kullanılması planlanmaktadır.",
-   "check": "sayfada coin adı geçiyor"
+   "check": "sayfada coin adı geçiyor",
+   "carried": {
+    "provider": "gemini-free",
+    "researched_at": "2026-11-14"
+   }
   }
  },
  "dropped": [
   {
-   "field": "supply_rule",
-   "reason": "biçim anlaşılmadı"
-  },
-  {
-   "field": "allocation",
+   "field": "token_utility",
    "reason": "biçim anlaşılmadı ya da tarih eski"
   }
  ],
  "queue": {
-  "priority": 2,
-  "reason": "arz kuralı kontrol edilemedi"
+  "priority": 0,
+  "reason": "eleme için ikinci görüş"
  },
  "usage": {
-  "input_tokens": 19453,
-  "output_tokens": 762
+  "input_tokens": 16398,
+  "output_tokens": 855
+ },
+ "previous": {
+  "slug": "capybobo",
+  "schema": 2,
+  "name": "Capybobo",
+  "symbol": "PYBOBO",
+  "provider": "gemini-free",
+  "model": "gemini-3.1-flash-lite",
+  "researched_at": "2026-11-14",
+  "pages": [
+   "https://capybobo.io/",
+   "https://coinmarketcap.com/cmc-ai/capybobo/price-prediction/",
+   "https://3commas.io/predictions/capybobo",
+   "https://markets.coinpedia.org/capybobo/"
+  ],
+  "fields": {
+   "token_utility": {
+    "value": {
+     "level": "partial",
+     "uses": [
+      "service_payment"
+     ]
+    },
+    "source": "https://coinmarketcap.com/cmc-ai/capybobo/price-prediction/",
+    "note": "Token'ın oyun içi satın alımlar ve aktiviteler için kullanılması planlanmaktadır.",
+    "check": "sayfada coin adı geçiyor"
+   }
+  },
+  "dropped": [
+   {
+    "field": "supply_rule",
+    "reason": "biçim anlaşılmadı"
+   },
+   {
+    "field": "allocation",
+    "reason": "biçim anlaşılmadı ya da tarih eski"
+   }
+  ],
+  "queue": {
+   "priority": 2,
+   "reason": "arz kuralı kontrol edilemedi"
+  },
+  "usage": {
+   "input_tokens": 19453,
+   "output_tokens": 762
+  }
  }
 }

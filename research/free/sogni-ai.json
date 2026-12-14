@@ -5,50 +5,64 @@
  "symbol": "SOGNI",
  "provider": "gemini-free",
  "model": "gemini-3.1-flash-lite",
- "researched_at": "2026-11-14",
+ "researched_at": "2026-12-14",
  "pages": [
+  "https://www.sogni.ai/",
   "https://docs.sogni.ai/",
   "https://docs.sogni.ai/faqs/",
   "https://docs.sogni.ai/sogni-create/studio/creating-images/generation-settings/prompts/prompt-length-token-limits/",
   "https://docs.sogni.ai/run-a-worker/supernet/sogni-token-vs-spark-points/",
   "https://docs.sogni.ai/run-a-worker/supernet/sogni-token-vs-spark-points/about-premium-spark-points/",
-  "https://www.sogni.ai/",
+  "https://www.sogni.ai/token",
   "https://coinmarketcap.com/currencies/sogni-ai/",
-  "https://www.coingecko.com/en/coins/sogni-ai",
-  "https://www.sogni.ai/pricing"
+  "https://www.coingecko.com/en/coins/sogni-ai"
  ],
  "fields": {
+  "supply_rule": {
+   "value": {
+    "minting": "none",
+    "annual_inflation": 0.0,
+    "max_annual_mint": null,
+    "upgradeable": null
+   },
+   "source": "https://www.sogni.ai/token",
+   "note": "SOGNI, 10 milyar token arzı ile başlatılmış olup yeni token üretimi belirtilmemiştir.",
+   "check": "sayfada sembol geçiyor"
+  },
+  "buyback_burn": {
+   "value": 1.0,
+   "source": "https://www.sogni.ai/token",
+   "note": "Proje, USDT kullanarak düzenli olarak SOGNI token geri alımı ve yakımı yapmaktadır.",
+   "check": "sayfada sembol geçiyor"
+  },
   "token_utility": {
    "value": {
     "level": "partial",
     "uses": [
      "service_payment",
      "stake_to_operate",
-     "governance"
+     "governance",
+     "emission_rewards"
     ]
    },
    "source": "https://docs.sogni.ai/run-a-worker/supernet/sogni-token-vs-spark-points/",
-   "note": "Token, hizmet ödemeleri, staking ve yönetişim için kullanılmaktadır ancak zorunlu değildir.",
+   "note": "Token, hizmet ödemeleri, staking ve yönetişim için kullanılmaktadır ancak Spark Points ile de ödeme yapılabilir.",
    "check": "sayfada sembol geçiyor"
   },
   "usage_evidence": {
    "value": {
-    "metric": "Holders",
-    "value": 34740.0,
-    "unit": "addresses",
-    "as_of": "2026-11-14",
+    "metric": "Total SOGNI burned",
+    "value": 36306551.0,
+    "unit": "tokens",
+    "as_of": "2026-12-14",
     "confirmed": true
    },
-   "source": "https://coinmarketcap.com/currencies/sogni-ai/",
-   "note": "Projenin güncel token sahibi sayısı 34.740 olarak CoinMarketCap üzerinde belirtilmiştir.",
-   "check": "sayfada coin adı geçiyor"
+   "source": "https://www.sogni.ai/token",
+   "note": "Projenin aktif olarak kullanıldığını gösteren toplam yakılan token miktarıdır.",
+   "check": "sayfada sembol geçiyor"
   }
  },
  "dropped": [
-  {
-   "field": "supply_rule",
-   "reason": "biçim anlaşılmadı"
-  },
   {
    "field": "allocation",
    "reason": "biçim anlaşılmadı ya da tarih eski"
@@ -59,7 +73,72 @@
   "reason": "ilk 50 için tek eksiği arz kuralı"
  },
  "usage": {
-  "input_tokens": 19986,
-  "output_tokens": 849
+  "input_tokens": 19496,
+  "output_tokens": 900
+ },
+ "previous": {
+  "slug": "sogni-ai",
+  "schema": 2,
+  "name": "Sogni AI",
+  "symbol": "SOGNI",
+  "provider": "gemini-free",
+  "model": "gemini-3.1-flash-lite",
+  "researched_at": "2026-11-14",
+  "pages": [
+   "https://docs.sogni.ai/",
+   "https://docs.sogni.ai/faqs/",
+   "https://docs.sogni.ai/sogni-create/studio/creating-images/generation-settings/prompts/prompt-length-token-limits/",
+   "https://docs.sogni.ai/run-a-worker/supernet/sogni-token-vs-spark-points/",
+   "https://docs.sogni.ai/run-a-worker/supernet/sogni-token-vs-spark-points/about-premium-spark-points/",
+   "https://www.sogni.ai/",
+   "https://coinmarketcap.com/currencies/sogni-ai/",
+   "https://www.coingecko.com/en/coins/sogni-ai",
+   "https://www.sogni.ai/pricing"
+  ],
+  "fields": {
+   "token_utility": {
+    "value": {
+     "level": "partial",
+     "uses": [
+      "service_payment",
+      "stake_to_operate",
+      "governance"
+     ]
+    },
+    "source": "https://docs.sogni.ai/run-a-worker/supernet/sogni-token-vs-spark-points/",
+    "note": "Token, hizmet ödemeleri, staking ve yönetişim için kullanılmaktadır ancak zorunlu değildir.",
+    "check": "sayfada sembol geçiyor"
+   },
+   "usage_evidence": {
+    "value": {
+     "metric": "Holders",
+     "value": 34740.0,
+     "unit": "addresses",
+     "as_of": "2026-11-14",
+     "confirmed": true
+    },
+    "source": "https://coinmarketcap.com/currencies/sogni-ai/",
+    "note": "Projenin güncel token sahibi sayısı 34.740 olarak CoinMarketCap üzerinde belirtilmiştir.",
+    "check": "sayfada coin adı geçiyor"
+   }
+  },
+  "dropped": [
+   {
+    "field": "supply_rule",
+    "reason": "biçim anlaşılmadı"
+   },
+   {
+    "field": "allocation",
+    "reason": "biçim anlaşılmadı ya da tarih eski"
+   }
+  ],
+  "queue": {
+   "priority": 1,
+   "reason": "ilk 50 için tek eksiği arz kuralı"
+  },
+  "usage": {
+   "input_tokens": 19986,
+   "output_tokens": 849
+  }
  }
 }

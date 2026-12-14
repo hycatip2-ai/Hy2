@@ -5,36 +5,67 @@
  "symbol": "AUCTION",
  "provider": "gemini-free",
  "model": "gemini-3.1-flash-lite",
- "researched_at": "2026-11-14",
+ "researched_at": "2026-12-14",
  "pages": [
-  "https://bounce.finance/",
+  "https://docs.bounce.finance/about-usdauction/auction-token-metrics",
+  "https://docs.bounce.finance/",
+  "https://docs.bounce.finance/about-usdauction/usdauction-token-utility",
+  "https://docs.bounce.finance/user-guide/fixed-price-auction-guides",
+  "https://docs.bounce.finance/user-guide/staking-auction-guide",
   "https://www.bounce.finance/",
-  "https://rwa.bounce.finance/",
-  "https://coinmarketcap.com/cmc-ai/bounce-token/price-analysis/",
-  "https://www.revolut.com/crypto/price/auction/",
+  "https://coinmarketcap.com/currencies/bounce-token/",
+  "https://crypto.com/us/price/bounce-token",
   "https://finance.yahoo.com/quote/AUCTION-USD/"
  ],
  "fields": {
+  "supply_rule": {
+   "value": {
+    "minting": "none",
+    "annual_inflation": 0.0,
+    "max_annual_mint": null,
+    "upgradeable": null
+   },
+   "source": "https://docs.bounce.finance/about-usdauction/auction-token-metrics",
+   "note": "Toplam arz 10 milyon olarak sabitlenmiştir ve ek basım bilgisi bulunmamaktadır.",
+   "check": "sayfada coin adı geçiyor"
+  },
+  "angel_investors": {
+   "value": [
+    "Eimi Fukada",
+    "Kyle Kuzma",
+    "Nick Young",
+    "Skyy Clark",
+    "DeAndre Hopkins",
+    "Devon Dotson"
+   ],
+   "source": "https://www.bounce.finance/",
+   "note": "Web sitesinde listelenen ünlü isimler yatırımcı ve ortak olarak belirtilmiştir.",
+   "check": "sayfada coin adı geçiyor"
+  },
   "token_utility": {
    "value": {
-    "level": "partial",
+    "level": "required",
     "uses": [
+     "stake_to_operate",
+     "service_payment",
+     "collateral",
      "governance"
     ]
    },
-   "source": "https://bounce.finance/",
-   "note": "Token, ekosistemde yönetişim amacıyla kullanılmaktadır.",
-   "check": "site botları engelliyor; güvenilir alan adı"
+   "source": "https://docs.bounce.finance/about-usdauction/usdauction-token-utility",
+   "note": "Token, launchpad katılımı, ödeme, teminat ve yönetişim için ekosistemde gereklidir.",
+   "check": "sayfada sembol geçiyor"
   }
  },
  "dropped": [
   {
-   "field": "supply_rule",
-   "reason": "biçim anlaşılmadı"
-  },
-  {
    "field": "allocation",
    "reason": "biçim anlaşılmadı ya da tarih eski"
+  },
+  {
+   "field": "github",
+   "source": "https://docs.bounce.finance/about-usdauction/auction-token-metrics",
+   "reason": "GitHub adresi kaynak sayfada geçmiyor"
   }
  ],
  "queue": {
@@ -42,7 +73,55 @@
   "reason": "arz kuralı kontrol edilemedi"
  },
  "usage": {
-  "input_tokens": 12220,
-  "output_tokens": 669
+  "input_tokens": 10863,
+  "output_tokens": 840
+ },
+ "previous": {
+  "slug": "bounce-token",
+  "schema": 2,
+  "name": "Bounce Token",
+  "symbol": "AUCTION",
+  "provider": "gemini-free",
+  "model": "gemini-3.1-flash-lite",
+  "researched_at": "2026-11-14",
+  "pages": [
+   "https://bounce.finance/",
+   "https://www.bounce.finance/",
+   "https://rwa.bounce.finance/",
+   "https://coinmarketcap.com/cmc-ai/bounce-token/price-analysis/",
+   "https://www.revolut.com/crypto/price/auction/",
+   "https://finance.yahoo.com/quote/AUCTION-USD/"
+  ],
+  "fields": {
+   "token_utility": {
+    "value": {
+     "level": "partial",
+     "uses": [
+      "governance"
+     ]
+    },
+    "source": "https://bounce.finance/",
+    "note": "Token, ekosistemde yönetişim amacıyla kullanılmaktadır.",
+    "check": "site botları engelliyor; güvenilir alan adı"
+   }
+  },
+  "dropped": [
+   {
+    "field": "supply_rule",
+    "reason": "biçim anlaşılmadı"
+   },
+   {
+    "field": "allocation",
+    "reason": "biçim anlaşılmadı ya da tarih eski"
+   }
+  ],
+  "queue": {
+   "priority": 2,
+   "reason": "arz kuralı kontrol edilemedi"
+  },
+  "usage": {
+   "input_tokens": 12220,
+   "output_tokens": 669
+  }
  }
 }
