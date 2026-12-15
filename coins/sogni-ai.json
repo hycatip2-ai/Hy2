@@ -9,30 +9,36 @@
  "us_exchanges": [],
  "sector": "depin",
  "sector_name": "DePIN",
- "total": 34,
- "total_exact": 33.71,
+ "total": 43,
+ "total_exact": 43.31,
  "band": "Zayıf",
- "delta": 0.2,
+ "delta": 9.6,
  "confidence": {
   "parts": 4,
   "level": "Orta"
  },
  "flags": [],
  "notes": [],
- "earns": null,
+ "earns": {
+  "yield": null,
+  "revenue_90d": null,
+  "source": "research"
+ },
  "supply": {
   "status": "unchecked",
-  "text": "Yeni token basılabiliyor ama yetkili (okunamayan bir yetkili) ve kuralı görünmüyor; arz son bir yılda artmadı. Kendin araştır."
+  "text": "Kaynaklı araştırma: kimse yeni token basamaz; ikinci bir araştırmayla doğrulanmadı. Kendin araştır.",
+  "source": "https://www.sogni.ai/token",
+  "researched_at": "2026-12-14"
  },
  "revenue_unmeasured": true,
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "formula_version": "1.29.0",
  "eligible_for_top": false,
  "missing": [
   "arz kuralı"
  ],
  "penalty": 0.0,
- "bonus": 0.0,
+ "bonus": 5.0,
  "contract": {
   "chain": "Base",
   "address": "0xe014d2a4da6e450f21b5050120d291e63c8940fd"
@@ -60,8 +66,8 @@
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
-     "value": 0.41737,
-     "percentile": 0.3459,
+     "value": 0.417316,
+     "percentile": 0.3466,
      "basis": "sector",
      "display": "%42",
      "tier": "orta dilim"
@@ -69,19 +75,19 @@
     {
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
-     "value": 2.404686,
-     "percentile": 0.3687,
+     "value": 2.40522,
+     "percentile": 0.3695,
      "basis": "sector",
-     "display": "2,40×",
+     "display": "2,41×",
      "tier": "orta dilim"
     },
     {
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
-     "value": 1.905944,
-     "percentile": 0.0033,
+     "value": 2.429713,
+     "percentile": 0.0034,
      "basis": "sector",
-     "display": "+%191",
+     "display": "+%243",
      "tier": "alt dilim"
     }
    ]
@@ -89,17 +95,26 @@
   {
    "id": "value_capture",
    "name": "Değer yakalama",
-   "score": 3.9,
+   "score": 7.5,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.0682,
+   "percentile": 0.1591,
    "tier": "alt dilim",
    "metrics": [
+    {
+     "id": "buyback_burn",
+     "name": "Geri alım / yakım",
+     "value": 1.0,
+     "percentile": 0.739,
+     "basis": "universe",
+     "display": "Düzenli",
+     "tier": "üst dilim"
+    },
     {
      "id": "token_need",
      "name": "Token gerekli mi",
      "value": 0.5,
-     "percentile": 0.1972,
+     "percentile": 0.1961,
      "basis": "sector",
      "display": "Kısmen",
      "tier": "alt dilim"
@@ -129,7 +144,7 @@
   {
    "id": "liquidity",
    "name": "Likidite",
-   "score": 2.5,
+   "score": 2.6,
    "has_data": true,
    "weight": 15,
    "percentile": 0.0,
@@ -139,7 +154,7 @@
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 10.0,
-     "percentile": 0.0366,
+     "percentile": 0.0356,
      "basis": "sector",
      "display": "10",
      "tier": "alt dilim"
@@ -148,7 +163,7 @@
      "id": "spread",
      "name": "Alış-satış farkı",
      "value": 0.6035,
-     "percentile": 0.2309,
+     "percentile": 0.2536,
      "basis": "sector",
      "display": "%0,60",
      "tier": "alt dilim"
@@ -157,7 +172,7 @@
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
      "value": 0.3333,
-     "percentile": 0.1052,
+     "percentile": 0.1007,
      "basis": "sector",
      "display": "%33",
      "tier": "alt dilim"
@@ -165,7 +180,20 @@
    ]
   }
  ],
- "reasons": [],
+ "reasons": [
+  {
+   "text": "Token sahiplerine gerçek gelir dönmeye başladı (altın arma).",
+   "part": "bonus",
+   "delta": 5.0,
+   "label": "Token sahiplerine gerçek gelir dönmeye başladı (altın arma). (Altın arma +5,0)"
+  },
+  {
+   "text": "Geri alım / yakım verisi artık mevcut.",
+   "part": "value_capture",
+   "delta": 4.5,
+   "label": "Geri alım / yakım verisi artık mevcut. (Değer yakalama +4,5)"
+  }
+ ],
  "history": [
   [
    "2026-11-14",
@@ -286,6 +314,10 @@
   [
    "2026-12-14",
    33.71
+  ],
+  [
+   "2026-12-15",
+   43.31
   ]
  ],
  "changes": [
@@ -348,9 +380,51 @@
      "label": "Aktif geliştirici sayısı sert biçimde arttı. (Kullanım +3,0)"
     }
    ]
+  },
+  {
+   "date": "2026-12-15",
+   "delta": 9.6,
+   "from": 33.7,
+   "to": 43.3,
+   "event": true,
+   "reasons": [
+    {
+     "text": "Token sahiplerine gerçek gelir dönmeye başladı (altın arma).",
+     "part": "bonus",
+     "delta": 5.0,
+     "label": "Token sahiplerine gerçek gelir dönmeye başladı (altın arma). (Altın arma +5,0)"
+    },
+    {
+     "text": "Geri alım / yakım verisi artık mevcut.",
+     "part": "value_capture",
+     "delta": 4.5,
+     "label": "Geri alım / yakım verisi artık mevcut. (Değer yakalama +4,5)"
+    }
+   ]
   }
  ],
- "events": [],
+ "events": [
+  {
+   "date": "2026-12-15",
+   "delta": 9.6,
+   "from": 33.7,
+   "to": 43.3,
+   "reasons": [
+    {
+     "text": "Token sahiplerine gerçek gelir dönmeye başladı (altın arma).",
+     "part": "bonus",
+     "delta": 5.0,
+     "label": "Token sahiplerine gerçek gelir dönmeye başladı (altın arma). (Altın arma +5,0)"
+    },
+    {
+     "text": "Geri alım / yakım verisi artık mevcut.",
+     "part": "value_capture",
+     "delta": 4.5,
+     "label": "Geri alım / yakım verisi artık mevcut. (Değer yakalama +4,5)"
+    }
+   ]
+  }
+ ],
  "trend": null,
  "chain": {
   "name": "Base",
@@ -376,42 +450,43 @@
   "uses": [
    "service_payment",
    "stake_to_operate",
-   "governance"
+   "governance",
+   "emission_rewards"
   ],
   "source": "https://docs.sogni.ai/run-a-worker/supernet/sogni-token-vs-spark-points/",
-  "note": "Token, hizmet ödemeleri, staking ve yönetişim için kullanılmaktadır ancak zorunlu değildir.",
-  "researched_at": "2026-11-14"
+  "note": "Token, hizmet ödemeleri, staking ve yönetişim için kullanılmaktadır ancak Spark Points ile de ödeme yapılabilir.",
+  "researched_at": "2026-12-14"
  },
  "usage_evidence": {
-  "metric": "Holders",
-  "value": 34740.0,
-  "unit": "addresses",
-  "as_of": "2026-11-14",
+  "metric": "Total SOGNI burned",
+  "value": 36306551.0,
+  "unit": "tokens",
+  "as_of": "2026-12-14",
   "confirmed": true,
-  "source": "https://coinmarketcap.com/currencies/sogni-ai/",
-  "note": "Projenin güncel token sahibi sayısı 34.740 olarak CoinMarketCap üzerinde belirtilmiştir.",
-  "researched_at": "2026-11-14"
+  "source": "https://www.sogni.ai/token",
+  "note": "Projenin aktif olarak kullanıldığını gösteren toplam yakılan token miktarıdır.",
+  "researched_at": "2026-12-14"
  },
  "allocation": null,
  "value_transfer_pending": null,
  "usage_share": null,
  "last90": {
-  "end": "2026-12-14",
+  "end": "2026-12-15",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-11-16",
-   "2026-11-23",
-   "2026-11-30",
-   "2026-12-07",
-   "2026-12-14"
+   "2026-11-17",
+   "2026-11-24",
+   "2026-12-01",
+   "2026-12-08",
+   "2026-12-15"
   ],
   "supply_values": [
-   4304530000.0,
-   4147070000.0,
-   4137890000.0,
-   4157110000.0,
-   4158550000.0
+   4303520000.0,
+   4145370000.0,
+   4140630000.0,
+   4156120000.0,
+   4157620000.0
   ],
   "supply_change": -0.0339,
   "supply_days": 28

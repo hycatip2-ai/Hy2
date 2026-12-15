@@ -9,10 +9,10 @@
  "us_exchanges": [],
  "sector": "ai",
  "sector_name": "Yapay zekâ",
- "total": 40,
- "total_exact": 39.79,
+ "total": 44,
+ "total_exact": 43.92,
  "band": "Zayıf",
- "delta": 0.0,
+ "delta": 4.1,
  "confidence": {
   "parts": 2,
   "level": "Yetersiz"
@@ -25,7 +25,7 @@
   "text": "Basma yetkisi bırakılmış; kimse yeni token basamaz."
  },
  "revenue_unmeasured": true,
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "formula_version": "1.29.0",
  "eligible_for_top": false,
  "missing": [
@@ -51,17 +51,17 @@
   {
    "id": "supply",
    "name": "Arz baskısı",
-   "score": 7.0,
+   "score": 10.4,
    "has_data": true,
    "weight": 30,
-   "percentile": 0.4048,
+   "percentile": 0.6585,
    "tier": "orta dilim",
    "metrics": [
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
      "value": 0.318967,
-     "percentile": 0.3254,
+     "percentile": 0.3313,
      "basis": "sector",
      "display": "%32",
      "tier": "alt dilim"
@@ -70,7 +70,7 @@
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
      "value": 3.135122,
-     "percentile": 0.3271,
+     "percentile": 0.333,
      "basis": "sector",
      "display": "3,14×",
      "tier": "alt dilim"
@@ -78,11 +78,11 @@
     {
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
-     "value": 0.012372,
-     "percentile": 0.3992,
+     "value": -0.0,
+     "percentile": 0.8959,
      "basis": "sector",
-     "display": "+%1,2",
-     "tier": "orta dilim"
+     "display": "%0",
+     "tier": "üst dilim"
     }
    ]
   },
@@ -109,17 +109,17 @@
   {
    "id": "liquidity",
    "name": "Likidite",
-   "score": 13.4,
+   "score": 12.1,
    "has_data": true,
    "weight": 15,
-   "percentile": 0.9048,
+   "percentile": 0.7317,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 303.0,
-     "percentile": 0.9848,
+     "percentile": 0.9845,
      "basis": "sector",
      "display": "303",
      "tier": "üst dilim"
@@ -127,25 +127,32 @@
     {
      "id": "spread",
      "name": "Alış-satış farkı",
-     "value": 0.215,
-     "percentile": 0.9366,
+     "value": 0.6786,
+     "percentile": 0.2217,
      "basis": "sector",
-     "display": "%0,21",
-     "tier": "üst dilim"
+     "display": "%0,68",
+     "tier": "alt dilim"
     },
     {
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
-     "value": 0.3889,
-     "percentile": 0.0839,
+     "value": 0.125,
+     "percentile": 0.6073,
      "basis": "sector",
-     "display": "%39",
-     "tier": "alt dilim"
+     "display": "%12",
+     "tier": "orta dilim"
     }
    ]
   }
  ],
- "reasons": [],
+ "reasons": [
+  {
+   "text": "Kendi verisi belirgin biçimde değişmedi; sektördeki diğer coinler zayıfladı.",
+   "part": "supply",
+   "delta": 5.08,
+   "label": "Kendi verisi belirgin biçimde değişmedi; sektördeki diğer coinler zayıfladı. (Arz +5,1)"
+  }
+ ],
  "history": [
   [
    "2026-10-23",
@@ -294,6 +301,10 @@
   [
    "2026-12-14",
    39.79
+  ],
+  [
+   "2026-12-15",
+   43.92
   ]
  ],
  "changes": [
@@ -341,11 +352,26 @@
      "label": "Borsalardaki alış-satış farkı daraldı. (Likidite +3,9)"
     }
    ]
+  },
+  {
+   "date": "2026-12-15",
+   "delta": 4.1,
+   "from": 39.8,
+   "to": 43.9,
+   "event": false,
+   "reasons": [
+    {
+     "text": "Kendi verisi belirgin biçimde değişmedi; sektördeki diğer coinler zayıfladı.",
+     "part": "supply",
+     "delta": 5.08,
+     "label": "Kendi verisi belirgin biçimde değişmedi; sektördeki diğer coinler zayıfladı. (Arz +5,1)"
+    }
+   ]
   }
  ],
  "events": [],
  "trend": {
-  "rank_now": 534,
+  "rank_now": 532,
   "rank_start": 839,
   "score": 48,
   "rise": 91,
@@ -357,9 +383,9 @@
   "weekly": [
    -1,
    0,
+   1,
+   1,
    -1,
-   1,
-   1,
    -1,
    1,
    -1,
@@ -380,7 +406,7 @@
   "supply_share": 0.0,
   "eligible": false,
   "window_days": 90,
-  "score_change": -2.4,
+  "score_change": 1.7,
   "double": false
  },
  "chain": {
@@ -410,22 +436,22 @@
  "value_transfer_pending": null,
  "usage_share": null,
  "last90": {
-  "end": "2026-12-14",
+  "end": "2026-12-15",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-14",
-   "2026-10-05",
-   "2026-10-12",
-   "2026-10-19",
-   "2026-10-26",
-   "2026-11-02",
-   "2026-11-09",
-   "2026-11-16",
-   "2026-11-23",
-   "2026-11-30",
-   "2026-12-07",
-   "2026-12-14"
+   "2026-09-15",
+   "2026-10-06",
+   "2026-10-13",
+   "2026-10-20",
+   "2026-10-27",
+   "2026-11-03",
+   "2026-11-10",
+   "2026-11-17",
+   "2026-11-24",
+   "2026-12-01",
+   "2026-12-08",
+   "2026-12-15"
   ],
   "supply_values": [
    318967000.0,
@@ -453,10 +479,10 @@
  ],
  "delisted": [],
  "recorded": {
-  "depth_2pct_usd": 9718.4,
-  "major_volume_share": 0.5582,
+  "depth_2pct_usd": 3522.72,
+  "major_volume_share": 0.2967,
   "holder_count": 18217,
-  "depth_to_mc": 0.000461
+  "depth_to_mc": 0.000172
  },
  "pool": "main"
 }
