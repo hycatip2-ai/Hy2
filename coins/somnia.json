@@ -1,5 +1,5 @@
 {
- "rank": 65,
+ "rank": 54,
  "slug": "somnia",
  "symbol": "SOMI",
  "name": "Somnia",
@@ -9,28 +9,32 @@
  "us_exchanges": [],
  "sector": "l1l2",
  "sector_name": "Katman 1/2",
- "total": 50,
- "total_exact": 49.51,
- "band": "Zayıf",
- "delta": 13.4,
+ "total": 54,
+ "total_exact": 53.83,
+ "band": "Orta",
+ "delta": 4.3,
  "confidence": {
   "parts": 5,
   "level": "Yüksek"
  },
  "flags": [],
  "notes": [],
- "earns": null,
+ "earns": {
+  "yield": null,
+  "revenue_90d": null,
+  "source": "research"
+ },
  "supply": {
   "status": "ok",
   "text": "Kendi blokzinciri: arzını ağın açık kuralı belirler; azami arzın tamamı çıkarıldı, arz artmaz."
  },
  "revenue_unmeasured": false,
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "formula_version": "1.29.0",
  "eligible_for_top": true,
  "missing": [],
  "penalty": 0.0,
- "bonus": 0.0,
+ "bonus": 5.0,
  "contract": null,
  "parts": [
   {
@@ -45,8 +49,8 @@
     {
      "id": "mc_to_tvl",
      "name": "Piyasa değeri / kilitli varlık",
-     "value": 43.025734,
-     "percentile": 0.3511,
+     "value": 43.016942,
+     "percentile": 0.3503,
      "basis": "sector",
      "display": "43,0×",
      "tier": "orta dilim"
@@ -59,14 +63,14 @@
    "score": 8.1,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.359,
+   "percentile": 0.3506,
    "tier": "orta dilim",
    "metrics": [
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
      "value": 0.286993,
-     "percentile": 0.168,
+     "percentile": 0.1703,
      "basis": "sector",
      "display": "%29",
      "tier": "alt dilim"
@@ -75,7 +79,7 @@
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
      "value": 3.48441,
-     "percentile": 0.1696,
+     "percentile": 0.1719,
      "basis": "sector",
      "display": "3,48×",
      "tier": "alt dilim"
@@ -84,7 +88,7 @@
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
      "value": -0.0,
-     "percentile": 0.8706,
+     "percentile": 0.8693,
      "basis": "sector",
      "display": "%0",
      "tier": "üst dilim"
@@ -94,10 +98,10 @@
   {
    "id": "value_capture",
    "name": "Değer yakalama",
-   "score": 16.8,
+   "score": 15.8,
    "has_data": true,
    "weight": 15,
-   "percentile": 1.0,
+   "percentile": 0.9762,
    "tier": "üst dilim",
    "metrics": [
     {
@@ -110,9 +114,18 @@
      "tier": "üst dilim"
     },
     {
+     "id": "buyback_burn",
+     "name": "Geri alım / yakım",
+     "value": 1.0,
+     "percentile": 0.7501,
+     "basis": "sector",
+     "display": "Düzenli",
+     "tier": "üst dilim"
+    },
+    {
      "id": "net_holder_yield",
      "name": "Sahibe net getiri (seyrelme düşülmüş)",
-     "value": 0.001057,
+     "value": 0.001019,
      "percentile": 0.8615,
      "basis": "universe",
      "display": "+%0,1",
@@ -122,9 +135,18 @@
      "id": "revenue_to_emissions",
      "name": "Gelirin yeni arzın değerine oranı",
      "value": null,
-     "percentile": 0.7973,
+     "percentile": 0.7954,
      "basis": "sector",
      "display": "Yeni arz yok",
+     "tier": "üst dilim"
+    },
+    {
+     "id": "token_need",
+     "name": "Token gerekli mi",
+     "value": 1.0,
+     "percentile": 0.6883,
+     "basis": "sector",
+     "display": "Zorunlu",
      "tier": "üst dilim"
     }
    ]
@@ -135,23 +157,23 @@
    "score": 7.1,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.303,
+   "percentile": 0.2923,
    "tier": "alt dilim",
    "metrics": [
     {
      "id": "revenue_trend",
      "name": "Gelir trendi (90 gün)",
-     "value": 0.645194,
-     "percentile": 0.4234,
+     "value": 0.638072,
+     "percentile": 0.4298,
      "basis": "sector",
-     "display": "−%35",
+     "display": "−%36",
      "tier": "orta dilim"
     },
     {
      "id": "active_devs",
      "name": "Aktif geliştirici sayısı (90 gün)",
      "value": 2.0,
-     "percentile": 0.2841,
+     "percentile": 0.281,
      "basis": "sector",
      "display": "2",
      "tier": "alt dilim"
@@ -161,17 +183,17 @@
   {
    "id": "liquidity",
    "name": "Likidite",
-   "score": 14.6,
+   "score": 14.7,
    "has_data": true,
    "weight": 15,
-   "percentile": 0.8974,
+   "percentile": 0.8961,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 164.0,
-     "percentile": 0.5948,
+     "percentile": 0.5906,
      "basis": "sector",
      "display": "164",
      "tier": "orta dilim"
@@ -180,7 +202,7 @@
      "id": "spread",
      "name": "Alış-satış farkı",
      "value": 0.227,
-     "percentile": 0.8606,
+     "percentile": 0.8704,
      "basis": "sector",
      "display": "%0,23",
      "tier": "üst dilim"
@@ -189,7 +211,7 @@
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
      "value": 0.1071,
-     "percentile": 0.7396,
+     "percentile": 0.7363,
      "basis": "sector",
      "display": "%11",
      "tier": "üst dilim"
@@ -199,16 +221,10 @@
  ],
  "reasons": [
   {
-   "text": "Token sahibine kalan net getiri (yeni arz düşüldükten sonra) arttı.",
-   "part": "value_capture",
-   "delta": 7.34,
-   "label": "Token sahibine kalan net getiri (yeni arz düşüldükten sonra) arttı. (Değer yakalama +7,3)"
-  },
-  {
-   "text": "Arz artışı son 3 ayda yavaşladı.",
-   "part": "supply",
-   "delta": 6.46,
-   "label": "Arz artışı son 3 ayda yavaşladı. (Arz +6,5)"
+   "text": "Token sahiplerine gerçek gelir dönmeye başladı (altın arma).",
+   "part": "bonus",
+   "delta": 5.0,
+   "label": "Token sahiplerine gerçek gelir dönmeye başladı (altın arma). (Altın arma +5,0)"
   }
  ],
  "history": [
@@ -419,6 +435,10 @@
   [
    "2026-12-15",
    49.51
+  ],
+  [
+   "2026-12-16",
+   53.83
   ]
  ],
  "changes": [
@@ -514,6 +534,21 @@
      "label": "Arz artışı son 3 ayda yavaşladı. (Arz +6,5)"
     }
    ]
+  },
+  {
+   "date": "2026-12-16",
+   "delta": 4.3,
+   "from": 49.5,
+   "to": 53.8,
+   "event": false,
+   "reasons": [
+    {
+     "text": "Token sahiplerine gerçek gelir dönmeye başladı (altın arma).",
+     "part": "bonus",
+     "delta": 5.0,
+     "label": "Token sahiplerine gerçek gelir dönmeye başladı (altın arma). (Altın arma +5,0)"
+    }
+   ]
   }
  ],
  "events": [
@@ -559,24 +594,24 @@
   }
  ],
  "trend": {
-  "rank_now": 321,
-  "rank_start": 363,
+  "rank_now": 311,
+  "rank_start": 351,
   "score": 36,
-  "rise": 49,
+  "rise": 48,
   "steady": 42,
   "calm": 0,
   "weeks_up": 5,
-  "weeks_down": 4,
+  "weeks_down": 5,
   "weeks_total": 12,
   "weekly": [
-   0,
    1,
    0,
    1,
+   0,
    -1,
    1,
    -1,
-   0,
+   -1,
    -1,
    -1,
    1,
@@ -596,7 +631,7 @@
   "supply_share": 0.0,
   "eligible": false,
   "window_days": 90,
-  "score_change": 7.2,
+  "score_change": 11.6,
   "double": false
  },
  "chain": {
@@ -610,80 +645,117 @@
   "closed": []
  },
  "funding_rounds": [],
- "investors": [],
- "investors_source": null,
+ "investors": [
+  "a16z crypto",
+  "SoftBank",
+  "Digital Currency Group",
+  "CMT Digital",
+  "HORIZONS VENTURES",
+  "Improbable",
+  "MSquared",
+  "Mirana"
+ ],
+ "investors_source": "https://somnia.network/",
  "angel_investors": [],
  "angel_investors_source": null,
  "angel_investors_estimated": false,
  "hacks_12m": [],
  "defillama_url": null,
- "research": null,
- "token_utility": null,
- "usage_evidence": null,
- "allocation": null,
+ "research": {
+  "provider": "gemini-free",
+  "researched_at": "2026-12-15"
+ },
+ "token_utility": {
+  "level": "required",
+  "uses": [
+   "network_fees",
+   "stake_to_operate",
+   "governance"
+  ],
+  "source": "https://docs.somnia.network/concepts/tokenomics/overview",
+  "note": "SOMI, ağ ücretleri, doğrulayıcı staking ve yönetişim için gereklidir.",
+  "researched_at": "2026-12-15"
+ },
+ "usage_evidence": {
+  "metric": "Spot volume settled onchain",
+  "value": 206700000.0,
+  "unit": "USD",
+  "as_of": "2026-12-15",
+  "confirmed": true,
+  "source": "https://somnia.network/",
+  "note": "Zincir üzerinde gerçekleşen spot işlem hacmi 206,7 milyon USD seviyesindedir.",
+  "researched_at": "2026-12-15"
+ },
+ "allocation": {
+  "insiders": 0.2958,
+  "vesting_end": "2029-09",
+  "source": "https://docs.somnia.network/concepts/tokenomics/allocation-and-unlocks",
+  "note": "Ekip, yatırımcılar ve danışmanların toplam payı %29,58'dir ve hak edişler 48 ay sürer.",
+  "researched_at": "2026-12-15"
+ },
  "value_transfer_pending": null,
  "usage_share": {
   "category": "Chain",
   "peers": "chains",
   "protocols": 61,
   "quarters": [
-   0.01292,
-   0.002067,
-   0.00312,
-   0.003237,
-   0.0025
+   0.01253,
+   0.001999,
+   0.003148,
+   0.003238,
+   0.002489
   ]
  },
  "last90": {
-  "end": "2026-12-15",
+  "end": "2026-12-16",
   "fees_weekly": [
-   2746.0,
-   3304.0,
-   3126.0,
-   2189.0,
-   2073.0,
-   1811.0,
-   1764.0,
-   1571.0,
-   1552.0,
-   883.0,
-   970.0,
-   671.0,
-   620.0
+   2847.0,
+   3368.0,
+   2997.0,
+   2157.0,
+   2036.0,
+   1760.0,
+   1730.0,
+   1601.0,
+   1496.0,
+   792.0,
+   1080.0,
+   567.0,
+   619.0
   ],
   "holders_weekly": [
-   1372.0,
-   1651.0,
-   1563.0,
-   1093.0,
-   1036.0,
-   907.0,
-   882.0,
-   785.0,
-   776.0,
-   441.0,
-   486.0,
-   336.0,
-   311.0
+   1422.0,
+   1683.0,
+   1499.0,
+   1077.0,
+   1018.0,
+   881.0,
+   865.0,
+   800.0,
+   748.0,
+   396.0,
+   541.0,
+   284.0,
+   310.0
   ],
   "supply_dates": [
-   "2026-09-15",
-   "2026-09-22",
-   "2026-09-29",
-   "2026-10-06",
-   "2026-10-13",
-   "2026-10-20",
-   "2026-10-27",
-   "2026-11-03",
-   "2026-11-10",
-   "2026-11-17",
-   "2026-11-24",
-   "2026-12-01",
-   "2026-12-08",
-   "2026-12-15"
+   "2026-09-16",
+   "2026-09-23",
+   "2026-09-30",
+   "2026-10-07",
+   "2026-10-14",
+   "2026-10-21",
+   "2026-10-28",
+   "2026-11-04",
+   "2026-11-11",
+   "2026-11-18",
+   "2026-11-25",
+   "2026-12-02",
+   "2026-12-09",
+   "2026-12-16"
   ],
   "supply_values": [
-   243236000.0,
+   286993000.0,
    286993000.0,
    286993000.0,
    286993000.0,
@@ -698,7 +770,7 @@
    286993000.0,
    286993000.0
   ],
-  "supply_change": 0.1799,
+  "supply_change": 0.0,
   "supply_days": 91
  },
  "exchanges": [
@@ -715,7 +787,8 @@
  "recorded": {
   "depth_2pct_usd": 47201.99,
   "major_volume_share": 0.5183,
-  "depth_to_mc": 0.001087
+  "depth_to_mc": 0.00106,
+  "insider_share": 0.2958
  },
  "pool": "main"
 }
