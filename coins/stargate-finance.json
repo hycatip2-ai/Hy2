@@ -10,48 +10,50 @@
  "sector": "infra",
  "sector_name": "Altyapı",
  "total": 61,
- "total_exact": 61.42,
+ "total_exact": 61.32,
  "band": "Orta",
  "delta": null,
  "confidence": {
-  "parts": 4,
-  "level": "Orta"
+  "parts": 5,
+  "level": "Yüksek"
  },
  "flags": [],
  "notes": [],
  "earns": null,
  "supply": {
   "status": "unchecked",
-  "text": "Arz yetkisi henüz kontrol edilmedi (sonraki gecelerde kontrol edilecek). Kendin araştır."
+  "text": "Yeni token basılabiliyor ama yetkili (başka bir kontrat) ve kuralı görünmüyor; arz son bir yılda artmadı. Kendin araştır."
  },
  "revenue_unmeasured": false,
- "date": "2026-10-24",
+ "date": "2026-12-20",
  "formula_version": "1.29.0",
  "eligible_for_top": false,
  "missing": [
-  "arz geçmişi",
   "arz kuralı"
  ],
  "penalty": 0.0,
  "bonus": 0.0,
- "contract": null,
+ "contract": {
+  "chain": "Ethereum",
+  "address": "0xaf5191b0de278c7286d6c7cc6ab6bb8a73ba2cd6"
+ },
  "parts": [
   {
    "id": "valuation",
    "name": "Değerleme",
-   "score": 18.2,
+   "score": 17.7,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.9412,
+   "percentile": 0.8833,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "mc_to_tvl",
      "name": "Piyasa değeri / kilitli varlık",
-     "value": 0.163008,
-     "percentile": 0.9114,
-     "basis": "sector",
-     "display": "0,16×",
+     "value": 0.094003,
+     "percentile": 0.886,
+     "basis": "universe",
+     "display": "0,094×",
      "tier": "üst dilim"
     }
    ]
@@ -59,85 +61,149 @@
   {
    "id": "supply",
    "name": "Arz baskısı",
-   "score": 0.1,
+   "score": 6.8,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.0,
+   "percentile": 0.2308,
    "tier": "alt dilim",
    "metrics": [
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
-     "value": 0.094061,
-     "percentile": 0.0071,
+     "value": 0.062447,
+     "percentile": 0.0104,
      "basis": "sector",
-     "display": "%9,4",
+     "display": "%6,2",
      "tier": "alt dilim"
     },
     {
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
-     "value": 10.63145,
-     "percentile": 0.0078,
+     "value": 16.013644,
+     "percentile": 0.0116,
      "basis": "sector",
-     "display": "10,6×",
+     "display": "16,0×",
      "tier": "alt dilim"
+    },
+    {
+     "id": "supply_growth_90d",
+     "name": "Arz artışı (90 gün)",
+     "value": -0.536737,
+     "percentile": 1.0,
+     "basis": "sector",
+     "display": "−%54",
+     "tier": "üst dilim"
     }
    ]
   },
   {
    "id": "value_capture",
    "name": "Değer yakalama",
-   "score": 7.0,
-   "has_data": false,
+   "score": 15.8,
+   "has_data": true,
    "weight": 15,
-   "percentile": null,
-   "tier": null,
-   "metrics": []
+   "percentile": 0.8667,
+   "tier": "üst dilim",
+   "metrics": [
+    {
+     "id": "revenue_to_emissions",
+     "name": "Gelirin yeni arzın değerine oranı",
+     "value": null,
+     "percentile": 0.7892,
+     "basis": "universe",
+     "display": "Yeni arz yok",
+     "tier": "üst dilim"
+    }
+   ]
   },
   {
    "id": "usage",
    "name": "Kullanım ve büyüme",
-   "score": 19.1,
+   "score": 13.0,
    "has_data": true,
    "weight": 25,
-   "percentile": 1.0,
+   "percentile": 0.7143,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "revenue_trend",
      "name": "Gelir trendi (90 gün)",
-     "value": 2.554262,
-     "percentile": 0.9573,
-     "basis": "sector",
-     "display": "+%155",
+     "value": 1.061124,
+     "percentile": 0.6733,
+     "basis": "universe",
+     "display": "+%6,1",
      "tier": "üst dilim"
+    },
+    {
+     "id": "category_share_change",
+     "name": "Kategorideki ücret payının değişimi (90 gün)",
+     "value": 2.957881,
+     "percentile": 0.9853,
+     "basis": "universe",
+     "display": "+%296",
+     "tier": "üst dilim"
+    },
+    {
+     "id": "fee_consistency",
+     "name": "Kullanımın sürekliliği (13 hafta)",
+     "value": 0.944271,
+     "percentile": 0.5116,
+     "basis": "universe",
+     "display": "%94",
+     "tier": "orta dilim"
+    },
+    {
+     "id": "active_devs",
+     "name": "Aktif geliştirici sayısı (90 gün)",
+     "value": 3.0,
+     "percentile": 0.427,
+     "basis": "sector",
+     "display": "3",
+     "tier": "orta dilim"
     }
    ]
   },
   {
    "id": "liquidity",
    "name": "Likidite",
-   "score": 18.4,
+   "score": 9.4,
    "has_data": true,
    "weight": 15,
-   "percentile": 1.0,
-   "tier": "üst dilim",
+   "percentile": 0.3462,
+   "tier": "orta dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 529.0,
-     "percentile": 0.9987,
+     "percentile": 0.9977,
      "basis": "sector",
      "display": "529",
      "tier": "üst dilim"
     },
     {
+     "id": "spread",
+     "name": "Alış-satış farkı",
+     "value": 4.2118,
+     "percentile": 0.0095,
+     "basis": "sector",
+     "display": "%4,2",
+     "tier": "alt dilim"
+    },
+    {
+     "id": "bad_pair_ratio",
+     "name": "Şüpheli işlem çifti oranı",
+     "value": 0.5,
+     "percentile": 0.0375,
+     "basis": "sector",
+     "display": "%50",
+     "tier": "alt dilim"
+    },
+    {
      "id": "audits",
      "name": "Denetim sayısı",
      "value": 2.0,
-     "percentile": 0.8439,
+     "percentile": 0.8268,
      "basis": "sector",
      "display": "2",
      "tier": "üst dilim"
@@ -150,12 +216,39 @@
   [
    "2026-10-24",
    61.42
+  ],
+  [
+   "2026-12-20",
+   61.32
   ]
  ],
  "changes": [],
  "events": [],
- "trend": null,
- "chain": null,
+ "trend": {
+  "rank_now": 935,
+  "rank_start": 754,
+  "score": 0,
+  "rise": 0,
+  "steady": 0,
+  "calm": 0,
+  "weeks_up": 0,
+  "weeks_down": 0,
+  "weeks_total": 0,
+  "weekly": [],
+  "labels": [],
+  "trend": "falling",
+  "supply_share": 0.0,
+  "eligible": false,
+  "window_days": 90,
+  "score_change": -0.1,
+  "double": false
+ },
+ "chain": {
+  "name": "Ethereum",
+  "source": "tvl",
+  "flow": false,
+  "flow_rank": null
+ },
  "funds": {
   "active": [],
   "closed": []
@@ -167,51 +260,82 @@
  "angel_investors_source": null,
  "angel_investors_estimated": false,
  "hacks_12m": [],
- "defillama_url": null,
+ "defillama_url": "https://defillama.com/protocol/stargate-finance",
  "research": null,
  "token_utility": null,
  "usage_evidence": null,
  "allocation": null,
  "value_transfer_pending": null,
- "usage_share": null,
+ "usage_share": {
+  "category": "Cross Chain Bridge",
+  "peers": "category",
+  "protocols": 15,
+  "quarters": [
+   0.1422,
+   0.2098,
+   0.06681,
+   0.002739,
+   0.01084
+  ]
+ },
  "last90": {
-  "end": "2026-10-24",
-  "fees_weekly": null,
+  "end": "2026-12-20",
+  "fees_weekly": [
+   64201.0,
+   87348.0,
+   126798.0,
+   85823.0,
+   64687.0,
+   59506.0,
+   64049.0,
+   20498.0,
+   24360.0,
+   17150.0,
+   26957.0,
+   18661.0,
+   16461.0
+  ],
   "holders_weekly": null,
   "supply_dates": [
-   "2026-08-01",
-   "2026-08-08",
-   "2026-08-15",
-   "2026-08-22",
-   "2026-08-29",
-   "2026-09-05",
-   "2026-09-12",
-   "2026-09-19",
-   "2026-09-26",
-   "2026-10-03",
-   "2026-10-10",
-   "2026-10-17",
-   "2026-10-24"
+   "2026-09-20",
+   "2026-09-27",
+   "2026-10-04",
+   "2026-10-11",
+   "2026-10-18",
+   "2026-10-25",
+   "2026-11-01",
+   "2026-11-08",
+   "2026-11-15",
+   "2026-11-22",
+   "2026-11-29",
+   "2026-12-20"
   ],
   "supply_values": [
-   140901000.0,
-   140909000.0,
-   140910000.0,
-   140963000.0,
-   140675000.0,
-   140684000.0,
-   140687000.0,
-   140654000.0,
-   134001000.0,
-   120799000.0,
-   102808000.0,
-   94555300.0,
-   94060200.0
+   140748000.0,
+   133479000.0,
+   120798000.0,
+   101480000.0,
+   94528500.0,
+   94060200.0,
+   92785900.0,
+   92672400.0,
+   90821700.0,
+   89217900.0,
+   89183500.0,
+   62446700.0
   ],
-  "supply_change": -0.3324,
-  "supply_days": 84
+  "supply_change": -0.5563,
+  "supply_days": 91
  },
- "exchanges": null,
+ "exchanges": [
+  "Kraken"
+ ],
  "delisted": [],
- "recorded": null
+ "recorded": {
+  "depth_2pct_usd": 0.0,
+  "major_volume_share": 0.8665,
+  "holder_count": 35974,
+  "depth_to_mc": 0.0
+ },
+ "pool": "main"
 }
