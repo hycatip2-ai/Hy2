@@ -10,9 +10,9 @@
  "sector": "infra",
  "sector_name": "Altyapı",
  "total": 43,
- "total_exact": 42.95,
+ "total_exact": 43.32,
  "band": "Zayıf",
- "delta": 0.1,
+ "delta": -0.8,
  "confidence": {
   "parts": 3,
   "level": "Düşük"
@@ -25,8 +25,9 @@
   "text": "Kontrat yeni token basamıyor ve sonradan değiştirilemiyor."
  },
  "revenue_unmeasured": false,
- "date": "2026-12-21",
- "formula_version": "1.29.0",
+ "value": null,
+ "date": "2026-12-22",
+ "formula_version": "1.30.0",
  "eligible_for_top": false,
  "missing": [
   "gelir",
@@ -52,17 +53,17 @@
   {
    "id": "supply",
    "name": "Arz baskısı",
-   "score": 17.3,
+   "score": 16.9,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.95,
+   "percentile": 0.9154,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
      "value": 1.0,
-     "percentile": 0.8864,
+     "percentile": 0.8962,
      "basis": "universe",
      "display": "%100",
      "tier": "üst dilim"
@@ -71,7 +72,7 @@
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
      "value": 1.0,
-     "percentile": 0.9682,
+     "percentile": 0.9077,
      "basis": "universe",
      "display": "1,00×",
      "tier": "üst dilim"
@@ -80,7 +81,7 @@
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
      "value": 0.0,
-     "percentile": 0.7431,
+     "percentile": 0.7305,
      "basis": "universe",
      "display": "%0",
      "tier": "üst dilim"
@@ -100,17 +101,17 @@
   {
    "id": "usage",
    "name": "Kullanım ve büyüme",
-   "score": 1.6,
+   "score": 1.4,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.0813,
+   "percentile": 0.0398,
    "tier": "alt dilim",
    "metrics": [
     {
      "id": "active_devs",
      "name": "Aktif geliştirici sayısı (90 gün)",
      "value": 1.0,
-     "percentile": 0.0813,
+     "percentile": 0.0682,
      "basis": "universe",
      "display": "1",
      "tier": "alt dilim"
@@ -120,17 +121,17 @@
   {
    "id": "liquidity",
    "name": "Likidite",
-   "score": 9.4,
+   "score": 11.0,
    "has_data": true,
    "weight": 15,
-   "percentile": 0.4909,
+   "percentile": 0.5769,
    "tier": "orta dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 268.0,
-     "percentile": 0.4682,
+     "percentile": 0.55,
      "basis": "universe",
      "display": "268",
      "tier": "orta dilim"
@@ -142,35 +143,39 @@
  "history": [
   [
    "2026-12-14",
-   42.27
+   43.97
   ],
   [
    "2026-12-15",
-   42.0
+   43.62
   ],
   [
    "2026-12-16",
-   42.39
+   44.07
   ],
   [
    "2026-12-17",
-   41.81
+   43.26
   ],
   [
    "2026-12-18",
-   42.27
+   43.45
   ],
   [
    "2026-12-19",
-   42.39
+   43.54
   ],
   [
    "2026-12-20",
-   42.87
+   44.07
   ],
   [
    "2026-12-21",
-   42.95
+   44.08
+  ],
+  [
+   "2026-12-22",
+   43.32
   ]
  ],
  "changes": [],
@@ -199,26 +204,33 @@
  "usage_evidence": null,
  "allocation": null,
  "value_transfer_pending": null,
+ "lock_unknown": null,
+ "value_transfer": {
+  "class": null,
+  "label": "?",
+  "text": "Bilinmiyor: geri alım, yakım ya da tokenin nasıl kullanıldığı henüz kaynaklı olarak bulunamadı.",
+  "researches": 0
+ },
  "usage_share": null,
  "last90": {
-  "end": "2026-12-21",
+  "end": "2026-12-22",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-21",
-   "2026-09-28",
-   "2026-10-05",
-   "2026-10-12",
-   "2026-10-19",
-   "2026-10-26",
-   "2026-11-02",
-   "2026-11-09",
-   "2026-11-16",
-   "2026-11-23",
-   "2026-11-30",
-   "2026-12-07",
-   "2026-12-14",
-   "2026-12-21"
+   "2026-09-22",
+   "2026-09-29",
+   "2026-10-06",
+   "2026-10-13",
+   "2026-10-20",
+   "2026-10-27",
+   "2026-11-03",
+   "2026-11-10",
+   "2026-11-17",
+   "2026-11-24",
+   "2026-12-01",
+   "2026-12-08",
+   "2026-12-15",
+   "2026-12-22"
   ],
   "supply_values": [
    500000000.0,
@@ -247,10 +259,11 @@
  ],
  "delisted": [],
  "recorded": {
-  "depth_2pct_usd": 3855.19,
-  "major_volume_share": 0.0561,
-  "holder_count": 177956,
-  "depth_to_mc": 4.9e-05
+  "depth_2pct_usd": 3207.66,
+  "major_volume_share": 0.0831,
+  "holder_count": 178083,
+  "depth_to_mc": 4.3e-05
  },
- "pool": "upper"
+ "pool": "upper",
+ "news": null
 }

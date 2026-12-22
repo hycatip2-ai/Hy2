@@ -13,10 +13,10 @@
  ],
  "sector": "infra",
  "sector_name": "Altyapı",
- "total": 66,
- "total_exact": 66.49,
+ "total": 68,
+ "total_exact": 68.03,
  "band": "Orta",
- "delta": 0.4,
+ "delta": -0.3,
  "confidence": {
   "parts": 4,
   "level": "Orta"
@@ -34,8 +34,9 @@
   "text": "Kontrat sonradan değiştirilebiliyor ama yetkili (başka bir kontrat) görünmüyor; arz son bir yılda artmadı. Kendin araştır."
  },
  "revenue_unmeasured": false,
- "date": "2026-12-21",
- "formula_version": "1.29.0",
+ "value": null,
+ "date": "2026-12-22",
+ "formula_version": "1.30.0",
  "eligible_for_top": false,
  "missing": [
   "arz kuralı"
@@ -50,19 +51,19 @@
   {
    "id": "valuation",
    "name": "Değerleme",
-   "score": 15.2,
+   "score": 14.9,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.7963,
+   "percentile": 0.7797,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "mc_to_tvl",
      "name": "Piyasa değeri / kilitli varlık",
-     "value": 0.318801,
-     "percentile": 0.7593,
+     "value": 0.299995,
+     "percentile": 0.7458,
      "basis": "universe",
-     "display": "0,32×",
+     "display": "0,30×",
      "tier": "üst dilim"
     }
    ]
@@ -70,17 +71,17 @@
   {
    "id": "supply",
    "name": "Arz baskısı",
-   "score": 5.7,
+   "score": 6.8,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.2091,
+   "percentile": 0.3231,
    "tier": "alt dilim",
    "metrics": [
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
      "value": 0.720517,
-     "percentile": 0.3455,
+     "percentile": 0.4154,
      "basis": "universe",
      "display": "%72",
      "tier": "orta dilim"
@@ -89,7 +90,7 @@
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
      "value": 1.387892,
-     "percentile": 0.3909,
+     "percentile": 0.4615,
      "basis": "universe",
      "display": "1,39×",
      "tier": "orta dilim"
@@ -97,10 +98,10 @@
     {
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
-     "value": 0.073818,
-     "percentile": 0.1193,
+     "value": 0.07303,
+     "percentile": 0.1484,
      "basis": "universe",
-     "display": "+%7,4",
+     "display": "+%7,3",
      "tier": "alt dilim"
     }
    ]
@@ -118,19 +119,19 @@
   {
    "id": "usage",
    "name": "Kullanım ve büyüme",
-   "score": 19.2,
+   "score": 19.6,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.9625,
+   "percentile": 0.9773,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "active_devs",
      "name": "Aktif geliştirici sayısı (90 gün)",
-     "value": 45.0,
-     "percentile": 0.9625,
+     "value": 49.0,
+     "percentile": 0.9773,
      "basis": "universe",
-     "display": "45",
+     "display": "49",
      "tier": "üst dilim"
     }
    ]
@@ -138,17 +139,17 @@
   {
    "id": "liquidity",
    "name": "Likidite",
-   "score": 19.8,
+   "score": 19.9,
    "has_data": true,
    "weight": 15,
-   "percentile": 0.9818,
+   "percentile": 0.9846,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 1337.0,
-     "percentile": 0.9909,
+     "percentile": 0.9923,
      "basis": "universe",
      "display": "1.337",
      "tier": "üst dilim"
@@ -160,35 +161,39 @@
  "history": [
   [
    "2026-12-14",
-   66.32
+   67.82
   ],
   [
    "2026-12-15",
-   66.36
+   67.9
   ],
   [
    "2026-12-16",
-   65.99
+   67.47
   ],
   [
    "2026-12-17",
-   66.01
+   67.53
   ],
   [
    "2026-12-18",
-   66.13
+   67.9
   ],
   [
    "2026-12-19",
-   66.7
+   68.29
   ],
   [
    "2026-12-20",
-   66.04
+   67.69
   ],
   [
    "2026-12-21",
-   66.49
+   68.36
+  ],
+  [
+   "2026-12-22",
+   68.03
   ]
  ],
  "changes": [],
@@ -221,11 +226,24 @@
  "usage_evidence": null,
  "allocation": null,
  "value_transfer_pending": null,
+ "lock_unknown": {
+  "unknown": [
+   "12 aylık kilit açılışı",
+   "ekip ve yatırımcı payı"
+  ],
+  "circulating_ratio": 0.7205
+ },
+ "value_transfer": {
+  "class": null,
+  "label": "?",
+  "text": "Bilinmiyor: geri alım, yakım ya da tokenin nasıl kullanıldığı henüz kaynaklı olarak bulunamadı.",
+  "researches": 0
+ },
  "usage_share": null,
  "last90": {
-  "end": "2026-12-21",
+  "end": "2026-12-22",
   "fees_weekly": [
-   1721.0,
+   1109.0,
    0.0,
    0.0,
    0.0,
@@ -255,20 +273,20 @@
    0.0
   ],
   "supply_dates": [
-   "2026-09-21",
-   "2026-09-28",
-   "2026-10-05",
-   "2026-10-12",
-   "2026-10-19",
-   "2026-10-26",
-   "2026-11-02",
-   "2026-11-09",
-   "2026-11-16",
-   "2026-11-23",
-   "2026-11-30",
-   "2026-12-07",
-   "2026-12-14",
-   "2026-12-21"
+   "2026-09-22",
+   "2026-09-29",
+   "2026-10-06",
+   "2026-10-13",
+   "2026-10-20",
+   "2026-10-27",
+   "2026-11-03",
+   "2026-11-10",
+   "2026-11-17",
+   "2026-11-24",
+   "2026-12-01",
+   "2026-12-08",
+   "2026-12-15",
+   "2026-12-22"
   ],
   "supply_values": [
    6785570000.0,
@@ -279,7 +297,7 @@
    6892120000.0,
    6892120000.0,
    6892120000.0,
-   6892120000.0,
+   6997670000.0,
    6997670000.0,
    6997670000.0,
    6997670000.0,
@@ -306,10 +324,11 @@
  ],
  "delisted": [],
  "recorded": {
-  "depth_2pct_usd": 1761790.24,
-  "major_volume_share": 0.1668,
-  "holder_count": 2404202,
-  "depth_to_mc": 0.002241
+  "depth_2pct_usd": 1574676.62,
+  "major_volume_share": 0.4473,
+  "holder_count": 2404431,
+  "depth_to_mc": 0.002159
  },
- "pool": "upper"
+ "pool": "upper",
+ "news": null
 }

@@ -11,10 +11,10 @@
  ],
  "sector": "l1l2",
  "sector_name": "Katman 1/2",
- "total": 49,
- "total_exact": 48.83,
- "band": "Zayıf",
- "delta": 0.1,
+ "total": 54,
+ "total_exact": 54.0,
+ "band": "Orta",
+ "delta": 5.2,
  "confidence": {
   "parts": 3,
   "level": "Düşük"
@@ -27,8 +27,9 @@
   "text": "Kendi blokzinciri: arzını ağın açık kuralı belirler; azami arzın tamamı çıkarıldı, arz artmaz."
  },
  "revenue_unmeasured": false,
- "date": "2026-12-21",
- "formula_version": "1.29.0",
+ "value": null,
+ "date": "2026-12-22",
+ "formula_version": "1.30.0",
  "eligible_for_top": false,
  "missing": [
   "gelir",
@@ -54,14 +55,14 @@
    "score": 6.3,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.2368,
+   "percentile": 0.2237,
    "tier": "alt dilim",
    "metrics": [
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
      "value": 0.112979,
-     "percentile": 0.0304,
+     "percentile": 0.0306,
      "basis": "sector",
      "display": "%11",
      "tier": "alt dilim"
@@ -70,7 +71,7 @@
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
      "value": 8.851181,
-     "percentile": 0.031,
+     "percentile": 0.0312,
      "basis": "sector",
      "display": "8,85×",
      "tier": "alt dilim"
@@ -79,7 +80,7 @@
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
      "value": -0.0,
-     "percentile": 0.8803,
+     "percentile": 0.881,
      "basis": "sector",
      "display": "%0",
      "tier": "üst dilim"
@@ -99,37 +100,19 @@
   {
    "id": "usage",
    "name": "Kullanım ve büyüme",
-   "score": 15.6,
+   "score": 19.7,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.8689,
+   "percentile": 0.9839,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "active_devs",
      "name": "Aktif geliştirici sayısı (90 gün)",
      "value": 34.0,
-     "percentile": 0.9842,
+     "percentile": 0.9843,
      "basis": "sector",
      "display": "34",
-     "tier": "üst dilim"
-    },
-    {
-     "id": "daily_active_addresses",
-     "name": "Günlük aktif adres",
-     "value": 2821.142857,
-     "percentile": 0.6,
-     "basis": "universe",
-     "display": "2.821",
-     "tier": "orta dilim"
-    },
-    {
-     "id": "chain_profit",
-     "name": "Zincir kârı (90 gün)",
-     "value": 168009.453309,
-     "percentile": 0.75,
-     "basis": "universe",
-     "display": "168,0 bin $",
      "tier": "üst dilim"
     }
    ]
@@ -140,14 +123,14 @@
    "score": 12.4,
    "has_data": true,
    "weight": 15,
-   "percentile": 0.7895,
+   "percentile": 0.7763,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 125.0,
-     "percentile": 0.3533,
+     "percentile": 0.3646,
      "basis": "sector",
      "display": "125",
      "tier": "orta dilim"
@@ -156,7 +139,7 @@
      "id": "spread",
      "name": "Alış-satış farkı",
      "value": 0.1817,
-     "percentile": 0.9223,
+     "percentile": 0.922,
      "basis": "sector",
      "display": "%0,18",
      "tier": "üst dilim"
@@ -165,7 +148,7 @@
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
      "value": 0.1613,
-     "percentile": 0.581,
+     "percentile": 0.5694,
      "basis": "sector",
      "display": "%16",
      "tier": "orta dilim"
@@ -173,7 +156,14 @@
    ]
   }
  ],
- "reasons": [],
+ "reasons": [
+  {
+   "text": "Günlük aktif adres verisi artık yok.",
+   "part": "usage",
+   "delta": 5.16,
+   "label": "Günlük aktif adres verisi artık yok. (Kullanım +5,2)"
+  }
+ ],
  "history": [
   [
    "2026-10-23",
@@ -406,6 +396,10 @@
   [
    "2026-12-21",
    48.83
+  ],
+  [
+   "2026-12-22",
+   54.0
   ]
  ],
  "changes": [
@@ -444,6 +438,21 @@
      "label": "Kendi verisi belirgin biçimde değişmedi; sektördeki diğer coinler güçlendi. (Kullanım −2,1)"
     }
    ]
+  },
+  {
+   "date": "2026-12-22",
+   "delta": 5.2,
+   "from": 48.8,
+   "to": 54.0,
+   "event": true,
+   "reasons": [
+    {
+     "text": "Günlük aktif adres verisi artık yok.",
+     "part": "usage",
+     "delta": 5.16,
+     "label": "Günlük aktif adres verisi artık yok. (Kullanım +5,2)"
+    }
+   ]
   }
  ],
  "events": [
@@ -466,16 +475,30 @@
      "label": "Alış-satış farkı verisi artık mevcut. (Likidite +1,6)"
     }
    ]
+  },
+  {
+   "date": "2026-12-22",
+   "delta": 5.2,
+   "from": 48.8,
+   "to": 54.0,
+   "reasons": [
+    {
+     "text": "Günlük aktif adres verisi artık yok.",
+     "part": "usage",
+     "delta": 5.16,
+     "label": "Günlük aktif adres verisi artık yok. (Kullanım +5,2)"
+    }
+   ]
   }
  ],
  "trend": {
-  "rank_now": 332,
-  "rank_start": 387,
-  "score": 65,
-  "rise": 71,
-  "steady": 75,
-  "calm": 32,
-  "weeks_up": 9,
+  "rank_now": 323,
+  "rank_start": 382,
+  "score": 69,
+  "rise": 72,
+  "steady": 83,
+  "calm": 34,
+  "weeks_up": 10,
   "weeks_down": 2,
   "weeks_total": 12,
   "weekly": [
@@ -488,7 +511,7 @@
    1,
    1,
    -1,
-   0,
+   1,
    1,
    1
   ],
@@ -497,7 +520,7 @@
   "supply_share": 0.0,
   "eligible": true,
   "window_days": 90,
-  "score_change": 10.3,
+  "score_change": 15.5,
   "double": true
  },
  "chain": null,
@@ -529,26 +552,39 @@
  },
  "allocation": null,
  "value_transfer_pending": null,
+ "lock_unknown": {
+  "unknown": [
+   "12 aylık kilit açılışı",
+   "ekip ve yatırımcı payı"
+  ],
+  "circulating_ratio": 0.113
+ },
+ "value_transfer": {
+  "class": null,
+  "label": "?",
+  "text": "Bilinmiyor: geri alım, yakım ya da tokenin nasıl kullanıldığı henüz kaynaklı olarak bulunamadı.",
+  "researches": 0
+ },
  "usage_share": null,
  "last90": {
-  "end": "2026-12-21",
+  "end": "2026-12-22",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-21",
-   "2026-09-28",
-   "2026-10-05",
-   "2026-10-12",
-   "2026-10-19",
-   "2026-10-26",
-   "2026-11-02",
-   "2026-11-09",
-   "2026-11-16",
-   "2026-11-23",
-   "2026-11-30",
-   "2026-12-07",
-   "2026-12-14",
-   "2026-12-21"
+   "2026-09-22",
+   "2026-09-29",
+   "2026-10-06",
+   "2026-10-13",
+   "2026-10-20",
+   "2026-10-27",
+   "2026-11-03",
+   "2026-11-10",
+   "2026-11-17",
+   "2026-11-24",
+   "2026-12-01",
+   "2026-12-08",
+   "2026-12-15",
+   "2026-12-22"
   ],
   "supply_values": [
    1129790000.0,
@@ -586,7 +622,8 @@
  "recorded": {
   "depth_2pct_usd": 414300.78,
   "major_volume_share": 0.6304,
-  "depth_to_mc": 0.009741
+  "depth_to_mc": 0.009643
  },
- "pool": "main"
+ "pool": "main",
+ "news": null
 }

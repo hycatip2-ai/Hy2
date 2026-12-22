@@ -9,10 +9,10 @@
  "us_exchanges": [],
  "sector": "l1l2",
  "sector_name": "Katman 1/2",
- "total": 50,
- "total_exact": 49.5,
+ "total": 47,
+ "total_exact": 47.18,
  "band": "Zayıf",
- "delta": 0.3,
+ "delta": -3.5,
  "confidence": {
   "parts": 4,
   "level": "Orta"
@@ -25,8 +25,9 @@
   "text": "Kendi blokzinciri: arzını ağın açık kuralı belirler; arz yılda %1,8 artıyor (sınır %10)."
  },
  "revenue_unmeasured": false,
- "date": "2026-12-21",
- "formula_version": "1.29.0",
+ "value": null,
+ "date": "2026-12-22",
+ "formula_version": "1.30.0",
  "eligible_for_top": false,
  "missing": [
   "gelir",
@@ -39,19 +40,19 @@
   {
    "id": "valuation",
    "name": "Değerleme",
-   "score": 8.3,
+   "score": 8.1,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.5,
+   "percentile": 0.4783,
    "tier": "orta dilim",
    "metrics": [
     {
      "id": "mc_to_tvl",
      "name": "Piyasa değeri / kilitli varlık",
-     "value": 45.304995,
-     "percentile": 0.4139,
+     "value": 43.394917,
+     "percentile": 0.4072,
      "basis": "sector",
-     "display": "45,3×",
+     "display": "43,4×",
      "tier": "orta dilim"
     }
    ]
@@ -59,17 +60,17 @@
   {
    "id": "supply",
    "name": "Arz baskısı",
-   "score": 16.0,
+   "score": 15.4,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.8824,
+   "percentile": 0.8857,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
      "value": 1.0,
-     "percentile": 0.8557,
+     "percentile": 0.8527,
      "basis": "sector",
      "display": "%100",
      "tier": "üst dilim"
@@ -78,7 +79,7 @@
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
      "value": 1.0,
-     "percentile": 0.9604,
+     "percentile": 0.8596,
      "basis": "sector",
      "display": "1,00×",
      "tier": "üst dilim"
@@ -86,8 +87,8 @@
     {
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
-     "value": 0.004176,
-     "percentile": 0.5786,
+     "value": 0.00418,
+     "percentile": 0.5926,
      "basis": "sector",
      "display": "+%0,4",
      "tier": "orta dilim"
@@ -107,37 +108,37 @@
   {
    "id": "usage",
    "name": "Kullanım ve büyüme",
-   "score": 7.2,
+   "score": 5.6,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.3167,
+   "percentile": 0.2419,
    "tier": "alt dilim",
    "metrics": [
     {
      "id": "active_devs",
      "name": "Aktif geliştirici sayısı (90 gün)",
-     "value": 7.0,
-     "percentile": 0.3592,
+     "value": 5.0,
+     "percentile": 0.28,
      "basis": "sector",
-     "display": "7",
-     "tier": "orta dilim"
+     "display": "5",
+     "tier": "alt dilim"
     }
    ]
   },
   {
    "id": "liquidity",
    "name": "Likidite",
-   "score": 9.4,
+   "score": 10.1,
    "has_data": true,
    "weight": 15,
-   "percentile": 0.4412,
+   "percentile": 0.4571,
    "tier": "orta dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 282.0,
-     "percentile": 0.4692,
+     "percentile": 0.5054,
      "basis": "sector",
      "display": "282",
      "tier": "orta dilim"
@@ -145,42 +146,69 @@
    ]
   }
  ],
- "reasons": [],
+ "reasons": [
+  {
+   "text": "Kod deposundaki çalışma son 3 ayda belirgin biçimde azaldı.",
+   "part": "usage",
+   "delta": -2.58,
+   "label": "Kod deposundaki çalışma son 3 ayda belirgin biçimde azaldı. (Kullanım −2,6)"
+  }
+ ],
  "history": [
   [
    "2026-12-14",
-   49.38
+   50.48
   ],
   [
    "2026-12-15",
-   47.78
+   49.11
   ],
   [
    "2026-12-16",
-   48.57
+   49.83
   ],
   [
    "2026-12-17",
-   48.68
+   49.85
   ],
   [
    "2026-12-18",
-   48.95
+   50.4
   ],
   [
    "2026-12-19",
-   49.14
+   50.56
   ],
   [
    "2026-12-20",
-   49.23
+   50.67
   ],
   [
    "2026-12-21",
-   49.5
+   50.68
+  ],
+  [
+   "2026-12-22",
+   47.18
   ]
  ],
- "changes": [],
+ "changes": [
+  {
+   "date": "2026-12-22",
+   "delta": -3.5,
+   "from": 50.7,
+   "to": 47.2,
+   "event": false,
+   "reasons": [
+    {
+     "text": "Kod deposundaki çalışma son 3 ayda belirgin biçimde azaldı.",
+     "part": "usage",
+     "delta": -2.58,
+     "label": "Kod deposundaki çalışma son 3 ayda belirgin biçimde azaldı. (Kullanım −2,6)"
+    }
+   ]
+  }
+ ],
  "events": [],
  "trend": null,
  "chain": {
@@ -209,42 +237,49 @@
  "usage_evidence": null,
  "allocation": null,
  "value_transfer_pending": null,
+ "lock_unknown": null,
+ "value_transfer": {
+  "class": null,
+  "label": "?",
+  "text": "Bilinmiyor: geri alım, yakım ya da tokenin nasıl kullanıldığı henüz kaynaklı olarak bulunamadı.",
+  "researches": 0
+ },
  "usage_share": null,
  "last90": {
-  "end": "2026-12-21",
+  "end": "2026-12-22",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-21",
-   "2026-09-28",
-   "2026-10-05",
-   "2026-10-12",
-   "2026-10-19",
-   "2026-10-26",
-   "2026-11-02",
-   "2026-11-09",
-   "2026-11-16",
-   "2026-11-23",
-   "2026-11-30",
-   "2026-12-07",
-   "2026-12-14",
-   "2026-12-21"
+   "2026-09-22",
+   "2026-09-29",
+   "2026-10-06",
+   "2026-10-13",
+   "2026-10-20",
+   "2026-10-27",
+   "2026-11-03",
+   "2026-11-10",
+   "2026-11-17",
+   "2026-11-24",
+   "2026-12-01",
+   "2026-12-08",
+   "2026-12-15",
+   "2026-12-22"
   ],
   "supply_values": [
-   5241450000.0,
-   5243250000.0,
-   5245070000.0,
-   5246890000.0,
-   5248690000.0,
-   5250270000.0,
-   5252070000.0,
-   5253860000.0,
-   5255530000.0,
-   5257170000.0,
-   5258770000.0,
-   5260380000.0,
-   5261780000.0,
-   5263510000.0
+   5241700000.0,
+   5243510000.0,
+   5245330000.0,
+   5247150000.0,
+   5248940000.0,
+   5250520000.0,
+   5252540000.0,
+   5254120000.0,
+   5255770000.0,
+   5257410000.0,
+   5259080000.0,
+   5260640000.0,
+   5262100000.0,
+   5263780000.0
   ],
   "supply_change": 0.0042,
   "supply_days": 91
@@ -262,9 +297,10 @@
  ],
  "delisted": [],
  "recorded": {
-  "depth_2pct_usd": 222569.92,
-  "major_volume_share": 0.6961,
-  "depth_to_mc": 0.001443
+  "depth_2pct_usd": 361132.55,
+  "major_volume_share": 0.382,
+  "depth_to_mc": 0.002468
  },
- "pool": "upper"
+ "pool": "upper",
+ "news": null
 }

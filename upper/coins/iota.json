@@ -11,10 +11,10 @@
  ],
  "sector": "l1l2",
  "sector_name": "Katman 1/2",
- "total": 56,
- "total_exact": 55.72,
+ "total": 54,
+ "total_exact": 53.78,
  "band": "Orta",
- "delta": 0.1,
+ "delta": -2.9,
  "confidence": {
   "parts": 4,
   "level": "Orta"
@@ -27,8 +27,9 @@
   "text": "Kendi blokzinciri: arzını ağın açık kuralı belirler; arz son bir yılda artmadı."
  },
  "revenue_unmeasured": false,
- "date": "2026-12-21",
- "formula_version": "1.29.0",
+ "value": null,
+ "date": "2026-12-22",
+ "formula_version": "1.30.0",
  "eligible_for_top": false,
  "missing": [
   "gelir",
@@ -44,16 +45,16 @@
    "score": 3.8,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.2273,
+   "percentile": 0.2174,
    "tier": "alt dilim",
    "metrics": [
     {
      "id": "mc_to_tvl",
      "name": "Piyasa değeri / kilitli varlık",
-     "value": 359.657131,
-     "percentile": 0.1905,
+     "value": 357.427213,
+     "percentile": 0.1879,
      "basis": "sector",
-     "display": "360×",
+     "display": "357×",
      "tier": "alt dilim"
     }
    ]
@@ -61,17 +62,17 @@
   {
    "id": "supply",
    "name": "Arz baskısı",
-   "score": 13.8,
+   "score": 13.9,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.7647,
+   "percentile": 0.7429,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
      "value": 1.0,
-     "percentile": 0.8557,
+     "percentile": 0.8527,
      "basis": "sector",
      "display": "%100",
      "tier": "üst dilim"
@@ -80,7 +81,7 @@
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
      "value": 1.0,
-     "percentile": 0.9604,
+     "percentile": 0.9628,
      "basis": "sector",
      "display": "1,00×",
      "tier": "üst dilim"
@@ -88,10 +89,10 @@
     {
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
-     "value": 0.029613,
-     "percentile": 0.2519,
+     "value": 0.029455,
+     "percentile": 0.2757,
      "basis": "sector",
-     "display": "+%3,0",
+     "display": "+%2,9",
      "tier": "alt dilim"
     }
    ]
@@ -109,19 +110,19 @@
   {
    "id": "usage",
    "name": "Kullanım ve büyüme",
-   "score": 19.1,
+   "score": 16.9,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.9667,
+   "percentile": 0.8226,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "active_devs",
      "name": "Aktif geliştirici sayısı (90 gün)",
-     "value": 36.0,
-     "percentile": 0.9552,
+     "value": 27.0,
+     "percentile": 0.8449,
      "basis": "sector",
-     "display": "36",
+     "display": "27",
      "tier": "üst dilim"
     }
    ]
@@ -129,17 +130,17 @@
   {
    "id": "liquidity",
    "name": "Likidite",
-   "score": 7.4,
+   "score": 8.3,
    "has_data": true,
    "weight": 15,
-   "percentile": 0.3529,
+   "percentile": 0.3714,
    "tier": "orta dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 241.0,
-     "percentile": 0.3701,
+     "percentile": 0.4146,
      "basis": "sector",
      "display": "241",
      "tier": "orta dilim"
@@ -147,42 +148,69 @@
    ]
   }
  ],
- "reasons": [],
+ "reasons": [
+  {
+   "text": "Kod deposundaki çalışma son 3 ayda belirgin biçimde azaldı.",
+   "part": "usage",
+   "delta": -2.84,
+   "label": "Kod deposundaki çalışma son 3 ayda belirgin biçimde azaldı. (Kullanım −2,8)"
+  }
+ ],
  "history": [
   [
    "2026-12-14",
-   56.17
+   57.07
   ],
   [
    "2026-12-15",
-   56.22
+   57.08
   ],
   [
    "2026-12-16",
-   56.11
+   56.99
   ],
   [
    "2026-12-17",
-   56.16
+   57.02
   ],
   [
    "2026-12-18",
-   56.2
+   57.31
   ],
   [
    "2026-12-19",
-   55.59
+   56.74
   ],
   [
    "2026-12-20",
-   55.57
+   56.78
   ],
   [
    "2026-12-21",
-   55.72
+   56.67
+  ],
+  [
+   "2026-12-22",
+   53.78
   ]
  ],
- "changes": [],
+ "changes": [
+  {
+   "date": "2026-12-22",
+   "delta": -2.9,
+   "from": 56.7,
+   "to": 53.8,
+   "event": false,
+   "reasons": [
+    {
+     "text": "Kod deposundaki çalışma son 3 ayda belirgin biçimde azaldı.",
+     "part": "usage",
+     "delta": -2.84,
+     "label": "Kod deposundaki çalışma son 3 ayda belirgin biçimde azaldı. (Kullanım −2,8)"
+    }
+   ]
+  }
+ ],
  "events": [],
  "trend": null,
  "chain": {
@@ -210,42 +238,49 @@
  "usage_evidence": null,
  "allocation": null,
  "value_transfer_pending": null,
+ "lock_unknown": null,
+ "value_transfer": {
+  "class": null,
+  "label": "?",
+  "text": "Bilinmiyor: geri alım, yakım ya da tokenin nasıl kullanıldığı henüz kaynaklı olarak bulunamadı.",
+  "researches": 0
+ },
  "usage_share": null,
  "last90": {
-  "end": "2026-12-21",
+  "end": "2026-12-22",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-21",
-   "2026-09-28",
-   "2026-10-05",
-   "2026-10-12",
-   "2026-10-19",
-   "2026-10-26",
-   "2026-11-02",
-   "2026-11-09",
-   "2026-11-16",
-   "2026-11-23",
-   "2026-11-30",
-   "2026-12-07",
-   "2026-12-14",
-   "2026-12-21"
+   "2026-09-22",
+   "2026-09-29",
+   "2026-10-06",
+   "2026-10-13",
+   "2026-10-20",
+   "2026-10-27",
+   "2026-11-03",
+   "2026-11-10",
+   "2026-11-17",
+   "2026-11-24",
+   "2026-12-01",
+   "2026-12-08",
+   "2026-12-15",
+   "2026-12-22"
   ],
   "supply_values": [
-   4652490000.0,
-   4657850000.0,
-   4675590000.0,
-   4680960000.0,
-   4698700000.0,
-   4703290000.0,
-   4721030000.0,
-   4726390000.0,
-   4744120000.0,
-   4749480000.0,
-   4767970000.0,
-   4772560000.0,
-   4791040000.0,
-   4795630000.0
+   4653250000.0,
+   4670990000.0,
+   4676360000.0,
+   4694100000.0,
+   4699460000.0,
+   4704060000.0,
+   4722560000.0,
+   4727160000.0,
+   4744880000.0,
+   4751010000.0,
+   4768730000.0,
+   4774080000.0,
+   4791810000.0,
+   4796400000.0
   ],
   "supply_change": 0.0308,
   "supply_days": 91
@@ -262,9 +297,10 @@
  ],
  "delisted": [],
  "recorded": {
-  "depth_2pct_usd": 127976.9,
-  "major_volume_share": 0.2056,
-  "depth_to_mc": 0.001087
+  "depth_2pct_usd": 106994.16,
+  "major_volume_share": 0.3829,
+  "depth_to_mc": 0.00097
  },
- "pool": "upper"
+ "pool": "upper",
+ "news": null
 }

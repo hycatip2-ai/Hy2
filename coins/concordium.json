@@ -10,9 +10,9 @@
  "sector": "l1l2",
  "sector_name": "Katman 1/2",
  "total": 57,
- "total_exact": 56.89,
+ "total_exact": 56.87,
  "band": "Orta",
- "delta": -0.9,
+ "delta": -0.0,
  "confidence": {
   "parts": 4,
   "level": "Orta"
@@ -25,8 +25,9 @@
   "text": "Kendi blokzinciri: arzını ağın açık kuralı belirler; arz yılda %4 artıyor (sınır %10)."
  },
  "revenue_unmeasured": false,
- "date": "2026-12-21",
- "formula_version": "1.29.0",
+ "value": "hold",
+ "date": "2026-12-22",
+ "formula_version": "1.30.0",
  "eligible_for_top": false,
  "missing": [
   "gelir",
@@ -49,17 +50,17 @@
   {
    "id": "supply",
    "name": "Arz baskısı",
-   "score": 12.5,
+   "score": 12.6,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.6579,
-   "tier": "orta dilim",
+   "percentile": 0.6974,
+   "tier": "üst dilim",
    "metrics": [
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
-     "value": 0.866096,
-     "percentile": 0.6767,
+     "value": 0.866082,
+     "percentile": 0.677,
      "basis": "sector",
      "display": "%87",
      "tier": "üst dilim"
@@ -67,8 +68,8 @@
     {
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
-     "value": 1.154606,
-     "percentile": 0.7164,
+     "value": 1.154625,
+     "percentile": 0.728,
      "basis": "sector",
      "display": "1,15×",
      "tier": "üst dilim"
@@ -76,8 +77,8 @@
     {
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
-     "value": 0.008016,
-     "percentile": 0.4775,
+     "value": 0.008019,
+     "percentile": 0.4784,
      "basis": "sector",
      "display": "+%0,8",
      "tier": "orta dilim"
@@ -87,17 +88,17 @@
   {
    "id": "value_capture",
    "name": "Değer yakalama",
-   "score": 13.9,
+   "score": 13.6,
    "has_data": true,
    "weight": 15,
-   "percentile": 0.6585,
+   "percentile": 0.641,
    "tier": "orta dilim",
    "metrics": [
     {
      "id": "token_need",
      "name": "Token gerekli mi",
      "value": 1.0,
-     "percentile": 0.6929,
+     "percentile": 0.678,
      "basis": "sector",
      "display": "Zorunlu",
      "tier": "üst dilim"
@@ -110,14 +111,14 @@
    "score": 13.8,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.7295,
+   "percentile": 0.75,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "active_devs",
      "name": "Aktif geliştirici sayısı (90 gün)",
      "value": 7.0,
-     "percentile": 0.6886,
+     "percentile": 0.6923,
      "basis": "sector",
      "display": "7",
      "tier": "üst dilim"
@@ -130,14 +131,14 @@
    "score": 8.9,
    "has_data": true,
    "weight": 15,
-   "percentile": 0.3684,
+   "percentile": 0.3816,
    "tier": "orta dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 24.0,
-     "percentile": 0.0571,
+     "percentile": 0.0577,
      "basis": "sector",
      "display": "24",
      "tier": "alt dilim"
@@ -146,7 +147,7 @@
      "id": "spread",
      "name": "Alış-satış farkı",
      "value": 0.6082,
-     "percentile": 0.337,
+     "percentile": 0.3379,
      "basis": "sector",
      "display": "%0,61",
      "tier": "alt dilim"
@@ -155,7 +156,7 @@
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
      "value": 0.0,
-     "percentile": 0.9448,
+     "percentile": 0.9447,
      "basis": "sector",
      "display": "%0",
      "tier": "üst dilim"
@@ -396,6 +397,10 @@
   [
    "2026-12-21",
    56.89
+  ],
+  [
+   "2026-12-22",
+   56.87
   ]
  ],
  "changes": [
@@ -543,24 +548,24 @@
   }
  ],
  "trend": {
-  "rank_now": 537,
-  "rank_start": 413,
+  "rank_now": 557,
+  "rank_start": 426,
   "score": 0,
   "rise": 0,
-  "steady": 33,
+  "steady": 25,
   "calm": 0,
-  "weeks_up": 4,
+  "weeks_up": 3,
   "weeks_down": 8,
   "weeks_total": 12,
   "weekly": [
    -1,
-   -1,
+   0,
    1,
    -1,
    -1,
    1,
    1,
-   1,
+   -1,
    -1,
    -1,
    -1,
@@ -619,42 +624,55 @@
  },
  "allocation": null,
  "value_transfer_pending": null,
+ "lock_unknown": {
+  "unknown": [
+   "12 aylık kilit açılışı",
+   "ekip ve yatırımcı payı"
+  ],
+  "circulating_ratio": 0.8661
+ },
+ "value_transfer": {
+  "class": "hold",
+  "label": "Tutma",
+  "text": "Ağı ya da hizmeti kullanmak için token kilitlenmeli (staking ya da teminat); bu elde tutma talebi yaratır.",
+  "researches": 1
+ },
  "usage_share": null,
  "last90": {
-  "end": "2026-12-21",
+  "end": "2026-12-22",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-21",
-   "2026-09-28",
-   "2026-10-05",
-   "2026-10-12",
-   "2026-10-19",
-   "2026-10-26",
-   "2026-11-02",
-   "2026-11-09",
-   "2026-11-16",
-   "2026-11-23",
-   "2026-11-30",
-   "2026-12-07",
-   "2026-12-14",
-   "2026-12-21"
+   "2026-09-22",
+   "2026-09-29",
+   "2026-10-06",
+   "2026-10-13",
+   "2026-10-20",
+   "2026-10-27",
+   "2026-11-03",
+   "2026-11-10",
+   "2026-11-17",
+   "2026-11-24",
+   "2026-12-01",
+   "2026-12-08",
+   "2026-12-15",
+   "2026-12-22"
   ],
   "supply_values": [
-   12723600000.0,
-   12731700000.0,
-   12739500000.0,
-   12747400000.0,
-   12755200000.0,
-   12762000000.0,
-   12769900000.0,
-   12777900000.0,
-   12785900000.0,
-   12794000000.0,
-   12802100000.0,
-   12810200000.0,
-   12819500000.0,
-   12826500000.0
+   12724800000.0,
+   12732800000.0,
+   12740600000.0,
+   12748500000.0,
+   12756300000.0,
+   12763200000.0,
+   12772300000.0,
+   12779000000.0,
+   12787000000.0,
+   12796400000.0,
+   12804400000.0,
+   12812500000.0,
+   12820700000.0,
+   12827700000.0
   ],
   "supply_change": 0.0081,
   "supply_days": 91
@@ -669,7 +687,8 @@
  "recorded": {
   "depth_2pct_usd": 9666.11,
   "major_volume_share": 0.9752,
-  "depth_to_mc": 0.000462
+  "depth_to_mc": 0.000488
  },
- "pool": "main"
+ "pool": "main",
+ "news": null
 }

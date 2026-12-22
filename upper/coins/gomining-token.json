@@ -9,10 +9,10 @@
  "us_exchanges": [],
  "sector": "other",
  "sector_name": "Diğer",
- "total": 40,
- "total_exact": 39.66,
+ "total": 48,
+ "total_exact": 47.88,
  "band": "Zayıf",
- "delta": 0.2,
+ "delta": 0.1,
  "confidence": {
   "parts": 2,
   "level": "Yetersiz"
@@ -25,8 +25,9 @@
   "text": "Yeni token basılabiliyor ama yetkili (başka bir kontrat) ve kuralı görünmüyor; arz son bir yılda artmadı. Kendin araştır."
  },
  "revenue_unmeasured": true,
- "date": "2026-12-21",
- "formula_version": "1.29.0",
+ "value": null,
+ "date": "2026-12-22",
+ "formula_version": "1.30.0",
  "eligible_for_top": false,
  "missing": [
   "kullanım kanıtı",
@@ -52,18 +53,18 @@
   {
    "id": "supply",
    "name": "Arz baskısı",
-   "score": 16.5,
+   "score": 17.4,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.8909,
+   "percentile": 0.9474,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
      "value": 0.999234,
-     "percentile": 0.7182,
-     "basis": "universe",
+     "percentile": 0.7717,
+     "basis": "sector",
      "display": "%100",
      "tier": "üst dilim"
     },
@@ -71,17 +72,17 @@
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
      "value": 1.000766,
-     "percentile": 0.8273,
-     "basis": "universe",
+     "percentile": 0.9006,
+     "basis": "sector",
      "display": "1,00×",
      "tier": "üst dilim"
     },
     {
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
-     "value": -0.002087,
-     "percentile": 0.9266,
-     "basis": "universe",
+     "value": -0.002066,
+     "percentile": 0.931,
+     "basis": "sector",
      "display": "−%0,2",
      "tier": "üst dilim"
     }
@@ -110,20 +111,20 @@
   {
    "id": "liquidity",
    "name": "Likidite",
-   "score": 2.2,
+   "score": 9.5,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.1455,
-   "tier": "alt dilim",
+   "percentile": 0.7368,
+   "tier": "üst dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 133.0,
-     "percentile": 0.1091,
-     "basis": "universe",
+     "percentile": 0.4761,
+     "basis": "sector",
      "display": "133",
-     "tier": "alt dilim"
+     "tier": "orta dilim"
     }
    ]
   }
@@ -132,35 +133,39 @@
  "history": [
   [
    "2026-12-14",
-   39.51
+   47.61
   ],
   [
    "2026-12-15",
-   39.47
+   47.88
   ],
   [
    "2026-12-16",
-   39.47
+   47.72
   ],
   [
    "2026-12-17",
-   39.27
+   47.6
   ],
   [
    "2026-12-18",
-   39.47
+   47.59
   ],
   [
    "2026-12-19",
-   39.47
+   47.81
   ],
   [
    "2026-12-20",
-   39.45
+   47.67
   ],
   [
    "2026-12-21",
-   39.66
+   47.8
+  ],
+  [
+   "2026-12-22",
+   47.88
   ]
  ],
  "changes": [],
@@ -189,44 +194,51 @@
  "usage_evidence": null,
  "allocation": null,
  "value_transfer_pending": null,
+ "lock_unknown": null,
+ "value_transfer": {
+  "class": null,
+  "label": "?",
+  "text": "Bilinmiyor: geri alım, yakım ya da tokenin nasıl kullanıldığı henüz kaynaklı olarak bulunamadı.",
+  "researches": 0
+ },
  "usage_share": null,
  "last90": {
-  "end": "2026-12-21",
+  "end": "2026-12-22",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-21",
-   "2026-09-28",
-   "2026-10-05",
-   "2026-10-12",
-   "2026-10-19",
-   "2026-10-26",
-   "2026-11-02",
-   "2026-11-09",
-   "2026-11-16",
-   "2026-11-23",
-   "2026-11-30",
-   "2026-12-07",
-   "2026-12-14",
-   "2026-12-21"
+   "2026-09-22",
+   "2026-09-29",
+   "2026-10-06",
+   "2026-10-13",
+   "2026-10-20",
+   "2026-10-27",
+   "2026-11-03",
+   "2026-11-10",
+   "2026-11-17",
+   "2026-11-24",
+   "2026-12-01",
+   "2026-12-08",
+   "2026-12-15",
+   "2026-12-22"
   ],
   "supply_values": [
-   403123000.0,
    403033000.0,
    402942000.0,
    402856000.0,
    402771000.0,
    402689000.0,
-   402610000.0,
+   402689000.0,
+   402533000.0,
    402533000.0,
    402461000.0,
    402395000.0,
-   402333000.0,
    402276000.0,
-   402243000.0,
+   402276000.0,
+   402225000.0,
    402225000.0
   ],
-  "supply_change": -0.0022,
+  "supply_change": -0.002,
   "supply_days": 91
  },
  "exchanges": [
@@ -239,10 +251,11 @@
  ],
  "delisted": [],
  "recorded": {
-  "depth_2pct_usd": 14082.17,
-  "major_volume_share": 0.0309,
-  "holder_count": 14482,
-  "depth_to_mc": 0.000109
+  "depth_2pct_usd": 21051.77,
+  "major_volume_share": 0.0215,
+  "holder_count": 14514,
+  "depth_to_mc": 0.000163
  },
- "pool": "upper"
+ "pool": "upper",
+ "news": null
 }

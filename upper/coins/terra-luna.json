@@ -11,10 +11,10 @@
  ],
  "sector": "l1l2",
  "sector_name": "Katman 1/2",
- "total": 52,
- "total_exact": 51.53,
+ "total": 53,
+ "total_exact": 52.99,
  "band": "Orta",
- "delta": 0.8,
+ "delta": 0.6,
  "confidence": {
   "parts": 4,
   "level": "Orta"
@@ -27,8 +27,9 @@
   "text": "Kendi blokzinciri: arzını ağın açık kuralı belirler; azami arzın tamamı çıkarıldı, arz artmaz."
  },
  "revenue_unmeasured": false,
- "date": "2026-12-21",
- "formula_version": "1.29.0",
+ "value": null,
+ "date": "2026-12-22",
+ "formula_version": "1.30.0",
  "eligible_for_top": true,
  "missing": [],
  "penalty": 0.0,
@@ -38,19 +39,19 @@
   {
    "id": "valuation",
    "name": "Değerleme",
-   "score": 15.2,
+   "score": 15.4,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.9545,
+   "percentile": 0.9565,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "mc_to_tvl",
      "name": "Piyasa değeri / kilitli varlık",
-     "value": 2.094444,
-     "percentile": 0.7604,
+     "value": 2.056628,
+     "percentile": 0.7683,
      "basis": "sector",
-     "display": "2,09×",
+     "display": "2,06×",
      "tier": "üst dilim"
     }
    ]
@@ -58,17 +59,17 @@
   {
    "id": "supply",
    "name": "Arz baskısı",
-   "score": 10.7,
+   "score": 11.2,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.4412,
+   "percentile": 0.4571,
    "tier": "orta dilim",
    "metrics": [
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
-     "value": 0.858148,
-     "percentile": 0.4284,
+     "value": 0.858146,
+     "percentile": 0.4577,
      "basis": "sector",
      "display": "%86",
      "tier": "orta dilim"
@@ -76,8 +77,8 @@
     {
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
-     "value": 1.1653,
-     "percentile": 0.5011,
+     "value": 1.165302,
+     "percentile": 0.532,
      "basis": "sector",
      "display": "1,17×",
      "tier": "orta dilim"
@@ -85,8 +86,8 @@
     {
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
-     "value": 0.001778,
-     "percentile": 0.6768,
+     "value": 0.001729,
+     "percentile": 0.6857,
      "basis": "sector",
      "display": "+%0,2",
      "tier": "üst dilim"
@@ -106,17 +107,17 @@
   {
    "id": "usage",
    "name": "Kullanım ve büyüme",
-   "score": 4.3,
+   "score": 4.7,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.1667,
+   "percentile": 0.1935,
    "tier": "alt dilim",
    "metrics": [
     {
      "id": "active_devs",
      "name": "Aktif geliştirici sayısı (90 gün)",
      "value": 4.0,
-     "percentile": 0.2165,
+     "percentile": 0.2371,
      "basis": "sector",
      "display": "4",
      "tier": "alt dilim"
@@ -126,17 +127,17 @@
   {
    "id": "liquidity",
    "name": "Likidite",
-   "score": 16.4,
+   "score": 16.6,
    "has_data": true,
    "weight": 15,
-   "percentile": 0.8235,
+   "percentile": 0.8286,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 560.0,
-     "percentile": 0.8183,
+     "percentile": 0.8321,
      "basis": "sector",
      "display": "560",
      "tier": "üst dilim"
@@ -148,35 +149,39 @@
  "history": [
   [
    "2026-12-14",
-   50.43
+   51.1
   ],
   [
    "2026-12-15",
-   50.71
+   52.06
   ],
   [
    "2026-12-16",
-   50.49
+   51.85
   ],
   [
    "2026-12-17",
-   50.55
+   51.85
   ],
   [
    "2026-12-18",
-   50.89
+   52.39
   ],
   [
    "2026-12-19",
-   50.66
+   52.35
   ],
   [
    "2026-12-20",
-   50.75
+   52.41
   ],
   [
    "2026-12-21",
-   51.53
+   52.39
+  ],
+  [
+   "2026-12-22",
+   52.99
   ]
  ],
  "changes": [],
@@ -213,67 +218,80 @@
  "usage_evidence": null,
  "allocation": null,
  "value_transfer_pending": null,
+ "lock_unknown": {
+  "unknown": [
+   "12 aylık kilit açılışı",
+   "ekip ve yatırımcı payı"
+  ],
+  "circulating_ratio": 0.8581
+ },
+ "value_transfer": {
+  "class": null,
+  "label": "?",
+  "text": "Bilinmiyor: geri alım, yakım ya da tokenin nasıl kullanıldığı henüz kaynaklı olarak bulunamadı.",
+  "researches": 0
+ },
  "usage_share": {
   "category": "Chain",
   "peers": "chains",
-  "protocols": 61,
+  "protocols": 77,
   "quarters": [
-   0.003905,
-   0.004038,
-   0.003698,
-   0.005643,
-   0.01287
+   8.528e-05,
+   0.0002484,
+   0.0001893,
+   0.0002811,
+   0.0005138
   ]
  },
  "last90": {
-  "end": "2026-12-21",
+  "end": "2026-12-22",
   "fees_weekly": [
-   5731.0,
-   5637.0,
-   4625.0,
-   4266.0,
-   3182.0,
-   3742.0,
-   3780.0,
-   16671.0,
-   10413.0,
-   6455.0,
-   37879.0,
-   4125.0,
-   6218.0
+   6749.0,
+   4575.0,
+   4548.0,
+   4210.0,
+   3169.0,
+   3698.0,
+   4052.0,
+   17111.0,
+   10435.0,
+   6016.0,
+   37916.0,
+   3861.0,
+   6050.0
   ],
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-21",
-   "2026-09-28",
-   "2026-10-05",
-   "2026-10-12",
-   "2026-10-19",
-   "2026-10-26",
-   "2026-11-02",
-   "2026-11-09",
-   "2026-11-16",
-   "2026-11-23",
-   "2026-11-30",
-   "2026-12-07",
-   "2026-12-14",
-   "2026-12-21"
+   "2026-09-22",
+   "2026-09-29",
+   "2026-10-06",
+   "2026-10-13",
+   "2026-10-20",
+   "2026-10-27",
+   "2026-11-03",
+   "2026-11-10",
+   "2026-11-17",
+   "2026-11-24",
+   "2026-12-01",
+   "2026-12-08",
+   "2026-12-15",
+   "2026-12-22"
   ],
   "supply_values": [
-   5511190000000.0,
-   5510100000000.0,
-   5517130000000.0,
-   5520290000000.0,
-   5520360000000.0,
-   5511970000000.0,
-   5517900000000.0,
-   5522020000000.0,
-   5521820000000.0,
-   5515280000000.0,
-   5513570000000.0,
-   5511840000000.0,
-   5524560000000.0,
-   5523210000000.0
+   5511140000000.0,
+   5509920000000.0,
+   5516570000000.0,
+   5520190000000.0,
+   5520630000000.0,
+   5511780000000.0,
+   5517830000000.0,
+   5521520000000.0,
+   5521400000000.0,
+   5514600000000.0,
+   5514680000000.0,
+   5512340000000.0,
+   5523760000000.0,
+   5523020000000.0
   ],
   "supply_change": 0.0022,
   "supply_days": 91
@@ -293,9 +311,10 @@
  ],
  "delisted": [],
  "recorded": {
-  "depth_2pct_usd": 436302.08,
-  "major_volume_share": 0.4191,
-  "depth_to_mc": 0.00215
+  "depth_2pct_usd": 434391.02,
+  "major_volume_share": 0.52,
+  "depth_to_mc": 0.002212
  },
- "pool": "upper"
+ "pool": "upper",
+ "news": null
 }

@@ -10,9 +10,9 @@
  "sector": "l1l2",
  "sector_name": "Katman 1/2",
  "total": 26,
- "total_exact": 26.46,
+ "total_exact": 26.38,
  "band": "Zayıf",
- "delta": -0.5,
+ "delta": -0.1,
  "confidence": {
   "parts": 4,
   "level": "Orta"
@@ -30,8 +30,9 @@
   "text": "Token desteklenmeyen bir zincirde (ya da asıl kontratı bulunamadı); arz yetkisi kontrol edilemedi. Kendin araştır."
  },
  "revenue_unmeasured": false,
- "date": "2026-12-21",
- "formula_version": "1.29.0",
+ "value": "spend",
+ "date": "2026-12-22",
+ "formula_version": "1.30.0",
  "eligible_for_top": false,
  "missing": [
   "gelir",
@@ -66,7 +67,7 @@
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
      "value": 0.098024,
-     "percentile": 0.0183,
+     "percentile": 0.0185,
      "basis": "sector",
      "display": "%9,8",
      "tier": "alt dilim"
@@ -75,7 +76,7 @@
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
      "value": 10.201583,
-     "percentile": 0.0188,
+     "percentile": 0.019,
      "basis": "sector",
      "display": "10,2×",
      "tier": "alt dilim"
@@ -85,17 +86,17 @@
   {
    "id": "value_capture",
    "name": "Değer yakalama",
-   "score": 4.9,
+   "score": 4.4,
    "has_data": true,
    "weight": 15,
-   "percentile": 0.1341,
+   "percentile": 0.1026,
    "tier": "alt dilim",
    "metrics": [
     {
      "id": "token_need",
      "name": "Token gerekli mi",
      "value": 0.5,
-     "percentile": 0.2429,
+     "percentile": 0.2183,
      "basis": "sector",
      "display": "Kısmen",
      "tier": "alt dilim"
@@ -105,17 +106,17 @@
   {
    "id": "usage",
    "name": "Kullanım ve büyüme",
-   "score": 12.0,
+   "score": 12.3,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.6475,
+   "percentile": 0.6532,
    "tier": "orta dilim",
    "metrics": [
     {
      "id": "active_devs",
      "name": "Aktif geliştirici sayısı (90 gün)",
      "value": 6.0,
-     "percentile": 0.6022,
+     "percentile": 0.6139,
      "basis": "sector",
      "display": "6",
      "tier": "orta dilim"
@@ -128,14 +129,14 @@
    "score": 7.1,
    "has_data": true,
    "weight": 15,
-   "percentile": 0.1711,
+   "percentile": 0.1974,
    "tier": "alt dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 9.0,
-     "percentile": 0.0177,
+     "percentile": 0.0185,
      "basis": "sector",
      "display": "9",
      "tier": "alt dilim"
@@ -144,7 +145,7 @@
      "id": "spread",
      "name": "Alış-satış farkı",
      "value": 1.3495,
-     "percentile": 0.0962,
+     "percentile": 0.0954,
      "basis": "sector",
      "display": "%1,3",
      "tier": "alt dilim"
@@ -153,7 +154,7 @@
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
      "value": 0.0,
-     "percentile": 0.9448,
+     "percentile": 0.9447,
      "basis": "sector",
      "display": "%0",
      "tier": "üst dilim"
@@ -322,6 +323,10 @@
   [
    "2026-12-21",
    26.46
+  ],
+  [
+   "2026-12-22",
+   26.38
   ]
  ],
  "changes": [
@@ -385,23 +390,36 @@
  "usage_evidence": null,
  "allocation": null,
  "value_transfer_pending": null,
+ "lock_unknown": {
+  "unknown": [
+   "12 aylık kilit açılışı",
+   "ekip ve yatırımcı payı"
+  ],
+  "circulating_ratio": 0.098
+ },
+ "value_transfer": {
+  "class": "spend",
+  "label": "Harcama",
+  "text": "Token yalnızca ücret ya da hizmet ödemek için gerekli; elde tutulması gerekmiyor, geri alım ya da yakım yok. Yalnızca bir araştırmaya dayanıyor; ikinci bir araştırmayla doğrulanmadı.",
+  "researches": 1
+ },
  "usage_share": null,
  "last90": {
-  "end": "2026-12-21",
+  "end": "2026-12-22",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-10-12",
-   "2026-10-19",
-   "2026-10-26",
-   "2026-11-02",
-   "2026-11-09",
-   "2026-11-16",
-   "2026-11-23",
-   "2026-11-30",
-   "2026-12-07",
-   "2026-12-14",
-   "2026-12-21"
+   "2026-10-13",
+   "2026-10-20",
+   "2026-10-27",
+   "2026-11-03",
+   "2026-11-10",
+   "2026-11-17",
+   "2026-11-24",
+   "2026-12-01",
+   "2026-12-08",
+   "2026-12-15",
+   "2026-12-22"
   ],
   "supply_values": [
    9802400000.0,
@@ -428,7 +446,8 @@
  "recorded": {
   "depth_2pct_usd": 575.33,
   "major_volume_share": 0.9707,
-  "depth_to_mc": 5.4e-05
+  "depth_to_mc": 4.9e-05
  },
- "pool": "main"
+ "pool": "main",
+ "news": null
 }
