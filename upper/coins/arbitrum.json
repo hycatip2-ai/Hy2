@@ -11,12 +11,12 @@
   "Gemini",
   "Binance.US"
  ],
- "sector": "infra",
- "sector_name": "Altyapı",
+ "sector": "l1l2",
+ "sector_name": "Katman 1/2",
  "total": 68,
- "total_exact": 68.03,
+ "total_exact": 67.54,
  "band": "Orta",
- "delta": -0.3,
+ "delta": -0.5,
  "confidence": {
   "parts": 4,
   "level": "Orta"
@@ -35,7 +35,7 @@
  },
  "revenue_unmeasured": false,
  "value": null,
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "formula_version": "1.30.0",
  "eligible_for_top": false,
  "missing": [
@@ -51,19 +51,19 @@
   {
    "id": "valuation",
    "name": "Değerleme",
-   "score": 14.9,
+   "score": 16.5,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.7797,
+   "percentile": 0.9583,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "mc_to_tvl",
      "name": "Piyasa değeri / kilitli varlık",
-     "value": 0.299995,
-     "percentile": 0.7458,
-     "basis": "universe",
-     "display": "0,30×",
+     "value": 0.68184,
+     "percentile": 0.8236,
+     "basis": "sector",
+     "display": "0,68×",
      "tier": "üst dilim"
     }
    ]
@@ -71,37 +71,37 @@
   {
    "id": "supply",
    "name": "Arz baskısı",
-   "score": 6.8,
+   "score": 5.2,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.3231,
+   "percentile": 0.2222,
    "tier": "alt dilim",
    "metrics": [
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
      "value": 0.720517,
-     "percentile": 0.4154,
-     "basis": "universe",
+     "percentile": 0.2895,
+     "basis": "sector",
      "display": "%72",
-     "tier": "orta dilim"
+     "tier": "alt dilim"
     },
     {
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
      "value": 1.387892,
-     "percentile": 0.4615,
-     "basis": "universe",
+     "percentile": 0.3573,
+     "basis": "sector",
      "display": "1,39×",
      "tier": "orta dilim"
     },
     {
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
-     "value": 0.07303,
-     "percentile": 0.1484,
-     "basis": "universe",
-     "display": "+%7,3",
+     "value": 0.072259,
+     "percentile": 0.1403,
+     "basis": "sector",
+     "display": "+%7,2",
      "tier": "alt dilim"
     }
    ]
@@ -119,18 +119,18 @@
   {
    "id": "usage",
    "name": "Kullanım ve büyüme",
-   "score": 19.6,
+   "score": 19.4,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.9773,
+   "percentile": 0.9688,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "active_devs",
      "name": "Aktif geliştirici sayısı (90 gün)",
      "value": 49.0,
-     "percentile": 0.9773,
-     "basis": "universe",
+     "percentile": 0.9719,
+     "basis": "sector",
      "display": "49",
      "tier": "üst dilim"
     }
@@ -142,15 +142,15 @@
    "score": 19.9,
    "has_data": true,
    "weight": 15,
-   "percentile": 0.9846,
+   "percentile": 1.0,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 1337.0,
-     "percentile": 0.9923,
-     "basis": "universe",
+     "percentile": 0.9973,
+     "basis": "sector",
      "display": "1.337",
      "tier": "üst dilim"
     }
@@ -194,14 +194,18 @@
   [
    "2026-12-22",
    68.03
+  ],
+  [
+   "2026-12-23",
+   67.54
   ]
  ],
  "changes": [],
  "events": [],
  "trend": null,
  "chain": {
-  "name": "Ethereum",
-  "source": "tvl",
+  "name": "Arbitrum",
+  "source": "native",
   "flow": false,
   "flow_rank": null
  },
@@ -220,7 +224,7 @@
  "angel_investors_source": null,
  "angel_investors_estimated": false,
  "hacks_12m": [],
- "defillama_url": "https://defillama.com/protocol/arbitrum-foundation",
+ "defillama_url": null,
  "research": null,
  "token_utility": null,
  "usage_evidence": null,
@@ -239,54 +243,51 @@
   "text": "Bilinmiyor: geri alım, yakım ya da tokenin nasıl kullanıldığı henüz kaynaklı olarak bulunamadı.",
   "researches": 0
  },
- "usage_share": null,
+ "usage_share": {
+  "category": "Chain",
+  "peers": "chains",
+  "protocols": 62,
+  "quarters": [
+   0.4362,
+   0.1047,
+   0.09238,
+   0.1014,
+   0.17
+  ]
+ },
  "last90": {
-  "end": "2026-12-22",
+  "end": "2026-12-23",
   "fees_weekly": [
-   1109.0,
-   0.0,
-   0.0,
-   0.0,
-   0.0,
-   0.0,
-   0.0,
-   0.0,
-   0.0,
-   0.0,
-   0.0,
-   0.0,
-   0.0
+   220231.0,
+   160432.0,
+   148217.0,
+   128929.0,
+   122015.0,
+   129368.0,
+   125003.0,
+   107097.0,
+   129888.0,
+   89426.0,
+   253077.0,
+   78804.0,
+   86136.0
   ],
-  "holders_weekly": [
-   0.0,
-   0.0,
-   0.0,
-   0.0,
-   0.0,
-   0.0,
-   0.0,
-   0.0,
-   0.0,
-   0.0,
-   0.0,
-   0.0,
-   0.0
-  ],
+  "holders_weekly": null,
   "supply_dates": [
-   "2026-09-22",
-   "2026-09-29",
-   "2026-10-06",
-   "2026-10-13",
-   "2026-10-20",
-   "2026-10-27",
-   "2026-11-03",
-   "2026-11-10",
-   "2026-11-17",
-   "2026-11-24",
-   "2026-12-01",
-   "2026-12-08",
-   "2026-12-15",
-   "2026-12-22"
+   "2026-09-23",
+   "2026-09-30",
+   "2026-10-07",
+   "2026-10-14",
+   "2026-10-21",
+   "2026-10-28",
+   "2026-11-04",
+   "2026-11-11",
+   "2026-11-18",
+   "2026-11-25",
+   "2026-12-02",
+   "2026-12-09",
+   "2026-12-16",
+   "2026-12-23"
   ],
   "supply_values": [
    6785570000.0,
@@ -327,7 +328,7 @@
   "depth_2pct_usd": 1574676.62,
   "major_volume_share": 0.4473,
   "holder_count": 2404431,
-  "depth_to_mc": 0.002159
+  "depth_to_mc": 0.002122
  },
  "pool": "upper",
  "news": null

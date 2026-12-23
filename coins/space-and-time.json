@@ -11,10 +11,10 @@
  ],
  "sector": "infra",
  "sector_name": "Altyapı",
- "total": 39,
- "total_exact": 39.21,
+ "total": 41,
+ "total_exact": 41.45,
  "band": "Zayıf",
- "delta": 0.5,
+ "delta": 2.2,
  "confidence": {
   "parts": 3,
   "level": "Düşük"
@@ -28,7 +28,7 @@
  },
  "revenue_unmeasured": false,
  "value": null,
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "formula_version": "1.30.0",
  "eligible_for_top": false,
  "missing": [
@@ -55,17 +55,17 @@
   {
    "id": "supply",
    "name": "Arz baskısı",
-   "score": 5.9,
+   "score": 6.1,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.1667,
+   "percentile": 0.1739,
    "tier": "alt dilim",
    "metrics": [
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
-     "value": 0.476924,
-     "percentile": 0.4361,
+     "value": 0.47889,
+     "percentile": 0.4478,
      "basis": "sector",
      "display": "%48",
      "tier": "orta dilim"
@@ -73,17 +73,17 @@
     {
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
-     "value": 2.096772,
-     "percentile": 0.441,
+     "value": 2.088164,
+     "percentile": 0.4517,
      "basis": "sector",
-     "display": "2,10×",
+     "display": "2,09×",
      "tier": "orta dilim"
     },
     {
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
-     "value": 0.639078,
-     "percentile": 0.0115,
+     "value": 0.637008,
+     "percentile": 0.0119,
      "basis": "sector",
      "display": "+%64",
      "tier": "alt dilim"
@@ -103,17 +103,17 @@
   {
    "id": "usage",
    "name": "Kullanım ve büyüme",
-   "score": 10.7,
+   "score": 11.5,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.5526,
+   "percentile": 0.6316,
    "tier": "orta dilim",
    "metrics": [
     {
      "id": "active_devs",
      "name": "Aktif geliştirici sayısı (90 gün)",
      "value": 4.0,
-     "percentile": 0.5372,
+     "percentile": 0.5755,
      "basis": "sector",
      "display": "4",
      "tier": "orta dilim"
@@ -123,17 +123,17 @@
   {
    "id": "liquidity",
    "name": "Likidite",
-   "score": 8.2,
+   "score": 9.6,
    "has_data": true,
    "weight": 15,
-   "percentile": 0.25,
-   "tier": "alt dilim",
+   "percentile": 0.4348,
+   "tier": "orta dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 166.0,
-     "percentile": 0.5423,
+     "percentile": 0.5297,
      "basis": "sector",
      "display": "166",
      "tier": "orta dilim"
@@ -141,26 +141,26 @@
     {
      "id": "spread",
      "name": "Alış-satış farkı",
-     "value": 0.7639,
-     "percentile": 0.1835,
+     "value": 0.265,
+     "percentile": 0.8634,
      "basis": "sector",
-     "display": "%0,76",
-     "tier": "alt dilim"
+     "display": "%0,27",
+     "tier": "üst dilim"
     },
     {
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
-     "value": 0.1351,
-     "percentile": 0.5903,
+     "value": 0.2051,
+     "percentile": 0.2298,
      "basis": "sector",
-     "display": "%14",
-     "tier": "orta dilim"
+     "display": "%21",
+     "tier": "alt dilim"
     },
     {
      "id": "audits",
      "name": "Denetim sayısı",
      "value": 0.0,
-     "percentile": 0.318,
+     "percentile": 0.3017,
      "basis": "sector",
      "display": "0",
      "tier": "alt dilim"
@@ -168,7 +168,14 @@
    ]
   }
  ],
- "reasons": [],
+ "reasons": [
+  {
+   "text": "Şüpheli işlem çiftlerinin oranı arttı.",
+   "part": "liquidity",
+   "delta": 1.09,
+   "label": "Şüpheli işlem çiftlerinin oranı arttı. (Likidite +1,1)"
+  }
+ ],
  "history": [
   [
    "2026-10-23",
@@ -405,6 +412,10 @@
   [
    "2026-12-22",
    39.21
+  ],
+  [
+   "2026-12-23",
+   41.45
   ]
  ],
  "changes": [
@@ -458,6 +469,21 @@
      "label": "Dolaşımdaki arz son 3 ayda daha hızlı artmaya başladı. (Arz −4,6)"
     }
    ]
+  },
+  {
+   "date": "2026-12-23",
+   "delta": 2.2,
+   "from": 39.2,
+   "to": 41.5,
+   "event": false,
+   "reasons": [
+    {
+     "text": "Şüpheli işlem çiftlerinin oranı arttı.",
+     "part": "liquidity",
+     "delta": 1.09,
+     "label": "Şüpheli işlem çiftlerinin oranı arttı. (Likidite +1,1)"
+    }
+   ]
   }
  ],
  "events": [
@@ -477,10 +503,10 @@
   }
  ],
  "trend": {
-  "rank_now": 657,
-  "rank_start": 861,
-  "score": 20,
-  "rise": 35,
+  "rank_now": 633,
+  "rank_start": 869,
+  "score": 19,
+  "rise": 33,
   "steady": 50,
   "calm": 6,
   "weeks_up": 6,
@@ -514,7 +540,7 @@
   "supply_share": 0.73,
   "eligible": false,
   "window_days": 90,
-  "score_change": 5.9,
+  "score_change": 8.2,
   "double": false
  },
  "chain": {
@@ -593,7 +619,7 @@
    "12 aylık kilit açılışı",
    "ekip ve yatırımcı payı"
   ],
-  "circulating_ratio": 0.4769
+  "circulating_ratio": 0.4789
  },
  "value_transfer": {
   "class": null,
@@ -603,24 +629,24 @@
  },
  "usage_share": null,
  "last90": {
-  "end": "2026-12-22",
+  "end": "2026-12-23",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-22",
-   "2026-09-29",
-   "2026-10-06",
-   "2026-10-13",
-   "2026-10-20",
-   "2026-10-27",
-   "2026-11-03",
-   "2026-11-10",
-   "2026-11-17",
-   "2026-11-24",
-   "2026-12-01",
-   "2026-12-08",
-   "2026-12-15",
-   "2026-12-22"
+   "2026-09-23",
+   "2026-09-30",
+   "2026-10-07",
+   "2026-10-14",
+   "2026-10-21",
+   "2026-10-28",
+   "2026-11-04",
+   "2026-11-11",
+   "2026-11-18",
+   "2026-11-25",
+   "2026-12-02",
+   "2026-12-09",
+   "2026-12-16",
+   "2026-12-23"
   ],
   "supply_values": [
    1400000000.0,
@@ -632,13 +658,13 @@
    1400000000.0,
    1400000000.0,
    2162750000.0,
-   2163050000.0,
-   2172910000.0,
+   2165050000.0,
    2177410000.0,
+   2224050000.0,
    2384620000.0,
-   2384620000.0
+   2394450000.0
   ],
-  "supply_change": 0.7033,
+  "supply_change": 0.7103,
   "supply_days": 91
  },
  "exchanges": [
@@ -654,10 +680,10 @@
  ],
  "delisted": [],
  "recorded": {
-  "depth_2pct_usd": 162408.02,
-  "major_volume_share": 0.2912,
+  "depth_2pct_usd": 184647.84,
+  "major_volume_share": 0.414,
   "holder_count": 9800,
-  "depth_to_mc": 0.011087
+  "depth_to_mc": 0.011605
  },
  "pool": "main",
  "news": null

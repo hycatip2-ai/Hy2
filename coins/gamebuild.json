@@ -9,10 +9,10 @@
  "us_exchanges": [],
  "sector": "other",
  "sector_name": "Diğer",
- "total": 43,
- "total_exact": 43.44,
+ "total": 39,
+ "total_exact": 39.06,
  "band": "Zayıf",
- "delta": -0.8,
+ "delta": -4.4,
  "confidence": {
   "parts": 4,
   "level": "Orta"
@@ -26,7 +26,7 @@
  },
  "revenue_unmeasured": true,
  "value": "hold",
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "formula_version": "1.30.0",
  "eligible_for_top": false,
  "missing": [
@@ -55,14 +55,14 @@
    "score": 12.9,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.7073,
+   "percentile": 0.6962,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
      "value": 0.916179,
-     "percentile": 0.7347,
+     "percentile": 0.7372,
      "basis": "sector",
      "display": "%92",
      "tier": "üst dilim"
@@ -71,7 +71,7 @@
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
      "value": 1.09149,
-     "percentile": 0.793,
+     "percentile": 0.7862,
      "basis": "sector",
      "display": "1,09×",
      "tier": "üst dilim"
@@ -79,8 +79,8 @@
     {
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
-     "value": 0.005019,
-     "percentile": 0.4074,
+     "value": 0.004968,
+     "percentile": 0.4091,
      "basis": "sector",
      "display": "+%0,5",
      "tier": "orta dilim"
@@ -90,17 +90,17 @@
   {
    "id": "value_capture",
    "name": "Değer yakalama",
-   "score": 8.4,
+   "score": 8.7,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.418,
+   "percentile": 0.4322,
    "tier": "orta dilim",
    "metrics": [
     {
      "id": "token_need",
      "name": "Token gerekli mi",
      "value": 0.5,
-     "percentile": 0.4224,
+     "percentile": 0.4339,
      "basis": "sector",
      "display": "Kısmen",
      "tier": "orta dilim"
@@ -110,17 +110,17 @@
   {
    "id": "usage",
    "name": "Kullanım ve büyüme",
-   "score": 4.2,
+   "score": 4.3,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.2083,
+   "percentile": 0.2174,
    "tier": "alt dilim",
    "metrics": [
     {
      "id": "active_devs",
      "name": "Aktif geliştirici sayısı (90 gün)",
      "value": 1.0,
-     "percentile": 0.2093,
+     "percentile": 0.2162,
      "basis": "sector",
      "display": "1",
      "tier": "alt dilim"
@@ -130,17 +130,17 @@
   {
    "id": "liquidity",
    "name": "Likidite",
-   "score": 10.9,
+   "score": 6.2,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.6585,
-   "tier": "orta dilim",
+   "percentile": 0.1519,
+   "tier": "alt dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 36.0,
-     "percentile": 0.364,
+     "percentile": 0.3542,
      "basis": "sector",
      "display": "36",
      "tier": "orta dilim"
@@ -148,25 +148,32 @@
     {
      "id": "spread",
      "name": "Alış-satış farkı",
-     "value": 0.566,
-     "percentile": 0.4234,
+     "value": 0.8124,
+     "percentile": 0.2352,
      "basis": "sector",
-     "display": "%0,57",
-     "tier": "orta dilim"
+     "display": "%0,81",
+     "tier": "alt dilim"
     },
     {
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
-     "value": 0.0,
-     "percentile": 0.8484,
+     "value": 0.1667,
+     "percentile": 0.3366,
      "basis": "sector",
-     "display": "%0",
-     "tier": "üst dilim"
+     "display": "%17",
+     "tier": "alt dilim"
     }
    ]
   }
  ],
- "reasons": [],
+ "reasons": [
+  {
+   "text": "Şüpheli işlem çiftlerinin oranı arttı.",
+   "part": "liquidity",
+   "delta": -4.74,
+   "label": "Şüpheli işlem çiftlerinin oranı arttı. (Likidite −4,7)"
+  }
+ ],
  "history": [
   [
    "2026-10-23",
@@ -403,6 +410,10 @@
   [
    "2026-12-22",
    43.44
+  ],
+  [
+   "2026-12-23",
+   39.06
   ]
  ],
  "changes": [
@@ -471,6 +482,21 @@
      "label": "Şüpheli işlem çiftlerinin oranı azaldı. (Likidite +4,1)"
     }
    ]
+  },
+  {
+   "date": "2026-12-23",
+   "delta": -4.4,
+   "from": 43.4,
+   "to": 39.1,
+   "event": false,
+   "reasons": [
+    {
+     "text": "Şüpheli işlem çiftlerinin oranı arttı.",
+     "part": "liquidity",
+     "delta": -4.74,
+     "label": "Şüpheli işlem çiftlerinin oranı arttı. (Likidite −4,7)"
+    }
+   ]
   }
  ],
  "events": [
@@ -496,24 +522,24 @@
   }
  ],
  "trend": {
-  "rank_now": 680,
-  "rank_start": 712,
-  "score": 41,
-  "rise": 36,
-  "steady": 50,
-  "calm": 37,
-  "weeks_up": 6,
-  "weeks_down": 5,
+  "rank_now": 679,
+  "rank_start": 716,
+  "score": 37,
+  "rise": 35,
+  "steady": 42,
+  "calm": 36,
+  "weeks_up": 5,
+  "weeks_down": 3,
   "weeks_total": 12,
   "weekly": [
    -1,
    -1,
    0,
+   0,
+   0,
    1,
-   -1,
    1,
-   1,
-   -1,
+   0,
    1,
    -1,
    1,
@@ -522,9 +548,9 @@
   "labels": [],
   "trend": "rising",
   "supply_share": 0.03,
-  "eligible": true,
+  "eligible": false,
   "window_days": 90,
-  "score_change": 1.8,
+  "score_change": -2.5,
   "double": false
  },
  "chain": {
@@ -576,24 +602,24 @@
  },
  "usage_share": null,
  "last90": {
-  "end": "2026-12-22",
+  "end": "2026-12-23",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-22",
-   "2026-09-29",
-   "2026-10-06",
-   "2026-10-13",
-   "2026-10-20",
-   "2026-10-27",
-   "2026-11-03",
-   "2026-11-10",
-   "2026-11-17",
-   "2026-11-24",
-   "2026-12-01",
-   "2026-12-08",
-   "2026-12-15",
-   "2026-12-22"
+   "2026-09-23",
+   "2026-09-30",
+   "2026-10-07",
+   "2026-10-14",
+   "2026-10-21",
+   "2026-10-28",
+   "2026-11-04",
+   "2026-11-11",
+   "2026-11-18",
+   "2026-11-25",
+   "2026-12-02",
+   "2026-12-09",
+   "2026-12-16",
+   "2026-12-23"
   ],
   "supply_values": [
    19518600000.0,
@@ -622,10 +648,10 @@
  ],
  "delisted": [],
  "recorded": {
-  "depth_2pct_usd": 12519.81,
-  "major_volume_share": 0.9932,
+  "depth_2pct_usd": 12329.7,
+  "major_volume_share": 0.9948,
   "holder_count": 1333,
-  "depth_to_mc": 0.000913
+  "depth_to_mc": 0.000888
  },
  "pool": "main",
  "news": null
