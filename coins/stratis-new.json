@@ -9,15 +9,20 @@
  "us_exchanges": [],
  "sector": "l1l2",
  "sector_name": "Katman 1/2",
- "total": 39,
- "total_exact": 38.67,
+ "total": 34,
+ "total_exact": 33.64,
  "band": "Zayıf",
- "delta": -2.9,
+ "delta": -5.0,
  "confidence": {
   "parts": 3,
   "level": "Düşük"
  },
- "flags": [],
+ "flags": [
+  {
+   "id": "binance_monitoring",
+   "text": "Binance coine izleme etiketi koydu; Binance bu etiketi genellikle borsadan çıkarmadan önce koyar."
+  }
+ ],
  "notes": [],
  "earns": null,
  "supply": {
@@ -26,41 +31,41 @@
  },
  "revenue_unmeasured": false,
  "value": null,
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "formula_version": "1.30.0",
  "eligible_for_top": false,
  "missing": [
   "gelir trendi"
  ],
- "penalty": 0.0,
+ "penalty": 5.0,
  "bonus": 0.0,
  "contract": null,
  "parts": [
   {
    "id": "valuation",
    "name": "Değerleme",
-   "score": 1.8,
+   "score": 1.9,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.0889,
+   "percentile": 0.0909,
    "tier": "alt dilim",
    "metrics": [
     {
      "id": "mc_to_tvl",
      "name": "Piyasa değeri / kilitli varlık",
-     "value": 1012.47521,
-     "percentile": 0.1235,
+     "value": 986.214273,
+     "percentile": 0.124,
      "basis": "sector",
-     "display": "1.012×",
+     "display": "986×",
      "tier": "alt dilim"
     },
     {
      "id": "mc_to_fees",
      "name": "Piyasa değeri / yıllık ücret",
-     "value": 18413045.290934,
-     "percentile": 0.0574,
+     "value": 18475307.58169,
+     "percentile": 0.0607,
      "basis": "sector",
-     "display": "18.413.045×",
+     "display": "18.475.308×",
      "tier": "alt dilim"
     }
    ]
@@ -71,14 +76,14 @@
    "score": 15.1,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.8767,
+   "percentile": 0.875,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
      "value": 1.0,
-     "percentile": 0.9077,
+     "percentile": 0.9065,
      "basis": "sector",
      "display": "%100",
      "tier": "üst dilim"
@@ -87,7 +92,7 @@
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
      "value": 1.0,
-     "percentile": 0.9658,
+     "percentile": 0.9605,
      "basis": "sector",
      "display": "1,00×",
      "tier": "üst dilim"
@@ -95,8 +100,8 @@
     {
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
-     "value": 0.013562,
-     "percentile": 0.3915,
+     "value": 0.013565,
+     "percentile": 0.3971,
      "basis": "sector",
      "display": "+%1,4",
      "tier": "orta dilim"
@@ -126,17 +131,17 @@
   {
    "id": "liquidity",
    "name": "Likidite",
-   "score": 5.3,
+   "score": 5.2,
    "has_data": true,
    "weight": 15,
-   "percentile": 0.1096,
+   "percentile": 0.0972,
    "tier": "alt dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 29.0,
-     "percentile": 0.0749,
+     "percentile": 0.065,
      "basis": "sector",
      "display": "29",
      "tier": "alt dilim"
@@ -145,7 +150,7 @@
      "id": "spread",
      "name": "Alış-satış farkı",
      "value": 0.4591,
-     "percentile": 0.4768,
+     "percentile": 0.485,
      "basis": "sector",
      "display": "%0,46",
      "tier": "orta dilim"
@@ -154,7 +159,7 @@
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
      "value": 0.2353,
-     "percentile": 0.2464,
+     "percentile": 0.236,
      "basis": "sector",
      "display": "%24",
      "tier": "alt dilim"
@@ -164,10 +169,10 @@
  ],
  "reasons": [
   {
-   "text": "Şüpheli işlem çiftlerinin oranı arttı.",
-   "part": "liquidity",
-   "delta": -2.9,
-   "label": "Şüpheli işlem çiftlerinin oranı arttı. (Likidite −2,9)"
+   "text": "Binance coine izleme etiketi koydu; Binance bu etiketi genellikle borsadan çıkarmadan önce koyar.",
+   "part": "penalty",
+   "delta": -5.0,
+   "label": "Binance coine izleme etiketi koydu; Binance bu etiketi genellikle borsadan çıkarmadan önce koyar. (Uyarı −5,0)"
   }
  ],
  "history": [
@@ -410,6 +415,10 @@
   [
    "2026-12-23",
    38.67
+  ],
+  [
+   "2026-12-24",
+   33.64
   ]
  ],
  "changes": [
@@ -487,6 +496,21 @@
      "label": "Şüpheli işlem çiftlerinin oranı arttı. (Likidite −2,9)"
     }
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "delta": -5.0,
+   "from": 38.7,
+   "to": 33.6,
+   "event": true,
+   "reasons": [
+    {
+     "text": "Binance coine izleme etiketi koydu; Binance bu etiketi genellikle borsadan çıkarmadan önce koyar.",
+     "part": "penalty",
+     "delta": -5.0,
+     "label": "Binance coine izleme etiketi koydu; Binance bu etiketi genellikle borsadan çıkarmadan önce koyar. (Uyarı −5,0)"
+    }
+   ]
   }
  ],
  "events": [
@@ -517,30 +541,44 @@
      "label": "Aktif geliştirici sayısı (90 gün) verisi artık yok. (Kullanım +7,9)"
     }
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "delta": -5.0,
+   "from": 38.7,
+   "to": 33.6,
+   "reasons": [
+    {
+     "text": "Binance coine izleme etiketi koydu; Binance bu etiketi genellikle borsadan çıkarmadan önce koyar.",
+     "part": "penalty",
+     "delta": -5.0,
+     "label": "Binance coine izleme etiketi koydu; Binance bu etiketi genellikle borsadan çıkarmadan önce koyar. (Uyarı −5,0)"
+    }
+   ]
   }
  ],
  "trend": {
-  "rank_now": 712,
-  "rank_start": 620,
+  "rank_now": 715,
+  "rank_start": 619,
   "score": 0,
   "rise": 0,
   "steady": 33,
   "calm": 0,
   "weeks_up": 4,
-  "weeks_down": 7,
+  "weeks_down": 4,
   "weeks_total": 12,
   "weekly": [
    -1,
-   -1,
+   0,
    1,
    0,
    1,
    -1,
    -1,
-   -1,
+   0,
    1,
    -1,
-   -1,
+   0,
    1
   ],
   "labels": [],
@@ -548,7 +586,7 @@
   "supply_share": 0.0,
   "eligible": false,
   "window_days": 90,
-  "score_change": -2.1,
+  "score_change": -7.1,
   "double": false
  },
  "chain": {
@@ -583,11 +621,11 @@
  },
  "usage_share": null,
  "last90": {
-  "end": "2026-12-23",
+  "end": "2026-12-24",
   "fees_weekly": [
    0.0,
-   0.09,
-   0.06,
+   0.1,
+   0.05,
    0.01,
    0.01,
    0.0,
@@ -601,36 +639,36 @@
   ],
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-23",
-   "2026-09-30",
-   "2026-10-07",
-   "2026-10-14",
-   "2026-10-21",
-   "2026-10-28",
-   "2026-11-04",
-   "2026-11-11",
-   "2026-11-18",
-   "2026-11-25",
-   "2026-12-02",
-   "2026-12-09",
-   "2026-12-16",
-   "2026-12-23"
+   "2026-09-24",
+   "2026-10-01",
+   "2026-10-08",
+   "2026-10-15",
+   "2026-10-22",
+   "2026-10-29",
+   "2026-11-05",
+   "2026-11-12",
+   "2026-11-19",
+   "2026-11-26",
+   "2026-12-03",
+   "2026-12-10",
+   "2026-12-17",
+   "2026-12-24"
   ],
   "supply_values": [
-   2209930000.0,
-   2212290000.0,
-   2214640000.0,
-   2216960000.0,
-   2219300000.0,
-   2221340000.0,
-   2223640000.0,
-   2225940000.0,
-   2228020000.0,
-   2230650000.0,
-   2233170000.0,
-   2235440000.0,
-   2237860000.0,
-   2240170000.0
+   2210270000.0,
+   2212630000.0,
+   2214940000.0,
+   2217300000.0,
+   2219630000.0,
+   2221660000.0,
+   2223990000.0,
+   2226300000.0,
+   2228660000.0,
+   2230980000.0,
+   2233540000.0,
+   2235830000.0,
+   2238110000.0,
+   2240520000.0
   ],
   "supply_change": 0.0137,
   "supply_days": 91
@@ -646,7 +684,7 @@
  "recorded": {
   "depth_2pct_usd": 49354.4,
   "major_volume_share": 0.6926,
-  "depth_to_mc": 0.003888
+  "depth_to_mc": 0.003875
  },
  "pool": "main",
  "news": null

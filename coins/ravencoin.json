@@ -9,15 +9,19 @@
  "us_exchanges": [],
  "sector": "l1l2",
  "sector_name": "Katman 1/2",
- "total": 44,
- "total_exact": 44.14,
+ "total": 39,
+ "total_exact": 39.12,
  "band": "Zayıf",
- "delta": 2.6,
+ "delta": -5.0,
  "confidence": {
   "parts": 2,
   "level": "Yetersiz"
  },
  "flags": [
+  {
+   "id": "binance_monitoring",
+   "text": "Binance coine izleme etiketi koydu; Binance bu etiketi genellikle borsadan çıkarmadan önce koyar."
+  },
   {
    "id": "us_delisted",
    "text": "Coin son 12 ay içinde ABD'de işlem gören bir borsadan (Kraken, Gemini, Binance.US ya da Bitstamp) çıkarıldı."
@@ -31,14 +35,14 @@
  },
  "revenue_unmeasured": false,
  "value": null,
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "formula_version": "1.30.0",
  "eligible_for_top": false,
  "missing": [
   "gelir",
   "gelir trendi"
  ],
- "penalty": 5.0,
+ "penalty": 10.0,
  "bonus": 0.0,
  "contract": null,
  "parts": [
@@ -58,14 +62,14 @@
    "score": 13.2,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.7397,
+   "percentile": 0.7361,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
      "value": 1.0,
-     "percentile": 0.9077,
+     "percentile": 0.9065,
      "basis": "sector",
      "display": "%100",
      "tier": "üst dilim"
@@ -73,8 +77,8 @@
     {
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
-     "value": 1.26244,
-     "percentile": 0.6076,
+     "value": 1.262304,
+     "percentile": 0.6029,
      "basis": "sector",
      "display": "1,26×",
      "tier": "orta dilim"
@@ -83,7 +87,7 @@
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
      "value": 0.009677,
-     "percentile": 0.4638,
+     "percentile": 0.4703,
      "basis": "sector",
      "display": "+%1,0",
      "tier": "orta dilim"
@@ -116,14 +120,14 @@
    "score": 15.5,
    "has_data": true,
    "weight": 15,
-   "percentile": 0.9452,
+   "percentile": 0.9444,
    "tier": "üst dilim",
    "metrics": [
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
      "value": 214.0,
-     "percentile": 0.7666,
+     "percentile": 0.7644,
      "basis": "sector",
      "display": "214",
      "tier": "üst dilim"
@@ -132,7 +136,7 @@
      "id": "spread",
      "name": "Alış-satış farkı",
      "value": 0.3437,
-     "percentile": 0.7312,
+     "percentile": 0.7306,
      "basis": "sector",
      "display": "%0,34",
      "tier": "üst dilim"
@@ -141,7 +145,7 @@
      "id": "bad_pair_ratio",
      "name": "Şüpheli işlem çifti oranı",
      "value": 0.087,
-     "percentile": 0.8315,
+     "percentile": 0.8301,
      "basis": "sector",
      "display": "%8,7",
      "tier": "üst dilim"
@@ -151,10 +155,10 @@
  ],
  "reasons": [
   {
-   "text": "Şüpheli işlem çiftlerinin oranı azaldı.",
-   "part": "liquidity",
-   "delta": 2.75,
-   "label": "Şüpheli işlem çiftlerinin oranı azaldı. (Likidite +2,8)"
+   "text": "Binance coine izleme etiketi koydu; Binance bu etiketi genellikle borsadan çıkarmadan önce koyar.",
+   "part": "penalty",
+   "delta": -5.0,
+   "label": "Binance coine izleme etiketi koydu; Binance bu etiketi genellikle borsadan çıkarmadan önce koyar. (Uyarı −5,0)"
   }
  ],
  "history": [
@@ -397,6 +401,10 @@
   [
    "2026-12-23",
    44.14
+  ],
+  [
+   "2026-12-24",
+   39.12
   ]
  ],
  "changes": [
@@ -495,6 +503,21 @@
      "label": "Şüpheli işlem çiftlerinin oranı azaldı. (Likidite +2,8)"
     }
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "delta": -5.0,
+   "from": 44.1,
+   "to": 39.1,
+   "event": true,
+   "reasons": [
+    {
+     "text": "Binance coine izleme etiketi koydu; Binance bu etiketi genellikle borsadan çıkarmadan önce koyar.",
+     "part": "penalty",
+     "delta": -5.0,
+     "label": "Binance coine izleme etiketi koydu; Binance bu etiketi genellikle borsadan çıkarmadan önce koyar. (Uyarı −5,0)"
+    }
+   ]
   }
  ],
  "events": [
@@ -559,20 +582,34 @@
      "label": "Aktif geliştirici sayısı (90 gün) verisi artık yok. (Kullanım +7,8)"
     }
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "delta": -5.0,
+   "from": 44.1,
+   "to": 39.1,
+   "reasons": [
+    {
+     "text": "Binance coine izleme etiketi koydu; Binance bu etiketi genellikle borsadan çıkarmadan önce koyar.",
+     "part": "penalty",
+     "delta": -5.0,
+     "label": "Binance coine izleme etiketi koydu; Binance bu etiketi genellikle borsadan çıkarmadan önce koyar. (Uyarı −5,0)"
+    }
+   ]
   }
  ],
  "trend": {
-  "rank_now": 842,
-  "rank_start": 461,
+  "rank_now": 835,
+  "rank_start": 469,
   "score": 0,
   "rise": 0,
-  "steady": 17,
+  "steady": 8,
   "calm": 0,
-  "weeks_up": 2,
+  "weeks_up": 1,
   "weeks_down": 8,
   "weeks_total": 12,
   "weekly": [
-   1,
+   0,
    -1,
    -1,
    -1,
@@ -590,7 +627,7 @@
   "supply_share": 0.0,
   "eligible": false,
   "window_days": 90,
-  "score_change": -7.6,
+  "score_change": -12.7,
   "double": false
  },
  "chain": null,
@@ -620,40 +657,40 @@
  },
  "usage_share": null,
  "last90": {
-  "end": "2026-12-23",
+  "end": "2026-12-24",
   "fees_weekly": null,
   "holders_weekly": null,
   "supply_dates": [
-   "2026-09-23",
-   "2026-09-30",
-   "2026-10-07",
-   "2026-10-14",
-   "2026-10-21",
-   "2026-10-28",
-   "2026-11-04",
-   "2026-11-11",
-   "2026-11-18",
-   "2026-11-25",
-   "2026-12-02",
-   "2026-12-09",
-   "2026-12-16",
-   "2026-12-23"
+   "2026-09-24",
+   "2026-10-01",
+   "2026-10-08",
+   "2026-10-15",
+   "2026-10-22",
+   "2026-10-29",
+   "2026-11-05",
+   "2026-11-12",
+   "2026-11-19",
+   "2026-11-26",
+   "2026-12-03",
+   "2026-12-10",
+   "2026-12-17",
+   "2026-12-24"
   ],
   "supply_values": [
-   16473500000.0,
-   16485900000.0,
-   16498400000.0,
-   16510800000.0,
-   16523400000.0,
-   16534400000.0,
-   16547000000.0,
-   16559500000.0,
-   16572000000.0,
-   16584600000.0,
-   16598100000.0,
-   16609900000.0,
-   16622400000.0,
-   16634500000.0
+   16475200000.0,
+   16487700000.0,
+   16500100000.0,
+   16512600000.0,
+   16525100000.0,
+   16536200000.0,
+   16548800000.0,
+   16561300000.0,
+   16573800000.0,
+   16586400000.0,
+   16600100000.0,
+   16611700000.0,
+   16623700000.0,
+   16636200000.0
   ],
   "supply_change": 0.0098,
   "supply_days": 91
@@ -675,7 +712,7 @@
  "recorded": {
   "depth_2pct_usd": 35430.51,
   "major_volume_share": 0.2034,
-  "depth_to_mc": 0.003962
+  "depth_to_mc": 0.003778
  },
  "pool": "main",
  "news": null
