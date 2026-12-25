@@ -1,0 +1,62 @@
+{
+ "slug": "nockchain",
+ "schema": 2,
+ "name": "Nockchain",
+ "symbol": "NOCK",
+ "provider": "gemini-free",
+ "model": "gemini-3.1-flash-lite",
+ "researched_at": "2026-12-25",
+ "pages": [
+  "https://docs.nockchain.org/money/overview",
+  "https://docs.nockchain.org/money/what-is-usdnock",
+  "https://docs.nockchain.org/",
+  "https://docs.nockchain.org/organizations/southwest-pool-supply-co",
+  "https://docs.nockchain.org/start-here/whitepaper",
+  "https://www.nockchain.org/"
+ ],
+ "fields": {
+  "supply_rule": {
+   "value": {
+    "minting": "protocol_rule",
+    "annual_inflation": null,
+    "max_annual_mint": null,
+    "upgradeable": null
+   },
+   "source": "https://docs.nockchain.org/money/overview",
+   "note": "NOCK arzı, blok ödülleri yoluyla belirlenen deterministik bir protokol kuralına göre üretilir ve 2^32 ile sınırlandırılmıştır.",
+   "check": "sayfada coin adı geçiyor"
+  },
+  "buyback_burn": {
+   "value": 0.0,
+   "source": "https://docs.nockchain.org/money/overview",
+   "note": "Belgelerde düzenli bir geri alım veya yakım mekanizmasından bahsedilmemektedir.",
+   "check": "sayfada coin adı geçiyor"
+  },
+  "token_utility": {
+   "value": {
+    "level": "required",
+    "uses": [
+     "network_fees",
+     "emission_rewards"
+    ]
+   },
+   "source": "https://docs.nockchain.org/money/what-is-usdnock",
+   "note": "NOCK, işlem ücretlerini ödemek ve madencilik ödülleri için ağda zorunlu olarak kullanılır.",
+   "check": "sayfada coin adı geçiyor"
+  }
+ },
+ "dropped": [
+  {
+   "field": "allocation",
+   "reason": "biçim anlaşılmadı ya da tarih eski"
+  }
+ ],
+ "queue": {
+  "priority": 0,
+  "reason": "eleme için ikinci görüş"
+ },
+ "usage": {
+  "input_tokens": 7735,
+  "output_tokens": 806
+ }
+}

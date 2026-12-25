@@ -12,38 +12,36 @@
  ],
  "sector": "defi",
  "sector_name": "DeFi",
- "total": 68,
- "total_exact": 68.19,
+ "total": 57,
+ "total_exact": 57.28,
  "band": "Orta",
- "delta": 0.6,
+ "delta": -10.9,
  "confidence": {
   "parts": 4,
   "level": "Orta"
  },
  "flags": [],
- "notes": [],
- "earns": {
-  "yield": 0.0758,
-  "revenue_90d": 8746116,
-  "source": "DefiLlama",
-  "dilution": 0.0,
-  "net_yield": 0.0758,
-  "mechanism": "buyback_burn"
- },
+ "notes": [
+  {
+   "id": "incentive_growth",
+   "text": "Yılda basılan yeni tokenlerin değeri gelirin iki katından fazla; büyüme büyük ölçüde teşvikle besleniyor olabilir."
+  }
+ ],
+ "earns": null,
  "supply": {
   "status": "unchecked",
   "text": "Yeni token basılabiliyor ama yetkili (başka bir kontrat) ve kuralı görünmüyor; arz son bir yılda artmadı. Kendin araştır."
  },
  "revenue_unmeasured": false,
  "value": "strong",
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "formula_version": "1.30.0",
  "eligible_for_top": false,
  "missing": [
   "arz kuralı"
  ],
  "penalty": 0.0,
- "bonus": 5.0,
+ "bonus": 0.0,
  "contract": {
   "chain": "BNB Chain",
   "address": "0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82"
@@ -52,37 +50,37 @@
   {
    "id": "valuation",
    "name": "Değerleme",
-   "score": 13.8,
+   "score": 12.3,
    "has_data": true,
    "weight": 25,
-   "percentile": 0.6207,
+   "percentile": 0.5333,
    "tier": "orta dilim",
    "metrics": [
     {
      "id": "mc_to_tvl",
      "name": "Piyasa değeri / kilitli varlık",
-     "value": 0.28516,
-     "percentile": 0.6882,
+     "value": 0.321521,
+     "percentile": 0.6149,
      "basis": "sector",
-     "display": "0,29×",
-     "tier": "üst dilim"
+     "display": "0,32×",
+     "tier": "orta dilim"
     }
    ]
   },
   {
    "id": "supply",
    "name": "Arz baskısı",
-   "score": 14.7,
+   "score": 10.4,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.775,
-   "tier": "üst dilim",
+   "percentile": 0.561,
+   "tier": "orta dilim",
    "metrics": [
     {
      "id": "circulating_ratio",
      "name": "Dolaşımdaki arz oranı",
-     "value": 0.965491,
-     "percentile": 0.7447,
+     "value": 0.968603,
+     "percentile": 0.7497,
      "basis": "sector",
      "display": "%97",
      "tier": "üst dilim"
@@ -90,20 +88,20 @@
     {
      "id": "fdv_to_mc",
      "name": "Tam seyreltilmiş değer / piyasa değeri",
-     "value": 1.264024,
-     "percentile": 0.5142,
+     "value": 1.148577,
+     "percentile": 0.6468,
      "basis": "sector",
-     "display": "1,26×",
+     "display": "1,15×",
      "tier": "orta dilim"
     },
     {
      "id": "supply_growth_90d",
      "name": "Arz artışı (90 gün)",
-     "value": -0.008493,
-     "percentile": 0.9505,
+     "value": 0.080858,
+     "percentile": 0.1595,
      "basis": "sector",
-     "display": "−%0,8",
-     "tier": "üst dilim"
+     "display": "+%8,1",
+     "tier": "alt dilim"
     }
    ]
   },
@@ -120,17 +118,17 @@
   {
    "id": "usage",
    "name": "Kullanım ve büyüme",
-   "score": 9.3,
+   "score": 9.5,
    "has_data": true,
    "weight": 20,
-   "percentile": 0.4821,
+   "percentile": 0.5,
    "tier": "orta dilim",
    "metrics": [
     {
      "id": "active_devs",
      "name": "Aktif geliştirici sayısı (90 gün)",
      "value": 7.0,
-     "percentile": 0.463,
+     "percentile": 0.4767,
      "basis": "sector",
      "display": "7",
      "tier": "orta dilim"
@@ -149,16 +147,29 @@
     {
      "id": "market_pairs",
      "name": "İşlem çifti sayısı",
-     "value": 1926.0,
+     "value": 1927.0,
      "percentile": 1.0,
      "basis": "sector",
-     "display": "1.926",
+     "display": "1.927",
      "tier": "üst dilim"
     }
    ]
   }
  ],
- "reasons": [],
+ "reasons": [
+  {
+   "text": "Token sahiplerine dönen gelir eşiğin altına indi (altın arma kalktı).",
+   "part": "bonus",
+   "delta": -5.0,
+   "label": "Token sahiplerine dönen gelir eşiğin altına indi (altın arma kalktı). (Altın arma −5,0)"
+  },
+  {
+   "text": "Dolaşımdaki arz son 3 ayda daha hızlı artmaya başladı.",
+   "part": "supply",
+   "delta": -4.36,
+   "label": "Dolaşımdaki arz son 3 ayda daha hızlı artmaya başladı. (Arz −4,4)"
+  }
+ ],
  "history": [
   [
    "2026-12-14",
@@ -203,6 +214,10 @@
   [
    "2026-12-24",
    68.19
+  ],
+  [
+   "2026-12-25",
+   57.28
   ]
  ],
  "changes": [
@@ -256,6 +271,27 @@
      "label": "Arz artışı son 3 ayda yavaşladı. (Arz +4,6)"
     }
    ]
+  },
+  {
+   "date": "2026-12-25",
+   "delta": -10.9,
+   "from": 68.2,
+   "to": 57.3,
+   "event": true,
+   "reasons": [
+    {
+     "text": "Token sahiplerine dönen gelir eşiğin altına indi (altın arma kalktı).",
+     "part": "bonus",
+     "delta": -5.0,
+     "label": "Token sahiplerine dönen gelir eşiğin altına indi (altın arma kalktı). (Altın arma −5,0)"
+    },
+    {
+     "text": "Dolaşımdaki arz son 3 ayda daha hızlı artmaya başladı.",
+     "part": "supply",
+     "delta": -4.36,
+     "label": "Dolaşımdaki arz son 3 ayda daha hızlı artmaya başladı. (Arz −4,4)"
+    }
+   ]
   }
  ],
  "events": [
@@ -290,6 +326,26 @@
      "part": "supply",
      "delta": 4.62,
      "label": "Arz artışı son 3 ayda yavaşladı. (Arz +4,6)"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "delta": -10.9,
+   "from": 68.2,
+   "to": 57.3,
+   "reasons": [
+    {
+     "text": "Token sahiplerine dönen gelir eşiğin altına indi (altın arma kalktı).",
+     "part": "bonus",
+     "delta": -5.0,
+     "label": "Token sahiplerine dönen gelir eşiğin altına indi (altın arma kalktı). (Altın arma −5,0)"
+    },
+    {
+     "text": "Dolaşımdaki arz son 3 ayda daha hızlı artmaya başladı.",
+     "part": "supply",
+     "delta": -4.36,
+     "label": "Dolaşımdaki arz son 3 ayda daha hızlı artmaya başladı. (Arz −4,4)"
     }
    ]
   }
@@ -332,78 +388,78 @@
   "peers": "category",
   "protocols": 674,
   "quarters": [
-   0.1326,
-   0.08479,
-   0.1053,
-   0.06358,
-   0.05512
+   0.1331,
+   0.08519,
+   0.1049,
+   0.06332,
+   0.05537
   ]
  },
  "last90": {
-  "end": "2026-12-24",
+  "end": "2026-12-25",
   "fees_weekly": [
-   4364790.0,
-   4316870.0,
-   3136890.0,
-   3155830.0,
-   3071120.0,
-   3502070.0,
-   2799970.0,
-   2757880.0,
-   2987590.0,
-   2142790.0,
-   3046390.0,
-   2101040.0,
-   2978760.0
+   4351980.0,
+   4166900.0,
+   3262990.0,
+   3025470.0,
+   3199340.0,
+   3313550.0,
+   2780230.0,
+   2695310.0,
+   2866550.0,
+   2438510.0,
+   2840540.0,
+   2887150.0,
+   2252240.0
   ],
   "holders_weekly": [
-   961307.0,
-   957921.0,
-   693748.0,
-   701562.0,
-   693872.0,
-   786852.0,
-   637409.0,
-   589750.0,
-   621190.0,
-   472009.0,
-   625951.0,
-   469574.0,
-   684720.0
+   957529.0,
+   921858.0,
+   724020.0,
+   677300.0,
+   714169.0,
+   749242.0,
+   633953.0,
+   572443.0,
+   597662.0,
+   526650.0,
+   590998.0,
+   654040.0,
+   519148.0
   ],
   "supply_dates": [
-   "2026-09-24",
-   "2026-10-01",
-   "2026-10-08",
-   "2026-10-15",
-   "2026-10-22",
-   "2026-10-29",
-   "2026-11-05",
-   "2026-11-12",
-   "2026-11-19",
-   "2026-11-26",
-   "2026-12-03",
-   "2026-12-10",
-   "2026-12-17",
-   "2026-12-24"
+   "2026-09-25",
+   "2026-10-02",
+   "2026-10-09",
+   "2026-10-16",
+   "2026-10-23",
+   "2026-10-30",
+   "2026-11-06",
+   "2026-11-13",
+   "2026-11-20",
+   "2026-11-27",
+   "2026-12-04",
+   "2026-12-11",
+   "2026-12-18",
+   "2026-12-25"
   ],
   "supply_values": [
-   319000000.0,
-   330679000.0,
-   318321000.0,
+   319003000.0,
+   330680000.0,
+   357616000.0,
    317954000.0,
    317751000.0,
-   342487000.0,
-   328254000.0,
-   317594000.0,
+   346061000.0,
+   328255000.0,
+   339427000.0,
    332222000.0,
-   317024000.0,
+   317025000.0,
    316826000.0,
-   316812000.0,
-   335812000.0,
-   316450000.0
+   348559000.0,
+   335814000.0,
+   348257000.0
   ],
-  "supply_change": -0.008,
+  "supply_change": 0.0917,
   "supply_days": 91
  },
  "exchanges": [
@@ -421,10 +477,10 @@
  "recorded": {
   "depth_2pct_usd": 257784.42,
   "major_volume_share": 0.0615,
-  "active_users_30d": 324620.5,
+  "active_users_30d": 323789.6,
   "holder_count": 1905854,
-  "depth_to_mc": 0.000558,
-  "users_growth": -0.104818
+  "depth_to_mc": 0.000488,
+  "users_growth": -0.125178
  },
  "pool": "upper",
  "news": null
